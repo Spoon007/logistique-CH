@@ -1,0 +1,121 @@
+categorie,chaine_froid,matiere_dangereuse,nom,poids_kg,prix_unitaire_mad,produit_id,sku
+Agroalimentaire,True,False,Huile d'olive Pro #1,5.88,149.69,PROD-001,SKU-AGR-001
+Agroalimentaire,True,False,Agrumes export Pro #2,30.78,68.53,PROD-002,SKU-AGR-002
+Agroalimentaire,True,False,Conserves poissons Pro #3,8.04,198.98,PROD-003,SKU-AGR-003
+Agroalimentaire,True,False,Produits laitiers Pro #4,12.65,30.81,PROD-004,SKU-AGR-004
+Agroalimentaire,True,False,Tomates cerises Pro #5,11.96,30.17,PROD-005,SKU-AGR-005
+Agroalimentaire,True,False,Farine blé dur Pro #6,12.72,131.26,PROD-006,SKU-AGR-006
+Agroalimentaire,False,False,Dattes Majhoul Pro #7,5.23,182.84,PROD-007,SKU-AGR-007
+Agroalimentaire,True,False,Thé vert premium Pro #8,16.91,161.14,PROD-008,SKU-AGR-008
+Agroalimentaire,True,False,Huile d'olive Standard #9,16.78,211.66,PROD-009,SKU-AGR-009
+Agroalimentaire,True,False,Agrumes export Standard #10,34.66,43.86,PROD-010,SKU-AGR-010
+Agroalimentaire,True,False,Conserves poissons Standard #11,30.54,182.39,PROD-011,SKU-AGR-011
+Agroalimentaire,True,False,Produits laitiers Standard #12,18.25,214.76,PROD-012,SKU-AGR-012
+Agroalimentaire,False,False,Tomates cerises Standard #13,26.65,186.73,PROD-013,SKU-AGR-013
+Agroalimentaire,True,False,Farine blé dur Standard #14,29.66,137.58,PROD-014,SKU-AGR-014
+Agroalimentaire,True,False,Dattes Majhoul Standard #15,15.13,69.44,PROD-015,SKU-AGR-015
+Agroalimentaire,True,False,Thé vert premium Standard #16,8.54,70.39,PROD-016,SKU-AGR-016
+Agroalimentaire,True,False,Huile d'olive Export #17,17.77,148.96,PROD-017,SKU-AGR-017
+Agroalimentaire,False,False,Agrumes export Export #18,14.34,65.85,PROD-018,SKU-AGR-018
+Agroalimentaire,True,False,Conserves poissons Export #19,26.32,151.37,PROD-019,SKU-AGR-019
+Agroalimentaire,True,False,Produits laitiers Export #20,10.72,167.18,PROD-020,SKU-AGR-020
+Automobile,False,False,Faisceau câblage Pro #1,63.68,4753.38,PROD-021,SKU-AUT-021
+Automobile,False,False,Disque frein Pro #2,67.56,2828.43,PROD-022,SKU-AUT-022
+Automobile,False,False,Alternateur Pro #3,75.51,4100.69,PROD-023,SKU-AUT-023
+Automobile,False,False,Siège assemblé Pro #4,10.79,1369.26,PROD-024,SKU-AUT-024
+Automobile,False,False,Optique LED Pro #5,31.29,1753.77,PROD-025,SKU-AUT-025
+Automobile,False,False,Calculateur ECU Pro #6,90.03,1288.87,PROD-026,SKU-AUT-026
+Automobile,False,False,Batterie AGM Pro #7,35.38,4249.84,PROD-027,SKU-AUT-027
+Automobile,False,False,Kit embrayage Pro #8,42.42,3266.7,PROD-028,SKU-AUT-028
+Automobile,False,False,Faisceau câblage Standard #9,47.92,4419.74,PROD-029,SKU-AUT-029
+Automobile,False,False,Disque frein Standard #10,29.46,1528.72,PROD-030,SKU-AUT-030
+Automobile,False,False,Alternateur Standard #11,30.86,2848.09,PROD-031,SKU-AUT-031
+Automobile,False,False,Siège assemblé Standard #12,86.11,2951.41,PROD-032,SKU-AUT-032
+Automobile,False,False,Optique LED Standard #13,27.08,2127.33,PROD-033,SKU-AUT-033
+Automobile,False,False,Calculateur ECU Standard #14,52.33,4789.04,PROD-034,SKU-AUT-034
+Automobile,False,False,Batterie AGM Standard #15,12.1,754.55,PROD-035,SKU-AUT-035
+Automobile,False,False,Kit embrayage Standard #16,62.59,837.94,PROD-036,SKU-AUT-036
+Automobile,False,False,Faisceau câblage Export #17,44.73,3874.75,PROD-037,SKU-AUT-037
+Automobile,False,False,Disque frein Export #18,41.2,632.7,PROD-038,SKU-AUT-038
+Automobile,False,False,Alternateur Export #19,54.03,4782.74,PROD-039,SKU-AUT-039
+Automobile,False,False,Siège assemblé Export #20,82.89,4671.3,PROD-040,SKU-AUT-040
+Pharmaceutique,True,False,Lot vaccins Pro #1,11.09,211.23,PROD-041,SKU-PHA-041
+Pharmaceutique,True,False,Antibiotiques Pro #2,4.74,1640.56,PROD-042,SKU-PHA-042
+Pharmaceutique,True,False,Insuline réfrigérée Pro #3,7.09,483.42,PROD-043,SKU-PHA-043
+Pharmaceutique,True,False,Réactifs labo Pro #4,13.26,2774.38,PROD-044,SKU-PHA-044
+Pharmaceutique,False,False,Sérum stérile Pro #5,3.5,1541.59,PROD-045,SKU-PHA-045
+Pharmaceutique,True,False,Matériel chirurgical Pro #6,5.18,2547.81,PROD-046,SKU-PHA-046
+Pharmaceutique,False,False,Analgésiques Pro #7,3.14,1836.4,PROD-047,SKU-PHA-047
+Pharmaceutique,True,False,Dispositifs diagnostic Pro #8,11.9,1647.11,PROD-048,SKU-PHA-048
+Pharmaceutique,True,False,Lot vaccins Standard #9,5.54,181.56,PROD-049,SKU-PHA-049
+Pharmaceutique,False,False,Antibiotiques Standard #10,13.3,2707.15,PROD-050,SKU-PHA-050
+Pharmaceutique,False,False,Insuline réfrigérée Standard #11,1.81,1016.44,PROD-051,SKU-PHA-051
+Pharmaceutique,True,False,Réactifs labo Standard #12,2.2,2755.7,PROD-052,SKU-PHA-052
+Pharmaceutique,False,False,Sérum stérile Standard #13,11.65,368.26,PROD-053,SKU-PHA-053
+Pharmaceutique,True,False,Matériel chirurgical Standard #14,7.65,529.22,PROD-054,SKU-PHA-054
+Pharmaceutique,True,False,Analgésiques Standard #15,13.21,900.95,PROD-055,SKU-PHA-055
+Pharmaceutique,True,False,Dispositifs diagnostic Standard #16,8.55,756.09,PROD-056,SKU-PHA-056
+Pharmaceutique,False,False,Lot vaccins Export #17,5.36,727.13,PROD-057,SKU-PHA-057
+Pharmaceutique,True,False,Antibiotiques Export #18,7.13,1947.67,PROD-058,SKU-PHA-058
+Pharmaceutique,True,False,Insuline réfrigérée Export #19,4.15,509.13,PROD-059,SKU-PHA-059
+Pharmaceutique,True,False,Réactifs labo Export #20,4.22,1780.2,PROD-060,SKU-PHA-060
+Électronique,False,False,Serveur rack Pro #1,16.33,950.5,PROD-061,SKU-ÉLE-061
+Électronique,False,False,Capteur IoT Pro #2,22.78,2064.04,PROD-062,SKU-ÉLE-062
+Électronique,False,False,Module photovoltaïque Pro #3,3.17,6510.43,PROD-063,SKU-ÉLE-063
+Électronique,False,False,Onduleur industriel Pro #4,17.22,2127.93,PROD-064,SKU-ÉLE-064
+Électronique,False,False,Switch réseau Pro #5,4.61,1960.37,PROD-065,SKU-ÉLE-065
+Électronique,False,False,Écran tactile Pro #6,14.92,7045.38,PROD-066,SKU-ÉLE-066
+Électronique,False,False,Automate PLC Pro #7,19.94,3782.33,PROD-067,SKU-ÉLE-067
+Électronique,False,False,Carte contrôleur Pro #8,5.97,6142.85,PROD-068,SKU-ÉLE-068
+Électronique,False,False,Serveur rack Standard #9,11.63,1133.36,PROD-069,SKU-ÉLE-069
+Électronique,False,False,Capteur IoT Standard #10,12.48,3436.23,PROD-070,SKU-ÉLE-070
+Électronique,False,False,Module photovoltaïque Standard #11,17.32,5589.98,PROD-071,SKU-ÉLE-071
+Électronique,False,False,Onduleur industriel Standard #12,3.81,7388.36,PROD-072,SKU-ÉLE-072
+Électronique,False,False,Switch réseau Standard #13,9.47,3288.48,PROD-073,SKU-ÉLE-073
+Électronique,False,False,Écran tactile Standard #14,7.34,6524.79,PROD-074,SKU-ÉLE-074
+Électronique,False,False,Automate PLC Standard #15,12.04,1790.97,PROD-075,SKU-ÉLE-075
+Électronique,False,False,Carte contrôleur Standard #16,8.05,3424.27,PROD-076,SKU-ÉLE-076
+Électronique,False,False,Serveur rack Export #17,23.2,2211.14,PROD-077,SKU-ÉLE-077
+Électronique,False,False,Capteur IoT Export #18,21.74,3574.07,PROD-078,SKU-ÉLE-078
+Électronique,False,False,Module photovoltaïque Export #19,2.69,4329.79,PROD-079,SKU-ÉLE-079
+Électronique,False,False,Onduleur industriel Export #20,21.15,7494.94,PROD-080,SKU-ÉLE-080
+Textile,False,False,Rouleau denim Pro #1,26.16,408.84,PROD-081,SKU-TEX-081
+Textile,False,False,Lots prêt-à-porter Pro #2,7.16,365.53,PROD-082,SKU-TEX-082
+Textile,False,False,Tissu technique Pro #3,8.34,234.83,PROD-083,SKU-TEX-083
+Textile,False,False,Fil coton bio Pro #4,4.47,204.37,PROD-084,SKU-TEX-084
+Textile,False,False,Vêtements travail Pro #5,27.63,196.43,PROD-085,SKU-TEX-085
+Textile,False,False,Cuir traité Pro #6,22.6,155.47,PROD-086,SKU-TEX-086
+Textile,False,False,Accessoires mode Pro #7,13.58,223.8,PROD-087,SKU-TEX-087
+Textile,False,False,Linge hôtelier Pro #8,27.89,404.63,PROD-088,SKU-TEX-088
+Textile,False,False,Rouleau denim Standard #9,20.96,260.08,PROD-089,SKU-TEX-089
+Textile,False,False,Lots prêt-à-porter Standard #10,10.42,115.73,PROD-090,SKU-TEX-090
+Textile,False,False,Tissu technique Standard #11,17.48,408.74,PROD-091,SKU-TEX-091
+Textile,False,False,Fil coton bio Standard #12,21.7,255.19,PROD-092,SKU-TEX-092
+Textile,False,False,Vêtements travail Standard #13,17.6,80.58,PROD-093,SKU-TEX-093
+Textile,False,False,Cuir traité Standard #14,24.32,241.03,PROD-094,SKU-TEX-094
+Textile,False,False,Accessoires mode Standard #15,27.02,116.68,PROD-095,SKU-TEX-095
+Textile,False,False,Linge hôtelier Standard #16,7.65,88.84,PROD-096,SKU-TEX-096
+Textile,False,False,Rouleau denim Export #17,19.88,274.21,PROD-097,SKU-TEX-097
+Textile,False,False,Lots prêt-à-porter Export #18,6.0,144.67,PROD-098,SKU-TEX-098
+Textile,False,False,Tissu technique Export #19,9.16,380.5,PROD-099,SKU-TEX-099
+Textile,False,False,Fil coton bio Export #20,18.48,274.03,PROD-100,SKU-TEX-100
+Matériaux BTP,False,False,Ciment CPJ45 Pro #1,115.47,639.18,PROD-101,SKU-MAT-101
+Matériaux BTP,False,False,Acier rond béton Pro #2,56.66,1314.47,PROD-102,SKU-MAT-102
+Matériaux BTP,False,False,Résine époxy Pro #3,86.35,402.68,PROD-103,SKU-MAT-103
+Matériaux BTP,False,False,Panneau isolant Pro #4,74.01,483.0,PROD-104,SKU-MAT-104
+Matériaux BTP,False,False,Céramique grès Pro #5,96.03,185.03,PROD-105,SKU-MAT-105
+Matériaux BTP,False,True,Peinture industrielle Pro #6,36.36,1394.89,PROD-106,SKU-MAT-106
+Matériaux BTP,False,False,Tube PVC pression Pro #7,169.66,437.41,PROD-107,SKU-MAT-107
+Matériaux BTP,False,True,Adjuvant béton Pro #8,82.28,1241.84,PROD-108,SKU-MAT-108
+Matériaux BTP,False,False,Ciment CPJ45 Standard #9,134.05,1182.21,PROD-109,SKU-MAT-109
+Matériaux BTP,False,True,Acier rond béton Standard #10,126.37,1383.28,PROD-110,SKU-MAT-110
+Matériaux BTP,False,False,Résine époxy Standard #11,71.4,1160.41,PROD-111,SKU-MAT-111
+Matériaux BTP,False,True,Panneau isolant Standard #12,45.82,1320.0,PROD-112,SKU-MAT-112
+Matériaux BTP,False,True,Céramique grès Standard #13,110.75,230.22,PROD-113,SKU-MAT-113
+Matériaux BTP,False,True,Peinture industrielle Standard #14,136.23,882.33,PROD-114,SKU-MAT-114
+Matériaux BTP,False,False,Tube PVC pression Standard #15,65.92,920.85,PROD-115,SKU-MAT-115
+Matériaux BTP,False,True,Adjuvant béton Standard #16,156.15,1275.99,PROD-116,SKU-MAT-116
+Matériaux BTP,False,True,Ciment CPJ45 Export #17,67.89,644.88,PROD-117,SKU-MAT-117
+Matériaux BTP,False,True,Acier rond béton Export #18,123.75,1100.17,PROD-118,SKU-MAT-118
+Matériaux BTP,False,False,Résine époxy Export #19,110.51,1061.01,PROD-119,SKU-MAT-119
+Matériaux BTP,False,False,Panneau isolant Export #20,36.66,102.67,PROD-120,SKU-MAT-120

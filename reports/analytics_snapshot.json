@@ -1,0 +1,4192 @@
+{
+  "mongodb_counts": {
+    "fournisseurs": 60,
+    "entrepots": 100,
+    "clients": 180,
+    "stocks": 500,
+    "commandes": 800
+  },
+  "mongodb_total_docs": 1640,
+  "neo4j_summary": {
+    "total_nodes": 1260,
+    "total_relationships": 6340,
+    "nodes_by_label": {
+      "Client": 180,
+      "Commande": 800,
+      "Entrepot": 45,
+      "Fournisseur": 60,
+      "Plateforme": 55,
+      "Produit": 120
+    },
+    "relationships_by_type": {
+      "APPROVISIONNE": 448,
+      "CONTIENT": 1973,
+      "EXPEDIEE_DE": 800,
+      "FOURNIT_PRODUIT": 463,
+      "PASSE_COMMANDE": 800,
+      "ROUTE_VERS": 1356,
+      "STOCKE": 500
+    }
+  },
+  "route_demo_tanger_agadir": {
+    "reachable": true,
+    "origin": {
+      "id": "PLT-001",
+      "label": "Plateforme",
+      "nom": "Plateforme Tanger Med",
+      "ville": "Tanger Med",
+      "region": "Tanger-Tétouan-Al Hoceïma",
+      "pays": "Maroc",
+      "lat": 35.8811,
+      "lon": -5.505,
+      "sous_type": "PORT_MAJEUR",
+      "statut": "ACTIF",
+      "taux_occupation": 0.71,
+      "capacite_tonnes": 6442
+    },
+    "target": {
+      "id": "PLT-021",
+      "label": "Plateforme",
+      "nom": "Plateforme Agadir Souss",
+      "ville": "Agadir Souss",
+      "region": "Souss-Massa",
+      "pays": "Maroc",
+      "lat": 30.4278,
+      "lon": -9.5981,
+      "sous_type": "PORT_REGIONAL",
+      "statut": "ACTIF",
+      "taux_occupation": 0.69,
+      "capacite_tonnes": 15401
+    },
+    "criterion": "composite",
+    "weights": {
+      "cost": 0.4,
+      "delay": 0.4,
+      "risk": 0.2
+    },
+    "dijkstra": {
+      "nodes": [
+        "PLT-001",
+        "PLT-004",
+        "PLT-021"
+      ],
+      "steps_readable": [
+        "PLT-001 (Tanger Med)",
+        "PLT-004 (Casablanca Port)",
+        "PLT-021 (Agadir Souss)"
+      ],
+      "coordinates": [
+        {
+          "id": "PLT-001",
+          "nom": "Plateforme Tanger Med",
+          "ville": "Tanger Med",
+          "label": "Plateforme",
+          "lat": 35.8811,
+          "lon": -5.505
+        },
+        {
+          "id": "PLT-004",
+          "nom": "Plateforme Casablanca Port",
+          "ville": "Casablanca Port",
+          "label": "Plateforme",
+          "lat": 33.6069,
+          "lon": -7.6114
+        },
+        {
+          "id": "PLT-021",
+          "nom": "Plateforme Agadir Souss",
+          "ville": "Agadir Souss",
+          "label": "Plateforme",
+          "lat": 30.4278,
+          "lon": -9.5981
+        }
+      ],
+      "legs": [
+        {
+          "route_id": "RTE-0059",
+          "from_id": "PLT-001",
+          "from_nom": "Plateforme Tanger Med",
+          "from_ville": "Tanger Med",
+          "to_id": "PLT-004",
+          "to_nom": "Plateforme Casablanca Port",
+          "to_ville": "Casablanca Port",
+          "mode_transport": "Ferroviaire",
+          "distance_km": 365.5,
+          "cout_mad": 3086.05,
+          "delai_h": 7.16,
+          "fiabilite": 0.98,
+          "co2_kg": 102.3
+        },
+        {
+          "route_id": "RTE-0101",
+          "from_id": "PLT-004",
+          "from_nom": "Plateforme Casablanca Port",
+          "from_ville": "Casablanca Port",
+          "to_id": "PLT-021",
+          "to_nom": "Plateforme Agadir Souss",
+          "to_ville": "Agadir Souss",
+          "mode_transport": "Routier",
+          "distance_km": 488.0,
+          "cout_mad": 5369.88,
+          "delai_h": 7.97,
+          "fiabilite": 0.895,
+          "co2_kg": 414.8
+        }
+      ],
+      "modes": [
+        "Ferroviaire",
+        "Routier"
+      ],
+      "hops": 2,
+      "cout_total_mad": 8455.93,
+      "delai_total_h": 15.13,
+      "distance_totale_km": 853.5,
+      "co2_total_kg": 517.1,
+      "fiabilite_globale": 0.8771,
+      "score_objectif": 0.7154,
+      "execution_ms": 1.19
+    },
+    "astar": {
+      "nodes": [
+        "PLT-001",
+        "PLT-004",
+        "PLT-021"
+      ],
+      "steps_readable": [
+        "PLT-001 (Tanger Med)",
+        "PLT-004 (Casablanca Port)",
+        "PLT-021 (Agadir Souss)"
+      ],
+      "coordinates": [
+        {
+          "id": "PLT-001",
+          "nom": "Plateforme Tanger Med",
+          "ville": "Tanger Med",
+          "label": "Plateforme",
+          "lat": 35.8811,
+          "lon": -5.505
+        },
+        {
+          "id": "PLT-004",
+          "nom": "Plateforme Casablanca Port",
+          "ville": "Casablanca Port",
+          "label": "Plateforme",
+          "lat": 33.6069,
+          "lon": -7.6114
+        },
+        {
+          "id": "PLT-021",
+          "nom": "Plateforme Agadir Souss",
+          "ville": "Agadir Souss",
+          "label": "Plateforme",
+          "lat": 30.4278,
+          "lon": -9.5981
+        }
+      ],
+      "legs": [
+        {
+          "route_id": "RTE-0059",
+          "from_id": "PLT-001",
+          "from_nom": "Plateforme Tanger Med",
+          "from_ville": "Tanger Med",
+          "to_id": "PLT-004",
+          "to_nom": "Plateforme Casablanca Port",
+          "to_ville": "Casablanca Port",
+          "mode_transport": "Ferroviaire",
+          "distance_km": 365.5,
+          "cout_mad": 3086.05,
+          "delai_h": 7.16,
+          "fiabilite": 0.98,
+          "co2_kg": 102.3
+        },
+        {
+          "route_id": "RTE-0101",
+          "from_id": "PLT-004",
+          "from_nom": "Plateforme Casablanca Port",
+          "from_ville": "Casablanca Port",
+          "to_id": "PLT-021",
+          "to_nom": "Plateforme Agadir Souss",
+          "to_ville": "Agadir Souss",
+          "mode_transport": "Routier",
+          "distance_km": 488.0,
+          "cout_mad": 5369.88,
+          "delai_h": 7.97,
+          "fiabilite": 0.895,
+          "co2_kg": 414.8
+        }
+      ],
+      "modes": [
+        "Ferroviaire",
+        "Routier"
+      ],
+      "hops": 2,
+      "cout_total_mad": 8455.93,
+      "delai_total_h": 15.13,
+      "distance_totale_km": 853.5,
+      "co2_total_kg": 517.1,
+      "fiabilite_globale": 0.8771,
+      "score_objectif": 0.7154,
+      "execution_ms": 1.109,
+      "matches_dijkstra_optimum": true
+    },
+    "yen_k_shortest": {
+      "k": 3,
+      "execution_ms": 5.134,
+      "alternatives": [
+        {
+          "nodes": [
+            "PLT-001",
+            "PLT-004",
+            "PLT-021"
+          ],
+          "steps_readable": [
+            "PLT-001 (Tanger Med)",
+            "PLT-004 (Casablanca Port)",
+            "PLT-021 (Agadir Souss)"
+          ],
+          "coordinates": [
+            {
+              "id": "PLT-001",
+              "nom": "Plateforme Tanger Med",
+              "ville": "Tanger Med",
+              "label": "Plateforme",
+              "lat": 35.8811,
+              "lon": -5.505
+            },
+            {
+              "id": "PLT-004",
+              "nom": "Plateforme Casablanca Port",
+              "ville": "Casablanca Port",
+              "label": "Plateforme",
+              "lat": 33.6069,
+              "lon": -7.6114
+            },
+            {
+              "id": "PLT-021",
+              "nom": "Plateforme Agadir Souss",
+              "ville": "Agadir Souss",
+              "label": "Plateforme",
+              "lat": 30.4278,
+              "lon": -9.5981
+            }
+          ],
+          "legs": [
+            {
+              "route_id": "RTE-0059",
+              "from_id": "PLT-001",
+              "from_nom": "Plateforme Tanger Med",
+              "from_ville": "Tanger Med",
+              "to_id": "PLT-004",
+              "to_nom": "Plateforme Casablanca Port",
+              "to_ville": "Casablanca Port",
+              "mode_transport": "Ferroviaire",
+              "distance_km": 365.5,
+              "cout_mad": 3086.05,
+              "delai_h": 7.16,
+              "fiabilite": 0.98,
+              "co2_kg": 102.3
+            },
+            {
+              "route_id": "RTE-0101",
+              "from_id": "PLT-004",
+              "from_nom": "Plateforme Casablanca Port",
+              "from_ville": "Casablanca Port",
+              "to_id": "PLT-021",
+              "to_nom": "Plateforme Agadir Souss",
+              "to_ville": "Agadir Souss",
+              "mode_transport": "Routier",
+              "distance_km": 488.0,
+              "cout_mad": 5369.88,
+              "delai_h": 7.97,
+              "fiabilite": 0.895,
+              "co2_kg": 414.8
+            }
+          ],
+          "modes": [
+            "Ferroviaire",
+            "Routier"
+          ],
+          "hops": 2,
+          "cout_total_mad": 8455.93,
+          "delai_total_h": 15.13,
+          "distance_totale_km": 853.5,
+          "co2_total_kg": 517.1,
+          "fiabilite_globale": 0.8771,
+          "score_objectif": 0.7154,
+          "rank": 1
+        },
+        {
+          "nodes": [
+            "PLT-001",
+            "PLT-004",
+            "PLT-006",
+            "PLT-005",
+            "PLT-021"
+          ],
+          "steps_readable": [
+            "PLT-001 (Tanger Med)",
+            "PLT-004 (Casablanca Port)",
+            "PLT-006 (Casablanca Zenata)",
+            "PLT-005 (Casablanca Nouaceur)",
+            "PLT-021 (Agadir Souss)"
+          ],
+          "coordinates": [
+            {
+              "id": "PLT-001",
+              "nom": "Plateforme Tanger Med",
+              "ville": "Tanger Med",
+              "label": "Plateforme",
+              "lat": 35.8811,
+              "lon": -5.505
+            },
+            {
+              "id": "PLT-004",
+              "nom": "Plateforme Casablanca Port",
+              "ville": "Casablanca Port",
+              "label": "Plateforme",
+              "lat": 33.6069,
+              "lon": -7.6114
+            },
+            {
+              "id": "PLT-006",
+              "nom": "Plateforme Casablanca Zenata",
+              "ville": "Casablanca Zenata",
+              "label": "Plateforme",
+              "lat": 33.635,
+              "lon": -7.475
+            },
+            {
+              "id": "PLT-005",
+              "nom": "Plateforme Casablanca Nouaceur",
+              "ville": "Casablanca Nouaceur",
+              "label": "Plateforme",
+              "lat": 33.3675,
+              "lon": -7.5899
+            },
+            {
+              "id": "PLT-021",
+              "nom": "Plateforme Agadir Souss",
+              "ville": "Agadir Souss",
+              "label": "Plateforme",
+              "lat": 30.4278,
+              "lon": -9.5981
+            }
+          ],
+          "legs": [
+            {
+              "route_id": "RTE-0059",
+              "from_id": "PLT-001",
+              "from_nom": "Plateforme Tanger Med",
+              "from_ville": "Tanger Med",
+              "to_id": "PLT-004",
+              "to_nom": "Plateforme Casablanca Port",
+              "to_ville": "Casablanca Port",
+              "mode_transport": "Ferroviaire",
+              "distance_km": 365.5,
+              "cout_mad": 3086.05,
+              "delai_h": 7.16,
+              "fiabilite": 0.98,
+              "co2_kg": 102.3
+            },
+            {
+              "route_id": "RTE-0091",
+              "from_id": "PLT-004",
+              "from_nom": "Plateforme Casablanca Port",
+              "from_ville": "Casablanca Port",
+              "to_id": "PLT-006",
+              "to_nom": "Plateforme Casablanca Zenata",
+              "to_ville": "Casablanca Zenata",
+              "mode_transport": "Routier",
+              "distance_km": 15.9,
+              "cout_mad": 459.92,
+              "delai_h": 0.78,
+              "fiabilite": 0.912,
+              "co2_kg": 13.5
+            },
+            {
+              "route_id": "RTE-0105",
+              "from_id": "PLT-006",
+              "from_nom": "Plateforme Casablanca Zenata",
+              "from_ville": "Casablanca Zenata",
+              "to_id": "PLT-005",
+              "to_nom": "Plateforme Casablanca Nouaceur",
+              "to_ville": "Casablanca Nouaceur",
+              "mode_transport": "Routier",
+              "distance_km": 38.6,
+              "cout_mad": 676.61,
+              "delai_h": 0.91,
+              "fiabilite": 0.882,
+              "co2_kg": 32.8
+            },
+            {
+              "route_id": "RTE-0117",
+              "from_id": "PLT-005",
+              "from_nom": "Plateforme Casablanca Nouaceur",
+              "from_ville": "Casablanca Nouaceur",
+              "to_id": "PLT-021",
+              "to_nom": "Plateforme Agadir Souss",
+              "to_ville": "Agadir Souss",
+              "mode_transport": "Routier",
+              "distance_km": 461.0,
+              "cout_mad": 5124.63,
+              "delai_h": 8.05,
+              "fiabilite": 0.897,
+              "co2_kg": 391.8
+            }
+          ],
+          "modes": [
+            "Ferroviaire",
+            "Routier",
+            "Routier",
+            "Routier"
+          ],
+          "hops": 4,
+          "cout_total_mad": 9347.21,
+          "delai_total_h": 16.9,
+          "distance_totale_km": 881.0,
+          "co2_total_kg": 540.4,
+          "fiabilite_globale": 0.7071,
+          "score_objectif": 0.9846,
+          "rank": 2
+        },
+        {
+          "nodes": [
+            "PLT-001",
+            "PLT-004",
+            "ENT-034",
+            "PLT-005",
+            "PLT-021"
+          ],
+          "steps_readable": [
+            "PLT-001 (Tanger Med)",
+            "PLT-004 (Casablanca Port)",
+            "ENT-034 (Casablanca Nouaceur)",
+            "PLT-005 (Casablanca Nouaceur)",
+            "PLT-021 (Agadir Souss)"
+          ],
+          "coordinates": [
+            {
+              "id": "PLT-001",
+              "nom": "Plateforme Tanger Med",
+              "ville": "Tanger Med",
+              "label": "Plateforme",
+              "lat": 35.8811,
+              "lon": -5.505
+            },
+            {
+              "id": "PLT-004",
+              "nom": "Plateforme Casablanca Port",
+              "ville": "Casablanca Port",
+              "label": "Plateforme",
+              "lat": 33.6069,
+              "lon": -7.6114
+            },
+            {
+              "id": "ENT-034",
+              "nom": "Entrepôt Casablanca Nouaceur Zone 2",
+              "ville": "Casablanca Nouaceur",
+              "label": "Entrepot",
+              "lat": 33.3483,
+              "lon": -7.5573
+            },
+            {
+              "id": "PLT-005",
+              "nom": "Plateforme Casablanca Nouaceur",
+              "ville": "Casablanca Nouaceur",
+              "label": "Plateforme",
+              "lat": 33.3675,
+              "lon": -7.5899
+            },
+            {
+              "id": "PLT-021",
+              "nom": "Plateforme Agadir Souss",
+              "ville": "Agadir Souss",
+              "label": "Plateforme",
+              "lat": 30.4278,
+              "lon": -9.5981
+            }
+          ],
+          "legs": [
+            {
+              "route_id": "RTE-0059",
+              "from_id": "PLT-001",
+              "from_nom": "Plateforme Tanger Med",
+              "from_ville": "Tanger Med",
+              "to_id": "PLT-004",
+              "to_nom": "Plateforme Casablanca Port",
+              "to_ville": "Casablanca Port",
+              "mode_transport": "Ferroviaire",
+              "distance_km": 365.5,
+              "cout_mad": 3086.05,
+              "delai_h": 7.16,
+              "fiabilite": 0.98,
+              "co2_kg": 102.3
+            },
+            {
+              "route_id": "RTE-0561",
+              "from_id": "PLT-004",
+              "from_nom": "Plateforme Casablanca Port",
+              "from_ville": "Casablanca Port",
+              "to_id": "ENT-034",
+              "to_nom": "Entrepôt Casablanca Nouaceur Zone 2",
+              "to_ville": "Casablanca Nouaceur",
+              "mode_transport": "Routier",
+              "distance_km": 35.6,
+              "cout_mad": 648.61,
+              "delai_h": 1.3,
+              "fiabilite": 0.879,
+              "co2_kg": 30.3
+            },
+            {
+              "route_id": "RTE-0560",
+              "from_id": "ENT-034",
+              "from_nom": "Entrepôt Casablanca Nouaceur Zone 2",
+              "from_ville": "Casablanca Nouaceur",
+              "to_id": "PLT-005",
+              "to_nom": "Plateforme Casablanca Nouaceur",
+              "to_ville": "Casablanca Nouaceur",
+              "mode_transport": "Routier",
+              "distance_km": 9.8,
+              "cout_mad": 471.43,
+              "delai_h": 0.8,
+              "fiabilite": 0.915,
+              "co2_kg": 8.3
+            },
+            {
+              "route_id": "RTE-0117",
+              "from_id": "PLT-005",
+              "from_nom": "Plateforme Casablanca Nouaceur",
+              "from_ville": "Casablanca Nouaceur",
+              "to_id": "PLT-021",
+              "to_nom": "Plateforme Agadir Souss",
+              "to_ville": "Agadir Souss",
+              "mode_transport": "Routier",
+              "distance_km": 461.0,
+              "cout_mad": 5124.63,
+              "delai_h": 8.05,
+              "fiabilite": 0.897,
+              "co2_kg": 391.8
+            }
+          ],
+          "modes": [
+            "Ferroviaire",
+            "Routier",
+            "Routier",
+            "Routier"
+          ],
+          "hops": 4,
+          "cout_total_mad": 9330.72,
+          "delai_total_h": 17.31,
+          "distance_totale_km": 871.9,
+          "co2_total_kg": 532.7,
+          "fiabilite_globale": 0.707,
+          "score_objectif": 0.9907,
+          "rank": 3
+        }
+      ]
+    },
+    "single_objective_benchmarks": {
+      "cost": {
+        "nodes": [
+          "PLT-001",
+          "PLT-004",
+          "PLT-021"
+        ],
+        "steps_readable": [
+          "PLT-001 (Tanger Med)",
+          "PLT-004 (Casablanca Port)",
+          "PLT-021 (Agadir Souss)"
+        ],
+        "coordinates": [
+          {
+            "id": "PLT-001",
+            "nom": "Plateforme Tanger Med",
+            "ville": "Tanger Med",
+            "label": "Plateforme",
+            "lat": 35.8811,
+            "lon": -5.505
+          },
+          {
+            "id": "PLT-004",
+            "nom": "Plateforme Casablanca Port",
+            "ville": "Casablanca Port",
+            "label": "Plateforme",
+            "lat": 33.6069,
+            "lon": -7.6114
+          },
+          {
+            "id": "PLT-021",
+            "nom": "Plateforme Agadir Souss",
+            "ville": "Agadir Souss",
+            "label": "Plateforme",
+            "lat": 30.4278,
+            "lon": -9.5981
+          }
+        ],
+        "legs": [
+          {
+            "route_id": "RTE-0061",
+            "from_id": "PLT-001",
+            "from_nom": "Plateforme Tanger Med",
+            "from_ville": "Tanger Med",
+            "to_id": "PLT-004",
+            "to_nom": "Plateforme Casablanca Port",
+            "to_ville": "Casablanca Port",
+            "mode_transport": "Maritime",
+            "distance_km": 413.1,
+            "cout_mad": 3082.88,
+            "delai_h": 14.94,
+            "fiabilite": 0.923,
+            "co2_kg": 66.1
+          },
+          {
+            "route_id": "RTE-0103",
+            "from_id": "PLT-004",
+            "from_nom": "Plateforme Casablanca Port",
+            "from_ville": "Casablanca Port",
+            "to_id": "PLT-021",
+            "to_nom": "Plateforme Agadir Souss",
+            "to_ville": "Agadir Souss",
+            "mode_transport": "Maritime",
+            "distance_km": 520.0,
+            "cout_mad": 4098.37,
+            "delai_h": 16.54,
+            "fiabilite": 0.887,
+            "co2_kg": 83.2
+          }
+        ],
+        "modes": [
+          "Maritime",
+          "Maritime"
+        ],
+        "hops": 2,
+        "cout_total_mad": 7181.25,
+        "delai_total_h": 31.48,
+        "distance_totale_km": 933.1,
+        "co2_total_kg": 149.3,
+        "fiabilite_globale": 0.8187,
+        "score_objectif": 7181.25
+      },
+      "delay": {
+        "nodes": [
+          "PLT-001",
+          "PLT-030",
+          "PLT-005",
+          "PLT-021"
+        ],
+        "steps_readable": [
+          "PLT-001 (Tanger Med)",
+          "PLT-030 (Algésiras Port)",
+          "PLT-005 (Casablanca Nouaceur)",
+          "PLT-021 (Agadir Souss)"
+        ],
+        "coordinates": [
+          {
+            "id": "PLT-001",
+            "nom": "Plateforme Tanger Med",
+            "ville": "Tanger Med",
+            "label": "Plateforme",
+            "lat": 35.8811,
+            "lon": -5.505
+          },
+          {
+            "id": "PLT-030",
+            "nom": "Plateforme Algésiras Port",
+            "ville": "Algésiras Port",
+            "label": "Plateforme",
+            "lat": 36.1408,
+            "lon": -5.4562
+          },
+          {
+            "id": "PLT-005",
+            "nom": "Plateforme Casablanca Nouaceur",
+            "ville": "Casablanca Nouaceur",
+            "label": "Plateforme",
+            "lat": 33.3675,
+            "lon": -7.5899
+          },
+          {
+            "id": "PLT-021",
+            "nom": "Plateforme Agadir Souss",
+            "ville": "Agadir Souss",
+            "label": "Plateforme",
+            "lat": 30.4278,
+            "lon": -9.5981
+          }
+        ],
+        "legs": [
+          {
+            "route_id": "RTE-0002",
+            "from_id": "PLT-001",
+            "from_nom": "Plateforme Tanger Med",
+            "from_ville": "Tanger Med",
+            "to_id": "PLT-030",
+            "to_nom": "Plateforme Algésiras Port",
+            "to_ville": "Algésiras Port",
+            "mode_transport": "Maritime",
+            "distance_km": 38.0,
+            "cout_mad": 1761.58,
+            "delai_h": 3.09,
+            "fiabilite": 0.828,
+            "co2_kg": 6.1
+          },
+          {
+            "route_id": "RTE-0007",
+            "from_id": "PLT-030",
+            "from_nom": "Plateforme Algésiras Port",
+            "from_ville": "Algésiras Port",
+            "to_id": "PLT-005",
+            "to_nom": "Plateforme Casablanca Nouaceur",
+            "to_ville": "Casablanca Nouaceur",
+            "mode_transport": "Aérien",
+            "distance_km": 383.0,
+            "cout_mad": 16582.55,
+            "delai_h": 1.5,
+            "fiabilite": 0.945,
+            "co2_kg": 919.2
+          },
+          {
+            "route_id": "RTE-0119",
+            "from_id": "PLT-005",
+            "from_nom": "Plateforme Casablanca Nouaceur",
+            "from_ville": "Casablanca Nouaceur",
+            "to_id": "PLT-021",
+            "to_nom": "Plateforme Agadir Souss",
+            "to_ville": "Agadir Souss",
+            "mode_transport": "Aérien",
+            "distance_km": 396.8,
+            "cout_mad": 15565.77,
+            "delai_h": 1.33,
+            "fiabilite": 0.981,
+            "co2_kg": 952.3
+          }
+        ],
+        "modes": [
+          "Maritime",
+          "Aérien",
+          "Aérien"
+        ],
+        "hops": 3,
+        "cout_total_mad": 33909.9,
+        "delai_total_h": 5.92,
+        "distance_totale_km": 817.8,
+        "co2_total_kg": 1877.6,
+        "fiabilite_globale": 0.7676,
+        "score_objectif": 5.92
+      },
+      "co2": {
+        "nodes": [
+          "PLT-001",
+          "PLT-004",
+          "PLT-021"
+        ],
+        "steps_readable": [
+          "PLT-001 (Tanger Med)",
+          "PLT-004 (Casablanca Port)",
+          "PLT-021 (Agadir Souss)"
+        ],
+        "coordinates": [
+          {
+            "id": "PLT-001",
+            "nom": "Plateforme Tanger Med",
+            "ville": "Tanger Med",
+            "label": "Plateforme",
+            "lat": 35.8811,
+            "lon": -5.505
+          },
+          {
+            "id": "PLT-004",
+            "nom": "Plateforme Casablanca Port",
+            "ville": "Casablanca Port",
+            "label": "Plateforme",
+            "lat": 33.6069,
+            "lon": -7.6114
+          },
+          {
+            "id": "PLT-021",
+            "nom": "Plateforme Agadir Souss",
+            "ville": "Agadir Souss",
+            "label": "Plateforme",
+            "lat": 30.4278,
+            "lon": -9.5981
+          }
+        ],
+        "legs": [
+          {
+            "route_id": "RTE-0061",
+            "from_id": "PLT-001",
+            "from_nom": "Plateforme Tanger Med",
+            "from_ville": "Tanger Med",
+            "to_id": "PLT-004",
+            "to_nom": "Plateforme Casablanca Port",
+            "to_ville": "Casablanca Port",
+            "mode_transport": "Maritime",
+            "distance_km": 413.1,
+            "cout_mad": 3082.88,
+            "delai_h": 14.94,
+            "fiabilite": 0.923,
+            "co2_kg": 66.1
+          },
+          {
+            "route_id": "RTE-0103",
+            "from_id": "PLT-004",
+            "from_nom": "Plateforme Casablanca Port",
+            "from_ville": "Casablanca Port",
+            "to_id": "PLT-021",
+            "to_nom": "Plateforme Agadir Souss",
+            "to_ville": "Agadir Souss",
+            "mode_transport": "Maritime",
+            "distance_km": 520.0,
+            "cout_mad": 4098.37,
+            "delai_h": 16.54,
+            "fiabilite": 0.887,
+            "co2_kg": 83.2
+          }
+        ],
+        "modes": [
+          "Maritime",
+          "Maritime"
+        ],
+        "hops": 2,
+        "cout_total_mad": 7181.25,
+        "delai_total_h": 31.48,
+        "distance_totale_km": 933.1,
+        "co2_total_kg": 149.3,
+        "fiabilite_globale": 0.8187,
+        "score_objectif": 149.3
+      }
+    }
+  },
+  "disruption_demo_casa_port": {
+    "failed_nodes": [
+      {
+        "id": "PLT-004",
+        "nom": "Plateforme Casablanca Port",
+        "ville": "Casablanca Port"
+      }
+    ],
+    "failed_routes": [],
+    "summary": {
+      "corridors_evalues": 9,
+      "corridors_inchanges": 4,
+      "corridors_reroutes": 5,
+      "corridors_rompus": 0,
+      "surcout_moyen_mad": 1543.1,
+      "surdelai_moyen_h": -0.98,
+      "commandes_exposees": 272,
+      "clients_exposes": 102,
+      "ca_expose_mad": 26264249.07,
+      "score_resilience_pct": 88.9
+    },
+    "corridor_impacts": [
+      {
+        "origin_id": "PLT-001",
+        "origin_ville": "Tanger Med",
+        "target_id": "PLT-012",
+        "target_ville": "Marrakech Sidi Ghanem",
+        "status": "REROUTE",
+        "before": {
+          "nodes": [
+            "PLT-001",
+            "PLT-004",
+            "PLT-008",
+            "PLT-013",
+            "PLT-012"
+          ],
+          "steps_readable": [
+            "PLT-001 (Tanger Med)",
+            "PLT-004 (Casablanca Port)",
+            "PLT-008 (El Jadida Jorf Lasfar)",
+            "PLT-013 (Safi Port)",
+            "PLT-012 (Marrakech Sidi Ghanem)"
+          ],
+          "coordinates": [
+            {
+              "id": "PLT-001",
+              "nom": "Plateforme Tanger Med",
+              "ville": "Tanger Med",
+              "label": "Plateforme",
+              "lat": 35.8811,
+              "lon": -5.505
+            },
+            {
+              "id": "PLT-004",
+              "nom": "Plateforme Casablanca Port",
+              "ville": "Casablanca Port",
+              "label": "Plateforme",
+              "lat": 33.6069,
+              "lon": -7.6114
+            },
+            {
+              "id": "PLT-008",
+              "nom": "Plateforme El Jadida Jorf Lasfar",
+              "ville": "El Jadida Jorf Lasfar",
+              "label": "Plateforme",
+              "lat": 33.1167,
+              "lon": -8.6333
+            },
+            {
+              "id": "PLT-013",
+              "nom": "Plateforme Safi Port",
+              "ville": "Safi Port",
+              "label": "Plateforme",
+              "lat": 32.2994,
+              "lon": -9.2372
+            },
+            {
+              "id": "PLT-012",
+              "nom": "Plateforme Marrakech Sidi Ghanem",
+              "ville": "Marrakech Sidi Ghanem",
+              "label": "Plateforme",
+              "lat": 31.6697,
+              "lon": -8.0347
+            }
+          ],
+          "legs": [
+            {
+              "route_id": "RTE-0059",
+              "from_id": "PLT-001",
+              "from_nom": "Plateforme Tanger Med",
+              "from_ville": "Tanger Med",
+              "to_id": "PLT-004",
+              "to_nom": "Plateforme Casablanca Port",
+              "to_ville": "Casablanca Port",
+              "mode_transport": "Ferroviaire",
+              "distance_km": 365.5,
+              "cout_mad": 3086.05,
+              "delai_h": 7.16,
+              "fiabilite": 0.98,
+              "co2_kg": 102.3
+            },
+            {
+              "route_id": "RTE-0095",
+              "from_id": "PLT-004",
+              "from_nom": "Plateforme Casablanca Port",
+              "from_ville": "Casablanca Port",
+              "to_id": "PLT-008",
+              "to_nom": "Plateforme El Jadida Jorf Lasfar",
+              "to_ville": "El Jadida Jorf Lasfar",
+              "mode_transport": "Routier",
+              "distance_km": 133.5,
+              "cout_mad": 1599.17,
+              "delai_h": 2.59,
+              "fiabilite": 0.961,
+              "co2_kg": 113.5
+            },
+            {
+              "route_id": "RTE-0125",
+              "from_id": "PLT-008",
+              "from_nom": "Plateforme El Jadida Jorf Lasfar",
+              "from_ville": "El Jadida Jorf Lasfar",
+              "to_id": "PLT-013",
+              "to_nom": "Plateforme Safi Port",
+              "to_ville": "Safi Port",
+              "mode_transport": "Routier",
+              "distance_km": 130.5,
+              "cout_mad": 1601.67,
+              "delai_h": 3.05,
+              "fiabilite": 0.881,
+              "co2_kg": 110.9
+            },
+            {
+              "route_id": "RTE-0158",
+              "from_id": "PLT-013",
+              "from_nom": "Plateforme Safi Port",
+              "from_ville": "Safi Port",
+              "to_id": "PLT-012",
+              "to_nom": "Plateforme Marrakech Sidi Ghanem",
+              "to_ville": "Marrakech Sidi Ghanem",
+              "mode_transport": "Routier",
+              "distance_km": 162.6,
+              "cout_mad": 1881.0,
+              "delai_h": 2.8,
+              "fiabilite": 0.969,
+              "co2_kg": 138.2
+            }
+          ],
+          "modes": [
+            "Ferroviaire",
+            "Routier",
+            "Routier",
+            "Routier"
+          ],
+          "hops": 4,
+          "cout_total_mad": 8167.89,
+          "delai_total_h": 15.6,
+          "distance_totale_km": 792.1,
+          "co2_total_kg": 464.9,
+          "fiabilite_globale": 0.804,
+          "score_objectif": 0.7957
+        },
+        "after": {
+          "nodes": [
+            "PLT-001",
+            "PLT-011",
+            "PLT-010",
+            "PLT-006",
+            "PLT-005",
+            "PLT-012"
+          ],
+          "steps_readable": [
+            "PLT-001 (Tanger Med)",
+            "PLT-011 (Kénitra Atlantic FZ)",
+            "PLT-010 (Rabat Salé)",
+            "PLT-006 (Casablanca Zenata)",
+            "PLT-005 (Casablanca Nouaceur)",
+            "PLT-012 (Marrakech Sidi Ghanem)"
+          ],
+          "coordinates": [
+            {
+              "id": "PLT-001",
+              "nom": "Plateforme Tanger Med",
+              "ville": "Tanger Med",
+              "label": "Plateforme",
+              "lat": 35.8811,
+              "lon": -5.505
+            },
+            {
+              "id": "PLT-011",
+              "nom": "Plateforme Kénitra Atlantic FZ",
+              "ville": "Kénitra Atlantic FZ",
+              "label": "Plateforme",
+              "lat": 34.261,
+              "lon": -6.5802
+            },
+            {
+              "id": "PLT-010",
+              "nom": "Plateforme Rabat Salé",
+              "ville": "Rabat Salé",
+              "label": "Plateforme",
+              "lat": 34.0209,
+              "lon": -6.8416
+            },
+            {
+              "id": "PLT-006",
+              "nom": "Plateforme Casablanca Zenata",
+              "ville": "Casablanca Zenata",
+              "label": "Plateforme",
+              "lat": 33.635,
+              "lon": -7.475
+            },
+            {
+              "id": "PLT-005",
+              "nom": "Plateforme Casablanca Nouaceur",
+              "ville": "Casablanca Nouaceur",
+              "label": "Plateforme",
+              "lat": 33.3675,
+              "lon": -7.5899
+            },
+            {
+              "id": "PLT-012",
+              "nom": "Plateforme Marrakech Sidi Ghanem",
+              "ville": "Marrakech Sidi Ghanem",
+              "label": "Plateforme",
+              "lat": 31.6697,
+              "lon": -8.0347
+            }
+          ],
+          "legs": [
+            {
+              "route_id": "RTE-0049",
+              "from_id": "PLT-001",
+              "from_nom": "Plateforme Tanger Med",
+              "from_ville": "Tanger Med",
+              "to_id": "PLT-011",
+              "to_nom": "Plateforme Kénitra Atlantic FZ",
+              "to_ville": "Kénitra Atlantic FZ",
+              "mode_transport": "Ferroviaire",
+              "distance_km": 235.7,
+              "cout_mad": 2298.87,
+              "delai_h": 5.65,
+              "fiabilite": 0.929,
+              "co2_kg": 66.0
+            },
+            {
+              "route_id": "RTE-0069",
+              "from_id": "PLT-011",
+              "from_nom": "Plateforme Kénitra Atlantic FZ",
+              "from_ville": "Kénitra Atlantic FZ",
+              "to_id": "PLT-010",
+              "to_nom": "Plateforme Rabat Salé",
+              "to_ville": "Rabat Salé",
+              "mode_transport": "Routier",
+              "distance_km": 43.8,
+              "cout_mad": 723.26,
+              "delai_h": 1.18,
+              "fiabilite": 0.96,
+              "co2_kg": 37.2
+            },
+            {
+              "route_id": "RTE-0081",
+              "from_id": "PLT-010",
+              "from_nom": "Plateforme Rabat Salé",
+              "from_ville": "Rabat Salé",
+              "to_id": "PLT-006",
+              "to_nom": "Plateforme Casablanca Zenata",
+              "to_ville": "Casablanca Zenata",
+              "mode_transport": "Ferroviaire",
+              "distance_km": 83.5,
+              "cout_mad": 1538.82,
+              "delai_h": 2.05,
+              "fiabilite": 0.978,
+              "co2_kg": 23.4
+            },
+            {
+              "route_id": "RTE-0105",
+              "from_id": "PLT-006",
+              "from_nom": "Plateforme Casablanca Zenata",
+              "from_ville": "Casablanca Zenata",
+              "to_id": "PLT-005",
+              "to_nom": "Plateforme Casablanca Nouaceur",
+              "to_ville": "Casablanca Nouaceur",
+              "mode_transport": "Routier",
+              "distance_km": 38.6,
+              "cout_mad": 676.61,
+              "delai_h": 0.91,
+              "fiabilite": 0.882,
+              "co2_kg": 32.8
+            },
+            {
+              "route_id": "RTE-0113",
+              "from_id": "PLT-005",
+              "from_nom": "Plateforme Casablanca Nouaceur",
+              "from_ville": "Casablanca Nouaceur",
+              "to_id": "PLT-012",
+              "to_nom": "Plateforme Marrakech Sidi Ghanem",
+              "to_ville": "Marrakech Sidi Ghanem",
+              "mode_transport": "Routier",
+              "distance_km": 235.8,
+              "cout_mad": 2742.79,
+              "delai_h": 4.68,
+              "fiabilite": 0.911,
+              "co2_kg": 200.4
+            }
+          ],
+          "modes": [
+            "Ferroviaire",
+            "Routier",
+            "Ferroviaire",
+            "Routier",
+            "Routier"
+          ],
+          "hops": 5,
+          "cout_total_mad": 7980.35,
+          "delai_total_h": 14.47,
+          "distance_totale_km": 637.4,
+          "co2_total_kg": 359.8,
+          "fiabilite_globale": 0.7008,
+          "score_objectif": 0.9004
+        },
+        "delta_cost_mad": -187.54,
+        "delta_delay_h": -1.13
+      },
+      {
+        "origin_id": "PLT-001",
+        "origin_ville": "Tanger Med",
+        "target_id": "PLT-021",
+        "target_ville": "Agadir Souss",
+        "status": "REROUTE",
+        "before": {
+          "nodes": [
+            "PLT-001",
+            "PLT-004",
+            "PLT-021"
+          ],
+          "steps_readable": [
+            "PLT-001 (Tanger Med)",
+            "PLT-004 (Casablanca Port)",
+            "PLT-021 (Agadir Souss)"
+          ],
+          "coordinates": [
+            {
+              "id": "PLT-001",
+              "nom": "Plateforme Tanger Med",
+              "ville": "Tanger Med",
+              "label": "Plateforme",
+              "lat": 35.8811,
+              "lon": -5.505
+            },
+            {
+              "id": "PLT-004",
+              "nom": "Plateforme Casablanca Port",
+              "ville": "Casablanca Port",
+              "label": "Plateforme",
+              "lat": 33.6069,
+              "lon": -7.6114
+            },
+            {
+              "id": "PLT-021",
+              "nom": "Plateforme Agadir Souss",
+              "ville": "Agadir Souss",
+              "label": "Plateforme",
+              "lat": 30.4278,
+              "lon": -9.5981
+            }
+          ],
+          "legs": [
+            {
+              "route_id": "RTE-0059",
+              "from_id": "PLT-001",
+              "from_nom": "Plateforme Tanger Med",
+              "from_ville": "Tanger Med",
+              "to_id": "PLT-004",
+              "to_nom": "Plateforme Casablanca Port",
+              "to_ville": "Casablanca Port",
+              "mode_transport": "Ferroviaire",
+              "distance_km": 365.5,
+              "cout_mad": 3086.05,
+              "delai_h": 7.16,
+              "fiabilite": 0.98,
+              "co2_kg": 102.3
+            },
+            {
+              "route_id": "RTE-0101",
+              "from_id": "PLT-004",
+              "from_nom": "Plateforme Casablanca Port",
+              "from_ville": "Casablanca Port",
+              "to_id": "PLT-021",
+              "to_nom": "Plateforme Agadir Souss",
+              "to_ville": "Agadir Souss",
+              "mode_transport": "Routier",
+              "distance_km": 488.0,
+              "cout_mad": 5369.88,
+              "delai_h": 7.97,
+              "fiabilite": 0.895,
+              "co2_kg": 414.8
+            }
+          ],
+          "modes": [
+            "Ferroviaire",
+            "Routier"
+          ],
+          "hops": 2,
+          "cout_total_mad": 8455.93,
+          "delai_total_h": 15.13,
+          "distance_totale_km": 853.5,
+          "co2_total_kg": 517.1,
+          "fiabilite_globale": 0.8771,
+          "score_objectif": 0.7154
+        },
+        "after": {
+          "nodes": [
+            "PLT-001",
+            "PLT-011",
+            "PLT-010",
+            "PLT-006",
+            "PLT-005",
+            "PLT-021"
+          ],
+          "steps_readable": [
+            "PLT-001 (Tanger Med)",
+            "PLT-011 (Kénitra Atlantic FZ)",
+            "PLT-010 (Rabat Salé)",
+            "PLT-006 (Casablanca Zenata)",
+            "PLT-005 (Casablanca Nouaceur)",
+            "PLT-021 (Agadir Souss)"
+          ],
+          "coordinates": [
+            {
+              "id": "PLT-001",
+              "nom": "Plateforme Tanger Med",
+              "ville": "Tanger Med",
+              "label": "Plateforme",
+              "lat": 35.8811,
+              "lon": -5.505
+            },
+            {
+              "id": "PLT-011",
+              "nom": "Plateforme Kénitra Atlantic FZ",
+              "ville": "Kénitra Atlantic FZ",
+              "label": "Plateforme",
+              "lat": 34.261,
+              "lon": -6.5802
+            },
+            {
+              "id": "PLT-010",
+              "nom": "Plateforme Rabat Salé",
+              "ville": "Rabat Salé",
+              "label": "Plateforme",
+              "lat": 34.0209,
+              "lon": -6.8416
+            },
+            {
+              "id": "PLT-006",
+              "nom": "Plateforme Casablanca Zenata",
+              "ville": "Casablanca Zenata",
+              "label": "Plateforme",
+              "lat": 33.635,
+              "lon": -7.475
+            },
+            {
+              "id": "PLT-005",
+              "nom": "Plateforme Casablanca Nouaceur",
+              "ville": "Casablanca Nouaceur",
+              "label": "Plateforme",
+              "lat": 33.3675,
+              "lon": -7.5899
+            },
+            {
+              "id": "PLT-021",
+              "nom": "Plateforme Agadir Souss",
+              "ville": "Agadir Souss",
+              "label": "Plateforme",
+              "lat": 30.4278,
+              "lon": -9.5981
+            }
+          ],
+          "legs": [
+            {
+              "route_id": "RTE-0049",
+              "from_id": "PLT-001",
+              "from_nom": "Plateforme Tanger Med",
+              "from_ville": "Tanger Med",
+              "to_id": "PLT-011",
+              "to_nom": "Plateforme Kénitra Atlantic FZ",
+              "to_ville": "Kénitra Atlantic FZ",
+              "mode_transport": "Ferroviaire",
+              "distance_km": 235.7,
+              "cout_mad": 2298.87,
+              "delai_h": 5.65,
+              "fiabilite": 0.929,
+              "co2_kg": 66.0
+            },
+            {
+              "route_id": "RTE-0069",
+              "from_id": "PLT-011",
+              "from_nom": "Plateforme Kénitra Atlantic FZ",
+              "from_ville": "Kénitra Atlantic FZ",
+              "to_id": "PLT-010",
+              "to_nom": "Plateforme Rabat Salé",
+              "to_ville": "Rabat Salé",
+              "mode_transport": "Routier",
+              "distance_km": 43.8,
+              "cout_mad": 723.26,
+              "delai_h": 1.18,
+              "fiabilite": 0.96,
+              "co2_kg": 37.2
+            },
+            {
+              "route_id": "RTE-0081",
+              "from_id": "PLT-010",
+              "from_nom": "Plateforme Rabat Salé",
+              "from_ville": "Rabat Salé",
+              "to_id": "PLT-006",
+              "to_nom": "Plateforme Casablanca Zenata",
+              "to_ville": "Casablanca Zenata",
+              "mode_transport": "Ferroviaire",
+              "distance_km": 83.5,
+              "cout_mad": 1538.82,
+              "delai_h": 2.05,
+              "fiabilite": 0.978,
+              "co2_kg": 23.4
+            },
+            {
+              "route_id": "RTE-0105",
+              "from_id": "PLT-006",
+              "from_nom": "Plateforme Casablanca Zenata",
+              "from_ville": "Casablanca Zenata",
+              "to_id": "PLT-005",
+              "to_nom": "Plateforme Casablanca Nouaceur",
+              "to_ville": "Casablanca Nouaceur",
+              "mode_transport": "Routier",
+              "distance_km": 38.6,
+              "cout_mad": 676.61,
+              "delai_h": 0.91,
+              "fiabilite": 0.882,
+              "co2_kg": 32.8
+            },
+            {
+              "route_id": "RTE-0117",
+              "from_id": "PLT-005",
+              "from_nom": "Plateforme Casablanca Nouaceur",
+              "from_ville": "Casablanca Nouaceur",
+              "to_id": "PLT-021",
+              "to_nom": "Plateforme Agadir Souss",
+              "to_ville": "Agadir Souss",
+              "mode_transport": "Routier",
+              "distance_km": 461.0,
+              "cout_mad": 5124.63,
+              "delai_h": 8.05,
+              "fiabilite": 0.897,
+              "co2_kg": 391.8
+            }
+          ],
+          "modes": [
+            "Ferroviaire",
+            "Routier",
+            "Ferroviaire",
+            "Routier",
+            "Routier"
+          ],
+          "hops": 5,
+          "cout_total_mad": 10362.19,
+          "delai_total_h": 17.84,
+          "distance_totale_km": 862.6,
+          "co2_total_kg": 551.2,
+          "fiabilite_globale": 0.6901,
+          "score_objectif": 1.0658
+        },
+        "delta_cost_mad": 1906.26,
+        "delta_delay_h": 2.71
+      },
+      {
+        "origin_id": "PLT-001",
+        "origin_ville": "Tanger Med",
+        "target_id": "PLT-018",
+        "target_ville": "Oujda Technopole",
+        "status": "INCHANGE",
+        "before": {
+          "nodes": [
+            "PLT-001",
+            "PLT-019",
+            "PLT-018"
+          ],
+          "steps_readable": [
+            "PLT-001 (Tanger Med)",
+            "PLT-019 (Nador West Med)",
+            "PLT-018 (Oujda Technopole)"
+          ],
+          "coordinates": [
+            {
+              "id": "PLT-001",
+              "nom": "Plateforme Tanger Med",
+              "ville": "Tanger Med",
+              "label": "Plateforme",
+              "lat": 35.8811,
+              "lon": -5.505
+            },
+            {
+              "id": "PLT-019",
+              "nom": "Plateforme Nador West Med",
+              "ville": "Nador West Med",
+              "label": "Plateforme",
+              "lat": 35.1681,
+              "lon": -2.9335
+            },
+            {
+              "id": "PLT-018",
+              "nom": "Plateforme Oujda Technopole",
+              "ville": "Oujda Technopole",
+              "label": "Plateforme",
+              "lat": 34.6814,
+              "lon": -1.9086
+            }
+          ],
+          "legs": [
+            {
+              "route_id": "RTE-0053",
+              "from_id": "PLT-001",
+              "from_nom": "Plateforme Tanger Med",
+              "from_ville": "Tanger Med",
+              "to_id": "PLT-019",
+              "to_nom": "Plateforme Nador West Med",
+              "to_ville": "Nador West Med",
+              "mode_transport": "Ferroviaire",
+              "distance_km": 282.7,
+              "cout_mad": 2406.93,
+              "delai_h": 4.51,
+              "fiabilite": 0.933,
+              "co2_kg": 79.2
+            },
+            {
+              "route_id": "RTE-0149",
+              "from_id": "PLT-019",
+              "from_nom": "Plateforme Nador West Med",
+              "from_ville": "Nador West Med",
+              "to_id": "PLT-018",
+              "to_nom": "Plateforme Oujda Technopole",
+              "to_ville": "Oujda Technopole",
+              "mode_transport": "Routier",
+              "distance_km": 131.8,
+              "cout_mad": 1527.29,
+              "delai_h": 2.9,
+              "fiabilite": 0.965,
+              "co2_kg": 112.0
+            }
+          ],
+          "modes": [
+            "Ferroviaire",
+            "Routier"
+          ],
+          "hops": 2,
+          "cout_total_mad": 3934.22,
+          "delai_total_h": 7.41,
+          "distance_totale_km": 414.5,
+          "co2_total_kg": 191.2,
+          "fiabilite_globale": 0.9003,
+          "score_objectif": 0.3829
+        },
+        "after": {
+          "nodes": [
+            "PLT-001",
+            "PLT-019",
+            "PLT-018"
+          ],
+          "steps_readable": [
+            "PLT-001 (Tanger Med)",
+            "PLT-019 (Nador West Med)",
+            "PLT-018 (Oujda Technopole)"
+          ],
+          "coordinates": [
+            {
+              "id": "PLT-001",
+              "nom": "Plateforme Tanger Med",
+              "ville": "Tanger Med",
+              "label": "Plateforme",
+              "lat": 35.8811,
+              "lon": -5.505
+            },
+            {
+              "id": "PLT-019",
+              "nom": "Plateforme Nador West Med",
+              "ville": "Nador West Med",
+              "label": "Plateforme",
+              "lat": 35.1681,
+              "lon": -2.9335
+            },
+            {
+              "id": "PLT-018",
+              "nom": "Plateforme Oujda Technopole",
+              "ville": "Oujda Technopole",
+              "label": "Plateforme",
+              "lat": 34.6814,
+              "lon": -1.9086
+            }
+          ],
+          "legs": [
+            {
+              "route_id": "RTE-0053",
+              "from_id": "PLT-001",
+              "from_nom": "Plateforme Tanger Med",
+              "from_ville": "Tanger Med",
+              "to_id": "PLT-019",
+              "to_nom": "Plateforme Nador West Med",
+              "to_ville": "Nador West Med",
+              "mode_transport": "Ferroviaire",
+              "distance_km": 282.7,
+              "cout_mad": 2406.93,
+              "delai_h": 4.51,
+              "fiabilite": 0.933,
+              "co2_kg": 79.2
+            },
+            {
+              "route_id": "RTE-0149",
+              "from_id": "PLT-019",
+              "from_nom": "Plateforme Nador West Med",
+              "from_ville": "Nador West Med",
+              "to_id": "PLT-018",
+              "to_nom": "Plateforme Oujda Technopole",
+              "to_ville": "Oujda Technopole",
+              "mode_transport": "Routier",
+              "distance_km": 131.8,
+              "cout_mad": 1527.29,
+              "delai_h": 2.9,
+              "fiabilite": 0.965,
+              "co2_kg": 112.0
+            }
+          ],
+          "modes": [
+            "Ferroviaire",
+            "Routier"
+          ],
+          "hops": 2,
+          "cout_total_mad": 3934.22,
+          "delai_total_h": 7.41,
+          "distance_totale_km": 414.5,
+          "co2_total_kg": 191.2,
+          "fiabilite_globale": 0.9003,
+          "score_objectif": 0.3829
+        },
+        "delta_cost_mad": 0.0,
+        "delta_delay_h": 0.0
+      },
+      {
+        "origin_id": "PLT-001",
+        "origin_ville": "Tanger Med",
+        "target_id": "PLT-028",
+        "target_ville": "Laâyoune Port",
+        "status": "REROUTE",
+        "before": {
+          "nodes": [
+            "PLT-001",
+            "PLT-004",
+            "PLT-021",
+            "PLT-036",
+            "PLT-022",
+            "ENT-028",
+            "PLT-028"
+          ],
+          "steps_readable": [
+            "PLT-001 (Tanger Med)",
+            "PLT-004 (Casablanca Port)",
+            "PLT-021 (Agadir Souss)",
+            "PLT-036 (Agadir Souss)",
+            "PLT-022 (Tiznit)",
+            "ENT-028 (Laâyoune Port)",
+            "PLT-028 (Laâyoune Port)"
+          ],
+          "coordinates": [
+            {
+              "id": "PLT-001",
+              "nom": "Plateforme Tanger Med",
+              "ville": "Tanger Med",
+              "label": "Plateforme",
+              "lat": 35.8811,
+              "lon": -5.505
+            },
+            {
+              "id": "PLT-004",
+              "nom": "Plateforme Casablanca Port",
+              "ville": "Casablanca Port",
+              "label": "Plateforme",
+              "lat": 33.6069,
+              "lon": -7.6114
+            },
+            {
+              "id": "PLT-021",
+              "nom": "Plateforme Agadir Souss",
+              "ville": "Agadir Souss",
+              "label": "Plateforme",
+              "lat": 30.4278,
+              "lon": -9.5981
+            },
+            {
+              "id": "PLT-036",
+              "nom": "Hub Cross-Dock Agadir Souss #1",
+              "ville": "Agadir Souss",
+              "label": "Plateforme",
+              "lat": 30.3175,
+              "lon": -9.7107
+            },
+            {
+              "id": "PLT-022",
+              "nom": "Plateforme Tiznit",
+              "ville": "Tiznit",
+              "label": "Plateforme",
+              "lat": 29.6974,
+              "lon": -9.7316
+            },
+            {
+              "id": "ENT-028",
+              "nom": "Entrepôt Laâyoune Port Zone 1",
+              "ville": "Laâyoune Port",
+              "label": "Entrepot",
+              "lat": 27.2125,
+              "lon": -13.1679
+            },
+            {
+              "id": "PLT-028",
+              "nom": "Plateforme Laâyoune Port",
+              "ville": "Laâyoune Port",
+              "label": "Plateforme",
+              "lat": 27.1536,
+              "lon": -13.2033
+            }
+          ],
+          "legs": [
+            {
+              "route_id": "RTE-0059",
+              "from_id": "PLT-001",
+              "from_nom": "Plateforme Tanger Med",
+              "from_ville": "Tanger Med",
+              "to_id": "PLT-004",
+              "to_nom": "Plateforme Casablanca Port",
+              "to_ville": "Casablanca Port",
+              "mode_transport": "Ferroviaire",
+              "distance_km": 365.5,
+              "cout_mad": 3086.05,
+              "delai_h": 7.16,
+              "fiabilite": 0.98,
+              "co2_kg": 102.3
+            },
+            {
+              "route_id": "RTE-0101",
+              "from_id": "PLT-004",
+              "from_nom": "Plateforme Casablanca Port",
+              "from_ville": "Casablanca Port",
+              "to_id": "PLT-021",
+              "to_nom": "Plateforme Agadir Souss",
+              "to_ville": "Agadir Souss",
+              "mode_transport": "Routier",
+              "distance_km": 488.0,
+              "cout_mad": 5369.88,
+              "delai_h": 7.97,
+              "fiabilite": 0.895,
+              "co2_kg": 414.8
+            },
+            {
+              "route_id": "RTE-0175",
+              "from_id": "PLT-021",
+              "from_nom": "Plateforme Agadir Souss",
+              "from_ville": "Agadir Souss",
+              "to_id": "PLT-036",
+              "to_nom": "Hub Cross-Dock Agadir Souss #1",
+              "to_ville": "Agadir Souss",
+              "mode_transport": "Routier",
+              "distance_km": 19.9,
+              "cout_mad": 558.64,
+              "delai_h": 1.5,
+              "fiabilite": 0.867,
+              "co2_kg": 16.9
+            },
+            {
+              "route_id": "RTE-0178",
+              "from_id": "PLT-036",
+              "from_nom": "Hub Cross-Dock Agadir Souss #1",
+              "from_ville": "Agadir Souss",
+              "to_id": "PLT-022",
+              "to_nom": "Plateforme Tiznit",
+              "to_ville": "Tiznit",
+              "mode_transport": "Routier",
+              "distance_km": 84.2,
+              "cout_mad": 1105.27,
+              "delai_h": 1.93,
+              "fiabilite": 0.931,
+              "co2_kg": 71.6
+            },
+            {
+              "route_id": "RTE-0515",
+              "from_id": "PLT-022",
+              "from_nom": "Plateforme Tiznit",
+              "from_ville": "Tiznit",
+              "to_id": "ENT-028",
+              "to_nom": "Entrepôt Laâyoune Port Zone 1",
+              "to_ville": "Laâyoune Port",
+              "mode_transport": "Routier",
+              "distance_km": 530.6,
+              "cout_mad": 4870.83,
+              "delai_h": 9.08,
+              "fiabilite": 0.959,
+              "co2_kg": 451.0
+            },
+            {
+              "route_id": "RTE-0512",
+              "from_id": "ENT-028",
+              "from_nom": "Entrepôt Laâyoune Port Zone 1",
+              "from_ville": "Laâyoune Port",
+              "to_id": "PLT-028",
+              "to_nom": "Plateforme Laâyoune Port",
+              "to_ville": "Laâyoune Port",
+              "mode_transport": "Routier",
+              "distance_km": 9.8,
+              "cout_mad": 420.1,
+              "delai_h": 0.56,
+              "fiabilite": 0.968,
+              "co2_kg": 8.3
+            }
+          ],
+          "modes": [
+            "Ferroviaire",
+            "Routier",
+            "Routier",
+            "Routier",
+            "Routier",
+            "Routier"
+          ],
+          "hops": 6,
+          "cout_total_mad": 15410.77,
+          "delai_total_h": 28.2,
+          "distance_totale_km": 1498.0,
+          "co2_total_kg": 1064.9,
+          "fiabilite_globale": 0.6572,
+          "score_objectif": 1.4864
+        },
+        "after": {
+          "nodes": [
+            "PLT-001",
+            "PLT-011",
+            "PLT-010",
+            "PLT-006",
+            "PLT-005",
+            "PLT-021",
+            "PLT-036",
+            "PLT-022",
+            "ENT-028",
+            "PLT-028"
+          ],
+          "steps_readable": [
+            "PLT-001 (Tanger Med)",
+            "PLT-011 (Kénitra Atlantic FZ)",
+            "PLT-010 (Rabat Salé)",
+            "PLT-006 (Casablanca Zenata)",
+            "PLT-005 (Casablanca Nouaceur)",
+            "PLT-021 (Agadir Souss)",
+            "PLT-036 (Agadir Souss)",
+            "PLT-022 (Tiznit)",
+            "ENT-028 (Laâyoune Port)",
+            "PLT-028 (Laâyoune Port)"
+          ],
+          "coordinates": [
+            {
+              "id": "PLT-001",
+              "nom": "Plateforme Tanger Med",
+              "ville": "Tanger Med",
+              "label": "Plateforme",
+              "lat": 35.8811,
+              "lon": -5.505
+            },
+            {
+              "id": "PLT-011",
+              "nom": "Plateforme Kénitra Atlantic FZ",
+              "ville": "Kénitra Atlantic FZ",
+              "label": "Plateforme",
+              "lat": 34.261,
+              "lon": -6.5802
+            },
+            {
+              "id": "PLT-010",
+              "nom": "Plateforme Rabat Salé",
+              "ville": "Rabat Salé",
+              "label": "Plateforme",
+              "lat": 34.0209,
+              "lon": -6.8416
+            },
+            {
+              "id": "PLT-006",
+              "nom": "Plateforme Casablanca Zenata",
+              "ville": "Casablanca Zenata",
+              "label": "Plateforme",
+              "lat": 33.635,
+              "lon": -7.475
+            },
+            {
+              "id": "PLT-005",
+              "nom": "Plateforme Casablanca Nouaceur",
+              "ville": "Casablanca Nouaceur",
+              "label": "Plateforme",
+              "lat": 33.3675,
+              "lon": -7.5899
+            },
+            {
+              "id": "PLT-021",
+              "nom": "Plateforme Agadir Souss",
+              "ville": "Agadir Souss",
+              "label": "Plateforme",
+              "lat": 30.4278,
+              "lon": -9.5981
+            },
+            {
+              "id": "PLT-036",
+              "nom": "Hub Cross-Dock Agadir Souss #1",
+              "ville": "Agadir Souss",
+              "label": "Plateforme",
+              "lat": 30.3175,
+              "lon": -9.7107
+            },
+            {
+              "id": "PLT-022",
+              "nom": "Plateforme Tiznit",
+              "ville": "Tiznit",
+              "label": "Plateforme",
+              "lat": 29.6974,
+              "lon": -9.7316
+            },
+            {
+              "id": "ENT-028",
+              "nom": "Entrepôt Laâyoune Port Zone 1",
+              "ville": "Laâyoune Port",
+              "label": "Entrepot",
+              "lat": 27.2125,
+              "lon": -13.1679
+            },
+            {
+              "id": "PLT-028",
+              "nom": "Plateforme Laâyoune Port",
+              "ville": "Laâyoune Port",
+              "label": "Plateforme",
+              "lat": 27.1536,
+              "lon": -13.2033
+            }
+          ],
+          "legs": [
+            {
+              "route_id": "RTE-0049",
+              "from_id": "PLT-001",
+              "from_nom": "Plateforme Tanger Med",
+              "from_ville": "Tanger Med",
+              "to_id": "PLT-011",
+              "to_nom": "Plateforme Kénitra Atlantic FZ",
+              "to_ville": "Kénitra Atlantic FZ",
+              "mode_transport": "Ferroviaire",
+              "distance_km": 235.7,
+              "cout_mad": 2298.87,
+              "delai_h": 5.65,
+              "fiabilite": 0.929,
+              "co2_kg": 66.0
+            },
+            {
+              "route_id": "RTE-0069",
+              "from_id": "PLT-011",
+              "from_nom": "Plateforme Kénitra Atlantic FZ",
+              "from_ville": "Kénitra Atlantic FZ",
+              "to_id": "PLT-010",
+              "to_nom": "Plateforme Rabat Salé",
+              "to_ville": "Rabat Salé",
+              "mode_transport": "Routier",
+              "distance_km": 43.8,
+              "cout_mad": 723.26,
+              "delai_h": 1.18,
+              "fiabilite": 0.96,
+              "co2_kg": 37.2
+            },
+            {
+              "route_id": "RTE-0081",
+              "from_id": "PLT-010",
+              "from_nom": "Plateforme Rabat Salé",
+              "from_ville": "Rabat Salé",
+              "to_id": "PLT-006",
+              "to_nom": "Plateforme Casablanca Zenata",
+              "to_ville": "Casablanca Zenata",
+              "mode_transport": "Ferroviaire",
+              "distance_km": 83.5,
+              "cout_mad": 1538.82,
+              "delai_h": 2.05,
+              "fiabilite": 0.978,
+              "co2_kg": 23.4
+            },
+            {
+              "route_id": "RTE-0105",
+              "from_id": "PLT-006",
+              "from_nom": "Plateforme Casablanca Zenata",
+              "from_ville": "Casablanca Zenata",
+              "to_id": "PLT-005",
+              "to_nom": "Plateforme Casablanca Nouaceur",
+              "to_ville": "Casablanca Nouaceur",
+              "mode_transport": "Routier",
+              "distance_km": 38.6,
+              "cout_mad": 676.61,
+              "delai_h": 0.91,
+              "fiabilite": 0.882,
+              "co2_kg": 32.8
+            },
+            {
+              "route_id": "RTE-0117",
+              "from_id": "PLT-005",
+              "from_nom": "Plateforme Casablanca Nouaceur",
+              "from_ville": "Casablanca Nouaceur",
+              "to_id": "PLT-021",
+              "to_nom": "Plateforme Agadir Souss",
+              "to_ville": "Agadir Souss",
+              "mode_transport": "Routier",
+              "distance_km": 461.0,
+              "cout_mad": 5124.63,
+              "delai_h": 8.05,
+              "fiabilite": 0.897,
+              "co2_kg": 391.8
+            },
+            {
+              "route_id": "RTE-0175",
+              "from_id": "PLT-021",
+              "from_nom": "Plateforme Agadir Souss",
+              "from_ville": "Agadir Souss",
+              "to_id": "PLT-036",
+              "to_nom": "Hub Cross-Dock Agadir Souss #1",
+              "to_ville": "Agadir Souss",
+              "mode_transport": "Routier",
+              "distance_km": 19.9,
+              "cout_mad": 558.64,
+              "delai_h": 1.5,
+              "fiabilite": 0.867,
+              "co2_kg": 16.9
+            },
+            {
+              "route_id": "RTE-0178",
+              "from_id": "PLT-036",
+              "from_nom": "Hub Cross-Dock Agadir Souss #1",
+              "from_ville": "Agadir Souss",
+              "to_id": "PLT-022",
+              "to_nom": "Plateforme Tiznit",
+              "to_ville": "Tiznit",
+              "mode_transport": "Routier",
+              "distance_km": 84.2,
+              "cout_mad": 1105.27,
+              "delai_h": 1.93,
+              "fiabilite": 0.931,
+              "co2_kg": 71.6
+            },
+            {
+              "route_id": "RTE-0515",
+              "from_id": "PLT-022",
+              "from_nom": "Plateforme Tiznit",
+              "from_ville": "Tiznit",
+              "to_id": "ENT-028",
+              "to_nom": "Entrepôt Laâyoune Port Zone 1",
+              "to_ville": "Laâyoune Port",
+              "mode_transport": "Routier",
+              "distance_km": 530.6,
+              "cout_mad": 4870.83,
+              "delai_h": 9.08,
+              "fiabilite": 0.959,
+              "co2_kg": 451.0
+            },
+            {
+              "route_id": "RTE-0512",
+              "from_id": "ENT-028",
+              "from_nom": "Entrepôt Laâyoune Port Zone 1",
+              "from_ville": "Laâyoune Port",
+              "to_id": "PLT-028",
+              "to_nom": "Plateforme Laâyoune Port",
+              "to_ville": "Laâyoune Port",
+              "mode_transport": "Routier",
+              "distance_km": 9.8,
+              "cout_mad": 420.1,
+              "delai_h": 0.56,
+              "fiabilite": 0.968,
+              "co2_kg": 8.3
+            }
+          ],
+          "modes": [
+            "Ferroviaire",
+            "Routier",
+            "Ferroviaire",
+            "Routier",
+            "Routier",
+            "Routier",
+            "Routier",
+            "Routier",
+            "Routier"
+          ],
+          "hops": 9,
+          "cout_total_mad": 17317.03,
+          "delai_total_h": 30.91,
+          "distance_totale_km": 1507.1,
+          "co2_total_kg": 1099.0,
+          "fiabilite_globale": 0.5171,
+          "score_objectif": 1.8368
+        },
+        "delta_cost_mad": 1906.26,
+        "delta_delay_h": 2.71
+      },
+      {
+        "origin_id": "PLT-030",
+        "origin_ville": "Algésiras Port",
+        "target_id": "PLT-006",
+        "target_ville": "Casablanca Zenata",
+        "status": "REROUTE",
+        "before": {
+          "nodes": [
+            "PLT-030",
+            "PLT-004",
+            "PLT-006"
+          ],
+          "steps_readable": [
+            "PLT-030 (Algésiras Port)",
+            "PLT-004 (Casablanca Port)",
+            "PLT-006 (Casablanca Zenata)"
+          ],
+          "coordinates": [
+            {
+              "id": "PLT-030",
+              "nom": "Plateforme Algésiras Port",
+              "ville": "Algésiras Port",
+              "label": "Plateforme",
+              "lat": 36.1408,
+              "lon": -5.4562
+            },
+            {
+              "id": "PLT-004",
+              "nom": "Plateforme Casablanca Port",
+              "ville": "Casablanca Port",
+              "label": "Plateforme",
+              "lat": 33.6069,
+              "lon": -7.6114
+            },
+            {
+              "id": "PLT-006",
+              "nom": "Plateforme Casablanca Zenata",
+              "ville": "Casablanca Zenata",
+              "label": "Plateforme",
+              "lat": 33.635,
+              "lon": -7.475
+            }
+          ],
+          "legs": [
+            {
+              "route_id": "RTE-0003",
+              "from_id": "PLT-030",
+              "from_nom": "Plateforme Algésiras Port",
+              "from_ville": "Algésiras Port",
+              "to_id": "PLT-004",
+              "to_nom": "Plateforme Casablanca Port",
+              "to_ville": "Casablanca Port",
+              "mode_transport": "Maritime",
+              "distance_km": 446.6,
+              "cout_mad": 3464.98,
+              "delai_h": 15.1,
+              "fiabilite": 0.862,
+              "co2_kg": 71.5
+            },
+            {
+              "route_id": "RTE-0091",
+              "from_id": "PLT-004",
+              "from_nom": "Plateforme Casablanca Port",
+              "from_ville": "Casablanca Port",
+              "to_id": "PLT-006",
+              "to_nom": "Plateforme Casablanca Zenata",
+              "to_ville": "Casablanca Zenata",
+              "mode_transport": "Routier",
+              "distance_km": 15.9,
+              "cout_mad": 459.92,
+              "delai_h": 0.78,
+              "fiabilite": 0.912,
+              "co2_kg": 13.5
+            }
+          ],
+          "modes": [
+            "Maritime",
+            "Routier"
+          ],
+          "hops": 2,
+          "cout_total_mad": 3924.9,
+          "delai_total_h": 15.88,
+          "distance_totale_km": 462.5,
+          "co2_total_kg": 85.0,
+          "fiabilite_globale": 0.7861,
+          "score_objectif": 0.6477
+        },
+        "after": {
+          "nodes": [
+            "PLT-030",
+            "PLT-001",
+            "PLT-011",
+            "PLT-010",
+            "PLT-006"
+          ],
+          "steps_readable": [
+            "PLT-030 (Algésiras Port)",
+            "PLT-001 (Tanger Med)",
+            "PLT-011 (Kénitra Atlantic FZ)",
+            "PLT-010 (Rabat Salé)",
+            "PLT-006 (Casablanca Zenata)"
+          ],
+          "coordinates": [
+            {
+              "id": "PLT-030",
+              "nom": "Plateforme Algésiras Port",
+              "ville": "Algésiras Port",
+              "label": "Plateforme",
+              "lat": 36.1408,
+              "lon": -5.4562
+            },
+            {
+              "id": "PLT-001",
+              "nom": "Plateforme Tanger Med",
+              "ville": "Tanger Med",
+              "label": "Plateforme",
+              "lat": 35.8811,
+              "lon": -5.505
+            },
+            {
+              "id": "PLT-011",
+              "nom": "Plateforme Kénitra Atlantic FZ",
+              "ville": "Kénitra Atlantic FZ",
+              "label": "Plateforme",
+              "lat": 34.261,
+              "lon": -6.5802
+            },
+            {
+              "id": "PLT-010",
+              "nom": "Plateforme Rabat Salé",
+              "ville": "Rabat Salé",
+              "label": "Plateforme",
+              "lat": 34.0209,
+              "lon": -6.8416
+            },
+            {
+              "id": "PLT-006",
+              "nom": "Plateforme Casablanca Zenata",
+              "ville": "Casablanca Zenata",
+              "label": "Plateforme",
+              "lat": 33.635,
+              "lon": -7.475
+            }
+          ],
+          "legs": [
+            {
+              "route_id": "RTE-0001",
+              "from_id": "PLT-030",
+              "from_nom": "Plateforme Algésiras Port",
+              "from_ville": "Algésiras Port",
+              "to_id": "PLT-001",
+              "to_nom": "Plateforme Tanger Med",
+              "to_ville": "Tanger Med",
+              "mode_transport": "Maritime",
+              "distance_km": 38.0,
+              "cout_mad": 1924.18,
+              "delai_h": 3.04,
+              "fiabilite": 0.842,
+              "co2_kg": 6.1
+            },
+            {
+              "route_id": "RTE-0049",
+              "from_id": "PLT-001",
+              "from_nom": "Plateforme Tanger Med",
+              "from_ville": "Tanger Med",
+              "to_id": "PLT-011",
+              "to_nom": "Plateforme Kénitra Atlantic FZ",
+              "to_ville": "Kénitra Atlantic FZ",
+              "mode_transport": "Ferroviaire",
+              "distance_km": 235.7,
+              "cout_mad": 2298.87,
+              "delai_h": 5.65,
+              "fiabilite": 0.929,
+              "co2_kg": 66.0
+            },
+            {
+              "route_id": "RTE-0069",
+              "from_id": "PLT-011",
+              "from_nom": "Plateforme Kénitra Atlantic FZ",
+              "from_ville": "Kénitra Atlantic FZ",
+              "to_id": "PLT-010",
+              "to_nom": "Plateforme Rabat Salé",
+              "to_ville": "Rabat Salé",
+              "mode_transport": "Routier",
+              "distance_km": 43.8,
+              "cout_mad": 723.26,
+              "delai_h": 1.18,
+              "fiabilite": 0.96,
+              "co2_kg": 37.2
+            },
+            {
+              "route_id": "RTE-0081",
+              "from_id": "PLT-010",
+              "from_nom": "Plateforme Rabat Salé",
+              "from_ville": "Rabat Salé",
+              "to_id": "PLT-006",
+              "to_nom": "Plateforme Casablanca Zenata",
+              "to_ville": "Casablanca Zenata",
+              "mode_transport": "Ferroviaire",
+              "distance_km": 83.5,
+              "cout_mad": 1538.82,
+              "delai_h": 2.05,
+              "fiabilite": 0.978,
+              "co2_kg": 23.4
+            }
+          ],
+          "modes": [
+            "Maritime",
+            "Ferroviaire",
+            "Routier",
+            "Ferroviaire"
+          ],
+          "hops": 4,
+          "cout_total_mad": 6485.13,
+          "delai_total_h": 11.92,
+          "distance_totale_km": 401.0,
+          "co2_total_kg": 132.7,
+          "fiabilite_globale": 0.7344,
+          "score_objectif": 0.7491
+        },
+        "delta_cost_mad": 2560.23,
+        "delta_delay_h": -3.96
+      },
+      {
+        "origin_id": "PLT-032",
+        "origin_ville": "Marseille Fos",
+        "target_id": "PLT-012",
+        "target_ville": "Marrakech Sidi Ghanem",
+        "status": "REROUTE",
+        "before": {
+          "nodes": [
+            "PLT-032",
+            "PLT-004",
+            "PLT-008",
+            "PLT-013",
+            "PLT-012"
+          ],
+          "steps_readable": [
+            "PLT-032 (Marseille Fos)",
+            "PLT-004 (Casablanca Port)",
+            "PLT-008 (El Jadida Jorf Lasfar)",
+            "PLT-013 (Safi Port)",
+            "PLT-012 (Marrakech Sidi Ghanem)"
+          ],
+          "coordinates": [
+            {
+              "id": "PLT-032",
+              "nom": "Plateforme Marseille Fos",
+              "ville": "Marseille Fos",
+              "label": "Plateforme",
+              "lat": 43.3026,
+              "lon": 5.3691
+            },
+            {
+              "id": "PLT-004",
+              "nom": "Plateforme Casablanca Port",
+              "ville": "Casablanca Port",
+              "label": "Plateforme",
+              "lat": 33.6069,
+              "lon": -7.6114
+            },
+            {
+              "id": "PLT-008",
+              "nom": "Plateforme El Jadida Jorf Lasfar",
+              "ville": "El Jadida Jorf Lasfar",
+              "label": "Plateforme",
+              "lat": 33.1167,
+              "lon": -8.6333
+            },
+            {
+              "id": "PLT-013",
+              "nom": "Plateforme Safi Port",
+              "ville": "Safi Port",
+              "label": "Plateforme",
+              "lat": 32.2994,
+              "lon": -9.2372
+            },
+            {
+              "id": "PLT-012",
+              "nom": "Plateforme Marrakech Sidi Ghanem",
+              "ville": "Marrakech Sidi Ghanem",
+              "label": "Plateforme",
+              "lat": 31.6697,
+              "lon": -8.0347
+            }
+          ],
+          "legs": [
+            {
+              "route_id": "RTE-0017",
+              "from_id": "PLT-032",
+              "from_nom": "Plateforme Marseille Fos",
+              "from_ville": "Marseille Fos",
+              "to_id": "PLT-004",
+              "to_nom": "Plateforme Casablanca Port",
+              "to_ville": "Casablanca Port",
+              "mode_transport": "Maritime",
+              "distance_km": 2026.1,
+              "cout_mad": 9177.54,
+              "delai_h": 62.28,
+              "fiabilite": 0.871,
+              "co2_kg": 324.2
+            },
+            {
+              "route_id": "RTE-0095",
+              "from_id": "PLT-004",
+              "from_nom": "Plateforme Casablanca Port",
+              "from_ville": "Casablanca Port",
+              "to_id": "PLT-008",
+              "to_nom": "Plateforme El Jadida Jorf Lasfar",
+              "to_ville": "El Jadida Jorf Lasfar",
+              "mode_transport": "Routier",
+              "distance_km": 133.5,
+              "cout_mad": 1599.17,
+              "delai_h": 2.59,
+              "fiabilite": 0.961,
+              "co2_kg": 113.5
+            },
+            {
+              "route_id": "RTE-0125",
+              "from_id": "PLT-008",
+              "from_nom": "Plateforme El Jadida Jorf Lasfar",
+              "from_ville": "El Jadida Jorf Lasfar",
+              "to_id": "PLT-013",
+              "to_nom": "Plateforme Safi Port",
+              "to_ville": "Safi Port",
+              "mode_transport": "Routier",
+              "distance_km": 130.5,
+              "cout_mad": 1601.67,
+              "delai_h": 3.05,
+              "fiabilite": 0.881,
+              "co2_kg": 110.9
+            },
+            {
+              "route_id": "RTE-0158",
+              "from_id": "PLT-013",
+              "from_nom": "Plateforme Safi Port",
+              "from_ville": "Safi Port",
+              "to_id": "PLT-012",
+              "to_nom": "Plateforme Marrakech Sidi Ghanem",
+              "to_ville": "Marrakech Sidi Ghanem",
+              "mode_transport": "Routier",
+              "distance_km": 162.6,
+              "cout_mad": 1881.0,
+              "delai_h": 2.8,
+              "fiabilite": 0.969,
+              "co2_kg": 138.2
+            }
+          ],
+          "modes": [
+            "Maritime",
+            "Routier",
+            "Routier",
+            "Routier"
+          ],
+          "hops": 4,
+          "cout_total_mad": 14259.38,
+          "delai_total_h": 70.72,
+          "distance_totale_km": 2452.7,
+          "co2_total_kg": 686.8,
+          "fiabilite_globale": 0.7146,
+          "score_objectif": 2.067
+        },
+        "after": {
+          "nodes": [
+            "PLT-032",
+            "PLT-001",
+            "PLT-011",
+            "PLT-010",
+            "PLT-006",
+            "PLT-005",
+            "PLT-012"
+          ],
+          "steps_readable": [
+            "PLT-032 (Marseille Fos)",
+            "PLT-001 (Tanger Med)",
+            "PLT-011 (Kénitra Atlantic FZ)",
+            "PLT-010 (Rabat Salé)",
+            "PLT-006 (Casablanca Zenata)",
+            "PLT-005 (Casablanca Nouaceur)",
+            "PLT-012 (Marrakech Sidi Ghanem)"
+          ],
+          "coordinates": [
+            {
+              "id": "PLT-032",
+              "nom": "Plateforme Marseille Fos",
+              "ville": "Marseille Fos",
+              "label": "Plateforme",
+              "lat": 43.3026,
+              "lon": 5.3691
+            },
+            {
+              "id": "PLT-001",
+              "nom": "Plateforme Tanger Med",
+              "ville": "Tanger Med",
+              "label": "Plateforme",
+              "lat": 35.8811,
+              "lon": -5.505
+            },
+            {
+              "id": "PLT-011",
+              "nom": "Plateforme Kénitra Atlantic FZ",
+              "ville": "Kénitra Atlantic FZ",
+              "label": "Plateforme",
+              "lat": 34.261,
+              "lon": -6.5802
+            },
+            {
+              "id": "PLT-010",
+              "nom": "Plateforme Rabat Salé",
+              "ville": "Rabat Salé",
+              "label": "Plateforme",
+              "lat": 34.0209,
+              "lon": -6.8416
+            },
+            {
+              "id": "PLT-006",
+              "nom": "Plateforme Casablanca Zenata",
+              "ville": "Casablanca Zenata",
+              "label": "Plateforme",
+              "lat": 33.635,
+              "lon": -7.475
+            },
+            {
+              "id": "PLT-005",
+              "nom": "Plateforme Casablanca Nouaceur",
+              "ville": "Casablanca Nouaceur",
+              "label": "Plateforme",
+              "lat": 33.3675,
+              "lon": -7.5899
+            },
+            {
+              "id": "PLT-012",
+              "nom": "Plateforme Marrakech Sidi Ghanem",
+              "ville": "Marrakech Sidi Ghanem",
+              "label": "Plateforme",
+              "lat": 31.6697,
+              "lon": -8.0347
+            }
+          ],
+          "legs": [
+            {
+              "route_id": "RTE-0015",
+              "from_id": "PLT-032",
+              "from_nom": "Plateforme Marseille Fos",
+              "from_ville": "Marseille Fos",
+              "to_id": "PLT-001",
+              "to_nom": "Plateforme Tanger Med",
+              "to_ville": "Tanger Med",
+              "mode_transport": "Maritime",
+              "distance_km": 1615.6,
+              "cout_mad": 7809.34,
+              "delai_h": 51.04,
+              "fiabilite": 0.866,
+              "co2_kg": 258.5
+            },
+            {
+              "route_id": "RTE-0049",
+              "from_id": "PLT-001",
+              "from_nom": "Plateforme Tanger Med",
+              "from_ville": "Tanger Med",
+              "to_id": "PLT-011",
+              "to_nom": "Plateforme Kénitra Atlantic FZ",
+              "to_ville": "Kénitra Atlantic FZ",
+              "mode_transport": "Ferroviaire",
+              "distance_km": 235.7,
+              "cout_mad": 2298.87,
+              "delai_h": 5.65,
+              "fiabilite": 0.929,
+              "co2_kg": 66.0
+            },
+            {
+              "route_id": "RTE-0069",
+              "from_id": "PLT-011",
+              "from_nom": "Plateforme Kénitra Atlantic FZ",
+              "from_ville": "Kénitra Atlantic FZ",
+              "to_id": "PLT-010",
+              "to_nom": "Plateforme Rabat Salé",
+              "to_ville": "Rabat Salé",
+              "mode_transport": "Routier",
+              "distance_km": 43.8,
+              "cout_mad": 723.26,
+              "delai_h": 1.18,
+              "fiabilite": 0.96,
+              "co2_kg": 37.2
+            },
+            {
+              "route_id": "RTE-0081",
+              "from_id": "PLT-010",
+              "from_nom": "Plateforme Rabat Salé",
+              "from_ville": "Rabat Salé",
+              "to_id": "PLT-006",
+              "to_nom": "Plateforme Casablanca Zenata",
+              "to_ville": "Casablanca Zenata",
+              "mode_transport": "Ferroviaire",
+              "distance_km": 83.5,
+              "cout_mad": 1538.82,
+              "delai_h": 2.05,
+              "fiabilite": 0.978,
+              "co2_kg": 23.4
+            },
+            {
+              "route_id": "RTE-0105",
+              "from_id": "PLT-006",
+              "from_nom": "Plateforme Casablanca Zenata",
+              "from_ville": "Casablanca Zenata",
+              "to_id": "PLT-005",
+              "to_nom": "Plateforme Casablanca Nouaceur",
+              "to_ville": "Casablanca Nouaceur",
+              "mode_transport": "Routier",
+              "distance_km": 38.6,
+              "cout_mad": 676.61,
+              "delai_h": 0.91,
+              "fiabilite": 0.882,
+              "co2_kg": 32.8
+            },
+            {
+              "route_id": "RTE-0113",
+              "from_id": "PLT-005",
+              "from_nom": "Plateforme Casablanca Nouaceur",
+              "from_ville": "Casablanca Nouaceur",
+              "to_id": "PLT-012",
+              "to_nom": "Plateforme Marrakech Sidi Ghanem",
+              "to_ville": "Marrakech Sidi Ghanem",
+              "mode_transport": "Routier",
+              "distance_km": 235.8,
+              "cout_mad": 2742.79,
+              "delai_h": 4.68,
+              "fiabilite": 0.911,
+              "co2_kg": 200.4
+            }
+          ],
+          "modes": [
+            "Maritime",
+            "Ferroviaire",
+            "Routier",
+            "Ferroviaire",
+            "Routier",
+            "Routier"
+          ],
+          "hops": 6,
+          "cout_total_mad": 15789.69,
+          "delai_total_h": 65.51,
+          "distance_totale_km": 2253.0,
+          "co2_total_kg": 618.3,
+          "fiabilite_globale": 0.6069,
+          "score_objectif": 2.1974
+        },
+        "delta_cost_mad": 1530.31,
+        "delta_delay_h": -5.21
+      },
+      {
+        "origin_id": "PLT-010",
+        "origin_ville": "Rabat Salé",
+        "target_id": "PLT-025",
+        "target_ville": "Errachidia",
+        "status": "INCHANGE",
+        "before": {
+          "nodes": [
+            "PLT-010",
+            "PLT-016",
+            "PLT-015",
+            "PLT-025"
+          ],
+          "steps_readable": [
+            "PLT-010 (Rabat Salé)",
+            "PLT-016 (Meknès Agropolis)",
+            "PLT-015 (Fès Saïss)",
+            "PLT-025 (Errachidia)"
+          ],
+          "coordinates": [
+            {
+              "id": "PLT-010",
+              "nom": "Plateforme Rabat Salé",
+              "ville": "Rabat Salé",
+              "label": "Plateforme",
+              "lat": 34.0209,
+              "lon": -6.8416
+            },
+            {
+              "id": "PLT-016",
+              "nom": "Plateforme Meknès Agropolis",
+              "ville": "Meknès Agropolis",
+              "label": "Plateforme",
+              "lat": 33.8935,
+              "lon": -5.5473
+            },
+            {
+              "id": "PLT-015",
+              "nom": "Plateforme Fès Saïss",
+              "ville": "Fès Saïss",
+              "label": "Plateforme",
+              "lat": 34.0331,
+              "lon": -5.0003
+            },
+            {
+              "id": "PLT-025",
+              "nom": "Plateforme Errachidia",
+              "ville": "Errachidia",
+              "label": "Plateforme",
+              "lat": 31.9314,
+              "lon": -4.4266
+            }
+          ],
+          "legs": [
+            {
+              "route_id": "RTE-0083",
+              "from_id": "PLT-010",
+              "from_nom": "Plateforme Rabat Salé",
+              "from_ville": "Rabat Salé",
+              "to_id": "PLT-016",
+              "to_nom": "Plateforme Meknès Agropolis",
+              "to_ville": "Meknès Agropolis",
+              "mode_transport": "Routier",
+              "distance_km": 146.6,
+              "cout_mad": 1685.39,
+              "delai_h": 3.58,
+              "fiabilite": 0.886,
+              "co2_kg": 124.6
+            },
+            {
+              "route_id": "RTE-0141",
+              "from_id": "PLT-016",
+              "from_nom": "Plateforme Meknès Agropolis",
+              "from_ville": "Meknès Agropolis",
+              "to_id": "PLT-015",
+              "to_nom": "Plateforme Fès Saïss",
+              "to_ville": "Fès Saïss",
+              "mode_transport": "Ferroviaire",
+              "distance_km": 60.7,
+              "cout_mad": 1230.67,
+              "delai_h": 3.6,
+              "fiabilite": 0.979,
+              "co2_kg": 17.0
+            },
+            {
+              "route_id": "RTE-0155",
+              "from_id": "PLT-015",
+              "from_nom": "Plateforme Fès Saïss",
+              "from_ville": "Fès Saïss",
+              "to_id": "PLT-025",
+              "to_nom": "Plateforme Errachidia",
+              "to_ville": "Errachidia",
+              "mode_transport": "Routier",
+              "distance_km": 292.4,
+              "cout_mad": 3307.99,
+              "delai_h": 5.37,
+              "fiabilite": 0.959,
+              "co2_kg": 248.5
+            }
+          ],
+          "modes": [
+            "Routier",
+            "Ferroviaire",
+            "Routier"
+          ],
+          "hops": 3,
+          "cout_total_mad": 6224.05,
+          "delai_total_h": 12.55,
+          "distance_totale_km": 499.7,
+          "co2_total_kg": 390.1,
+          "fiabilite_globale": 0.8318,
+          "score_objectif": 0.6341
+        },
+        "after": {
+          "nodes": [
+            "PLT-010",
+            "PLT-016",
+            "PLT-015",
+            "PLT-025"
+          ],
+          "steps_readable": [
+            "PLT-010 (Rabat Salé)",
+            "PLT-016 (Meknès Agropolis)",
+            "PLT-015 (Fès Saïss)",
+            "PLT-025 (Errachidia)"
+          ],
+          "coordinates": [
+            {
+              "id": "PLT-010",
+              "nom": "Plateforme Rabat Salé",
+              "ville": "Rabat Salé",
+              "label": "Plateforme",
+              "lat": 34.0209,
+              "lon": -6.8416
+            },
+            {
+              "id": "PLT-016",
+              "nom": "Plateforme Meknès Agropolis",
+              "ville": "Meknès Agropolis",
+              "label": "Plateforme",
+              "lat": 33.8935,
+              "lon": -5.5473
+            },
+            {
+              "id": "PLT-015",
+              "nom": "Plateforme Fès Saïss",
+              "ville": "Fès Saïss",
+              "label": "Plateforme",
+              "lat": 34.0331,
+              "lon": -5.0003
+            },
+            {
+              "id": "PLT-025",
+              "nom": "Plateforme Errachidia",
+              "ville": "Errachidia",
+              "label": "Plateforme",
+              "lat": 31.9314,
+              "lon": -4.4266
+            }
+          ],
+          "legs": [
+            {
+              "route_id": "RTE-0083",
+              "from_id": "PLT-010",
+              "from_nom": "Plateforme Rabat Salé",
+              "from_ville": "Rabat Salé",
+              "to_id": "PLT-016",
+              "to_nom": "Plateforme Meknès Agropolis",
+              "to_ville": "Meknès Agropolis",
+              "mode_transport": "Routier",
+              "distance_km": 146.6,
+              "cout_mad": 1685.39,
+              "delai_h": 3.58,
+              "fiabilite": 0.886,
+              "co2_kg": 124.6
+            },
+            {
+              "route_id": "RTE-0141",
+              "from_id": "PLT-016",
+              "from_nom": "Plateforme Meknès Agropolis",
+              "from_ville": "Meknès Agropolis",
+              "to_id": "PLT-015",
+              "to_nom": "Plateforme Fès Saïss",
+              "to_ville": "Fès Saïss",
+              "mode_transport": "Ferroviaire",
+              "distance_km": 60.7,
+              "cout_mad": 1230.67,
+              "delai_h": 3.6,
+              "fiabilite": 0.979,
+              "co2_kg": 17.0
+            },
+            {
+              "route_id": "RTE-0155",
+              "from_id": "PLT-015",
+              "from_nom": "Plateforme Fès Saïss",
+              "from_ville": "Fès Saïss",
+              "to_id": "PLT-025",
+              "to_nom": "Plateforme Errachidia",
+              "to_ville": "Errachidia",
+              "mode_transport": "Routier",
+              "distance_km": 292.4,
+              "cout_mad": 3307.99,
+              "delai_h": 5.37,
+              "fiabilite": 0.959,
+              "co2_kg": 248.5
+            }
+          ],
+          "modes": [
+            "Routier",
+            "Ferroviaire",
+            "Routier"
+          ],
+          "hops": 3,
+          "cout_total_mad": 6224.05,
+          "delai_total_h": 12.55,
+          "distance_totale_km": 499.7,
+          "co2_total_kg": 390.1,
+          "fiabilite_globale": 0.8318,
+          "score_objectif": 0.6341
+        },
+        "delta_cost_mad": 0.0,
+        "delta_delay_h": 0.0
+      },
+      {
+        "origin_id": "PLT-012",
+        "origin_ville": "Marrakech Sidi Ghanem",
+        "target_id": "PLT-018",
+        "target_ville": "Oujda Technopole",
+        "status": "INCHANGE",
+        "before": {
+          "nodes": [
+            "PLT-012",
+            "PLT-023",
+            "PLT-016",
+            "PLT-015",
+            "PLT-053",
+            "PLT-019",
+            "PLT-018"
+          ],
+          "steps_readable": [
+            "PLT-012 (Marrakech Sidi Ghanem)",
+            "PLT-023 (Béni Mellal)",
+            "PLT-016 (Meknès Agropolis)",
+            "PLT-015 (Fès Saïss)",
+            "PLT-053 (Taza)",
+            "PLT-019 (Nador West Med)",
+            "PLT-018 (Oujda Technopole)"
+          ],
+          "coordinates": [
+            {
+              "id": "PLT-012",
+              "nom": "Plateforme Marrakech Sidi Ghanem",
+              "ville": "Marrakech Sidi Ghanem",
+              "label": "Plateforme",
+              "lat": 31.6697,
+              "lon": -8.0347
+            },
+            {
+              "id": "PLT-023",
+              "nom": "Plateforme Béni Mellal",
+              "ville": "Béni Mellal",
+              "label": "Plateforme",
+              "lat": 32.3373,
+              "lon": -6.3498
+            },
+            {
+              "id": "PLT-016",
+              "nom": "Plateforme Meknès Agropolis",
+              "ville": "Meknès Agropolis",
+              "label": "Plateforme",
+              "lat": 33.8935,
+              "lon": -5.5473
+            },
+            {
+              "id": "PLT-015",
+              "nom": "Plateforme Fès Saïss",
+              "ville": "Fès Saïss",
+              "label": "Plateforme",
+              "lat": 34.0331,
+              "lon": -5.0003
+            },
+            {
+              "id": "PLT-053",
+              "nom": "Hub Cross-Dock Taza #18",
+              "ville": "Taza",
+              "label": "Plateforme",
+              "lat": 34.2497,
+              "lon": -3.9104
+            },
+            {
+              "id": "PLT-019",
+              "nom": "Plateforme Nador West Med",
+              "ville": "Nador West Med",
+              "label": "Plateforme",
+              "lat": 35.1681,
+              "lon": -2.9335
+            },
+            {
+              "id": "PLT-018",
+              "nom": "Plateforme Oujda Technopole",
+              "ville": "Oujda Technopole",
+              "label": "Plateforme",
+              "lat": 34.6814,
+              "lon": -1.9086
+            }
+          ],
+          "legs": [
+            {
+              "route_id": "RTE-0136",
+              "from_id": "PLT-012",
+              "from_nom": "Plateforme Marrakech Sidi Ghanem",
+              "from_ville": "Marrakech Sidi Ghanem",
+              "to_id": "PLT-023",
+              "to_nom": "Plateforme Béni Mellal",
+              "to_ville": "Béni Mellal",
+              "mode_transport": "Routier",
+              "distance_km": 214.0,
+              "cout_mad": 2383.92,
+              "delai_h": 4.5,
+              "fiabilite": 0.937,
+              "co2_kg": 181.9
+            },
+            {
+              "route_id": "RTE-0137",
+              "from_id": "PLT-023",
+              "from_nom": "Plateforme Béni Mellal",
+              "from_ville": "Béni Mellal",
+              "to_id": "PLT-016",
+              "to_nom": "Plateforme Meknès Agropolis",
+              "to_ville": "Meknès Agropolis",
+              "mode_transport": "Routier",
+              "distance_km": 230.0,
+              "cout_mad": 2623.39,
+              "delai_h": 4.04,
+              "fiabilite": 0.949,
+              "co2_kg": 195.5
+            },
+            {
+              "route_id": "RTE-0141",
+              "from_id": "PLT-016",
+              "from_nom": "Plateforme Meknès Agropolis",
+              "from_ville": "Meknès Agropolis",
+              "to_id": "PLT-015",
+              "to_nom": "Plateforme Fès Saïss",
+              "to_ville": "Fès Saïss",
+              "mode_transport": "Ferroviaire",
+              "distance_km": 60.7,
+              "cout_mad": 1230.67,
+              "delai_h": 3.6,
+              "fiabilite": 0.979,
+              "co2_kg": 17.0
+            },
+            {
+              "route_id": "RTE-0279",
+              "from_id": "PLT-015",
+              "from_nom": "Plateforme Fès Saïss",
+              "from_ville": "Fès Saïss",
+              "to_id": "PLT-053",
+              "to_nom": "Hub Cross-Dock Taza #18",
+              "to_ville": "Taza",
+              "mode_transport": "Routier",
+              "distance_km": 125.9,
+              "cout_mad": 1473.37,
+              "delai_h": 2.19,
+              "fiabilite": 0.914,
+              "co2_kg": 107.0
+            },
+            {
+              "route_id": "RTE-0282",
+              "from_id": "PLT-053",
+              "from_nom": "Hub Cross-Dock Taza #18",
+              "from_ville": "Taza",
+              "to_id": "PLT-019",
+              "to_nom": "Plateforme Nador West Med",
+              "to_ville": "Nador West Med",
+              "mode_transport": "Routier",
+              "distance_km": 165.6,
+              "cout_mad": 1847.33,
+              "delai_h": 3.52,
+              "fiabilite": 0.932,
+              "co2_kg": 140.8
+            },
+            {
+              "route_id": "RTE-0149",
+              "from_id": "PLT-019",
+              "from_nom": "Plateforme Nador West Med",
+              "from_ville": "Nador West Med",
+              "to_id": "PLT-018",
+              "to_nom": "Plateforme Oujda Technopole",
+              "to_ville": "Oujda Technopole",
+              "mode_transport": "Routier",
+              "distance_km": 131.8,
+              "cout_mad": 1527.29,
+              "delai_h": 2.9,
+              "fiabilite": 0.965,
+              "co2_kg": 112.0
+            }
+          ],
+          "modes": [
+            "Routier",
+            "Routier",
+            "Ferroviaire",
+            "Routier",
+            "Routier",
+            "Routier"
+          ],
+          "hops": 6,
+          "cout_total_mad": 11085.97,
+          "delai_total_h": 20.75,
+          "distance_totale_km": 928.0,
+          "co2_total_kg": 754.2,
+          "fiabilite_globale": 0.7156,
+          "score_objectif": 1.1133
+        },
+        "after": {
+          "nodes": [
+            "PLT-012",
+            "PLT-023",
+            "PLT-016",
+            "PLT-015",
+            "PLT-053",
+            "PLT-019",
+            "PLT-018"
+          ],
+          "steps_readable": [
+            "PLT-012 (Marrakech Sidi Ghanem)",
+            "PLT-023 (Béni Mellal)",
+            "PLT-016 (Meknès Agropolis)",
+            "PLT-015 (Fès Saïss)",
+            "PLT-053 (Taza)",
+            "PLT-019 (Nador West Med)",
+            "PLT-018 (Oujda Technopole)"
+          ],
+          "coordinates": [
+            {
+              "id": "PLT-012",
+              "nom": "Plateforme Marrakech Sidi Ghanem",
+              "ville": "Marrakech Sidi Ghanem",
+              "label": "Plateforme",
+              "lat": 31.6697,
+              "lon": -8.0347
+            },
+            {
+              "id": "PLT-023",
+              "nom": "Plateforme Béni Mellal",
+              "ville": "Béni Mellal",
+              "label": "Plateforme",
+              "lat": 32.3373,
+              "lon": -6.3498
+            },
+            {
+              "id": "PLT-016",
+              "nom": "Plateforme Meknès Agropolis",
+              "ville": "Meknès Agropolis",
+              "label": "Plateforme",
+              "lat": 33.8935,
+              "lon": -5.5473
+            },
+            {
+              "id": "PLT-015",
+              "nom": "Plateforme Fès Saïss",
+              "ville": "Fès Saïss",
+              "label": "Plateforme",
+              "lat": 34.0331,
+              "lon": -5.0003
+            },
+            {
+              "id": "PLT-053",
+              "nom": "Hub Cross-Dock Taza #18",
+              "ville": "Taza",
+              "label": "Plateforme",
+              "lat": 34.2497,
+              "lon": -3.9104
+            },
+            {
+              "id": "PLT-019",
+              "nom": "Plateforme Nador West Med",
+              "ville": "Nador West Med",
+              "label": "Plateforme",
+              "lat": 35.1681,
+              "lon": -2.9335
+            },
+            {
+              "id": "PLT-018",
+              "nom": "Plateforme Oujda Technopole",
+              "ville": "Oujda Technopole",
+              "label": "Plateforme",
+              "lat": 34.6814,
+              "lon": -1.9086
+            }
+          ],
+          "legs": [
+            {
+              "route_id": "RTE-0136",
+              "from_id": "PLT-012",
+              "from_nom": "Plateforme Marrakech Sidi Ghanem",
+              "from_ville": "Marrakech Sidi Ghanem",
+              "to_id": "PLT-023",
+              "to_nom": "Plateforme Béni Mellal",
+              "to_ville": "Béni Mellal",
+              "mode_transport": "Routier",
+              "distance_km": 214.0,
+              "cout_mad": 2383.92,
+              "delai_h": 4.5,
+              "fiabilite": 0.937,
+              "co2_kg": 181.9
+            },
+            {
+              "route_id": "RTE-0137",
+              "from_id": "PLT-023",
+              "from_nom": "Plateforme Béni Mellal",
+              "from_ville": "Béni Mellal",
+              "to_id": "PLT-016",
+              "to_nom": "Plateforme Meknès Agropolis",
+              "to_ville": "Meknès Agropolis",
+              "mode_transport": "Routier",
+              "distance_km": 230.0,
+              "cout_mad": 2623.39,
+              "delai_h": 4.04,
+              "fiabilite": 0.949,
+              "co2_kg": 195.5
+            },
+            {
+              "route_id": "RTE-0141",
+              "from_id": "PLT-016",
+              "from_nom": "Plateforme Meknès Agropolis",
+              "from_ville": "Meknès Agropolis",
+              "to_id": "PLT-015",
+              "to_nom": "Plateforme Fès Saïss",
+              "to_ville": "Fès Saïss",
+              "mode_transport": "Ferroviaire",
+              "distance_km": 60.7,
+              "cout_mad": 1230.67,
+              "delai_h": 3.6,
+              "fiabilite": 0.979,
+              "co2_kg": 17.0
+            },
+            {
+              "route_id": "RTE-0279",
+              "from_id": "PLT-015",
+              "from_nom": "Plateforme Fès Saïss",
+              "from_ville": "Fès Saïss",
+              "to_id": "PLT-053",
+              "to_nom": "Hub Cross-Dock Taza #18",
+              "to_ville": "Taza",
+              "mode_transport": "Routier",
+              "distance_km": 125.9,
+              "cout_mad": 1473.37,
+              "delai_h": 2.19,
+              "fiabilite": 0.914,
+              "co2_kg": 107.0
+            },
+            {
+              "route_id": "RTE-0282",
+              "from_id": "PLT-053",
+              "from_nom": "Hub Cross-Dock Taza #18",
+              "from_ville": "Taza",
+              "to_id": "PLT-019",
+              "to_nom": "Plateforme Nador West Med",
+              "to_ville": "Nador West Med",
+              "mode_transport": "Routier",
+              "distance_km": 165.6,
+              "cout_mad": 1847.33,
+              "delai_h": 3.52,
+              "fiabilite": 0.932,
+              "co2_kg": 140.8
+            },
+            {
+              "route_id": "RTE-0149",
+              "from_id": "PLT-019",
+              "from_nom": "Plateforme Nador West Med",
+              "from_ville": "Nador West Med",
+              "to_id": "PLT-018",
+              "to_nom": "Plateforme Oujda Technopole",
+              "to_ville": "Oujda Technopole",
+              "mode_transport": "Routier",
+              "distance_km": 131.8,
+              "cout_mad": 1527.29,
+              "delai_h": 2.9,
+              "fiabilite": 0.965,
+              "co2_kg": 112.0
+            }
+          ],
+          "modes": [
+            "Routier",
+            "Routier",
+            "Ferroviaire",
+            "Routier",
+            "Routier",
+            "Routier"
+          ],
+          "hops": 6,
+          "cout_total_mad": 11085.97,
+          "delai_total_h": 20.75,
+          "distance_totale_km": 928.0,
+          "co2_total_kg": 754.2,
+          "fiabilite_globale": 0.7156,
+          "score_objectif": 1.1133
+        },
+        "delta_cost_mad": 0.0,
+        "delta_delay_h": 0.0
+      },
+      {
+        "origin_id": "PLT-015",
+        "origin_ville": "Fès Saïss",
+        "target_id": "PLT-021",
+        "target_ville": "Agadir Souss",
+        "status": "INCHANGE",
+        "before": {
+          "nodes": [
+            "PLT-015",
+            "PLT-016",
+            "PLT-023",
+            "PLT-012",
+            "PLT-021"
+          ],
+          "steps_readable": [
+            "PLT-015 (Fès Saïss)",
+            "PLT-016 (Meknès Agropolis)",
+            "PLT-023 (Béni Mellal)",
+            "PLT-012 (Marrakech Sidi Ghanem)",
+            "PLT-021 (Agadir Souss)"
+          ],
+          "coordinates": [
+            {
+              "id": "PLT-015",
+              "nom": "Plateforme Fès Saïss",
+              "ville": "Fès Saïss",
+              "label": "Plateforme",
+              "lat": 34.0331,
+              "lon": -5.0003
+            },
+            {
+              "id": "PLT-016",
+              "nom": "Plateforme Meknès Agropolis",
+              "ville": "Meknès Agropolis",
+              "label": "Plateforme",
+              "lat": 33.8935,
+              "lon": -5.5473
+            },
+            {
+              "id": "PLT-023",
+              "nom": "Plateforme Béni Mellal",
+              "ville": "Béni Mellal",
+              "label": "Plateforme",
+              "lat": 32.3373,
+              "lon": -6.3498
+            },
+            {
+              "id": "PLT-012",
+              "nom": "Plateforme Marrakech Sidi Ghanem",
+              "ville": "Marrakech Sidi Ghanem",
+              "label": "Plateforme",
+              "lat": 31.6697,
+              "lon": -8.0347
+            },
+            {
+              "id": "PLT-021",
+              "nom": "Plateforme Agadir Souss",
+              "ville": "Agadir Souss",
+              "label": "Plateforme",
+              "lat": 30.4278,
+              "lon": -9.5981
+            }
+          ],
+          "legs": [
+            {
+              "route_id": "RTE-0140",
+              "from_id": "PLT-015",
+              "from_nom": "Plateforme Fès Saïss",
+              "from_ville": "Fès Saïss",
+              "to_id": "PLT-016",
+              "to_nom": "Plateforme Meknès Agropolis",
+              "to_ville": "Meknès Agropolis",
+              "mode_transport": "Routier",
+              "distance_km": 64.4,
+              "cout_mad": 916.34,
+              "delai_h": 2.38,
+              "fiabilite": 0.956,
+              "co2_kg": 54.7
+            },
+            {
+              "route_id": "RTE-0138",
+              "from_id": "PLT-016",
+              "from_nom": "Plateforme Meknès Agropolis",
+              "from_ville": "Meknès Agropolis",
+              "to_id": "PLT-023",
+              "to_nom": "Plateforme Béni Mellal",
+              "to_ville": "Béni Mellal",
+              "mode_transport": "Routier",
+              "distance_km": 230.0,
+              "cout_mad": 2783.41,
+              "delai_h": 3.98,
+              "fiabilite": 0.941,
+              "co2_kg": 195.5
+            },
+            {
+              "route_id": "RTE-0135",
+              "from_id": "PLT-023",
+              "from_nom": "Plateforme Béni Mellal",
+              "from_ville": "Béni Mellal",
+              "to_id": "PLT-012",
+              "to_nom": "Plateforme Marrakech Sidi Ghanem",
+              "to_ville": "Marrakech Sidi Ghanem",
+              "mode_transport": "Routier",
+              "distance_km": 214.0,
+              "cout_mad": 2446.74,
+              "delai_h": 4.0,
+              "fiabilite": 0.941,
+              "co2_kg": 181.9
+            },
+            {
+              "route_id": "RTE-0161",
+              "from_id": "PLT-012",
+              "from_nom": "Plateforme Marrakech Sidi Ghanem",
+              "from_ville": "Marrakech Sidi Ghanem",
+              "to_id": "PLT-021",
+              "to_nom": "Plateforme Agadir Souss",
+              "to_ville": "Agadir Souss",
+              "mode_transport": "Routier",
+              "distance_km": 247.8,
+              "cout_mad": 2497.75,
+              "delai_h": 4.44,
+              "fiabilite": 0.896,
+              "co2_kg": 210.6
+            }
+          ],
+          "modes": [
+            "Routier",
+            "Routier",
+            "Routier",
+            "Routier"
+          ],
+          "hops": 4,
+          "cout_total_mad": 8644.24,
+          "delai_total_h": 14.8,
+          "distance_totale_km": 756.2,
+          "co2_total_kg": 642.7,
+          "fiabilite_globale": 0.7585,
+          "score_objectif": 0.8584
+        },
+        "after": {
+          "nodes": [
+            "PLT-015",
+            "PLT-016",
+            "PLT-023",
+            "PLT-012",
+            "PLT-021"
+          ],
+          "steps_readable": [
+            "PLT-015 (Fès Saïss)",
+            "PLT-016 (Meknès Agropolis)",
+            "PLT-023 (Béni Mellal)",
+            "PLT-012 (Marrakech Sidi Ghanem)",
+            "PLT-021 (Agadir Souss)"
+          ],
+          "coordinates": [
+            {
+              "id": "PLT-015",
+              "nom": "Plateforme Fès Saïss",
+              "ville": "Fès Saïss",
+              "label": "Plateforme",
+              "lat": 34.0331,
+              "lon": -5.0003
+            },
+            {
+              "id": "PLT-016",
+              "nom": "Plateforme Meknès Agropolis",
+              "ville": "Meknès Agropolis",
+              "label": "Plateforme",
+              "lat": 33.8935,
+              "lon": -5.5473
+            },
+            {
+              "id": "PLT-023",
+              "nom": "Plateforme Béni Mellal",
+              "ville": "Béni Mellal",
+              "label": "Plateforme",
+              "lat": 32.3373,
+              "lon": -6.3498
+            },
+            {
+              "id": "PLT-012",
+              "nom": "Plateforme Marrakech Sidi Ghanem",
+              "ville": "Marrakech Sidi Ghanem",
+              "label": "Plateforme",
+              "lat": 31.6697,
+              "lon": -8.0347
+            },
+            {
+              "id": "PLT-021",
+              "nom": "Plateforme Agadir Souss",
+              "ville": "Agadir Souss",
+              "label": "Plateforme",
+              "lat": 30.4278,
+              "lon": -9.5981
+            }
+          ],
+          "legs": [
+            {
+              "route_id": "RTE-0140",
+              "from_id": "PLT-015",
+              "from_nom": "Plateforme Fès Saïss",
+              "from_ville": "Fès Saïss",
+              "to_id": "PLT-016",
+              "to_nom": "Plateforme Meknès Agropolis",
+              "to_ville": "Meknès Agropolis",
+              "mode_transport": "Routier",
+              "distance_km": 64.4,
+              "cout_mad": 916.34,
+              "delai_h": 2.38,
+              "fiabilite": 0.956,
+              "co2_kg": 54.7
+            },
+            {
+              "route_id": "RTE-0138",
+              "from_id": "PLT-016",
+              "from_nom": "Plateforme Meknès Agropolis",
+              "from_ville": "Meknès Agropolis",
+              "to_id": "PLT-023",
+              "to_nom": "Plateforme Béni Mellal",
+              "to_ville": "Béni Mellal",
+              "mode_transport": "Routier",
+              "distance_km": 230.0,
+              "cout_mad": 2783.41,
+              "delai_h": 3.98,
+              "fiabilite": 0.941,
+              "co2_kg": 195.5
+            },
+            {
+              "route_id": "RTE-0135",
+              "from_id": "PLT-023",
+              "from_nom": "Plateforme Béni Mellal",
+              "from_ville": "Béni Mellal",
+              "to_id": "PLT-012",
+              "to_nom": "Plateforme Marrakech Sidi Ghanem",
+              "to_ville": "Marrakech Sidi Ghanem",
+              "mode_transport": "Routier",
+              "distance_km": 214.0,
+              "cout_mad": 2446.74,
+              "delai_h": 4.0,
+              "fiabilite": 0.941,
+              "co2_kg": 181.9
+            },
+            {
+              "route_id": "RTE-0161",
+              "from_id": "PLT-012",
+              "from_nom": "Plateforme Marrakech Sidi Ghanem",
+              "from_ville": "Marrakech Sidi Ghanem",
+              "to_id": "PLT-021",
+              "to_nom": "Plateforme Agadir Souss",
+              "to_ville": "Agadir Souss",
+              "mode_transport": "Routier",
+              "distance_km": 247.8,
+              "cout_mad": 2497.75,
+              "delai_h": 4.44,
+              "fiabilite": 0.896,
+              "co2_kg": 210.6
+            }
+          ],
+          "modes": [
+            "Routier",
+            "Routier",
+            "Routier",
+            "Routier"
+          ],
+          "hops": 4,
+          "cout_total_mad": 8644.24,
+          "delai_total_h": 14.8,
+          "distance_totale_km": 756.2,
+          "co2_total_kg": 642.7,
+          "fiabilite_globale": 0.7585,
+          "score_objectif": 0.8584
+        },
+        "delta_cost_mad": 0.0,
+        "delta_delay_h": 0.0
+      }
+    ]
+  },
+  "critical_hubs": {
+    "timings_ms": {
+      "betweenness_centrality": 63.82,
+      "pagerank": 4.68,
+      "simulated_failure_impact": 619.02
+    },
+    "correlations": {
+      "betweenness_vs_fragility_spearman": 0.935,
+      "pagerank_vs_fragility_spearman": 0.238,
+      "betweenness_vs_pagerank_spearman": 0.215
+    },
+    "articulation_points": [],
+    "bridges": [],
+    "top_critical_hubs": [
+      {
+        "id": "PLT-005",
+        "nom": "Plateforme Casablanca Nouaceur",
+        "label": "Plateforme",
+        "ville": "Casablanca Nouaceur",
+        "region": "Casablanca-Settat",
+        "pays": "Maroc",
+        "lat": 33.3675,
+        "lon": -7.5899,
+        "degree": 32,
+        "betweenness": 0.4703,
+        "pagerank": 0.0163,
+        "is_articulation_point": false,
+        "pct_pairs_impacted": 54.37,
+        "pct_pairs_broken": 0.0,
+        "avg_delay_increase_h": 21.73,
+        "fragility_index": 76.09
+      },
+      {
+        "id": "PLT-006",
+        "nom": "Plateforme Casablanca Zenata",
+        "label": "Plateforme",
+        "ville": "Casablanca Zenata",
+        "region": "Casablanca-Settat",
+        "pays": "Maroc",
+        "lat": 33.635,
+        "lon": -7.475,
+        "degree": 28,
+        "betweenness": 0.3264,
+        "pagerank": 0.0142,
+        "is_articulation_point": false,
+        "pct_pairs_impacted": 36.27,
+        "pct_pairs_broken": 0.0,
+        "avg_delay_increase_h": 1.24,
+        "fragility_index": 30.88
+      },
+      {
+        "id": "PLT-001",
+        "nom": "Plateforme Tanger Med",
+        "label": "Plateforme",
+        "ville": "Tanger Med",
+        "region": "Tanger-Tétouan-Al Hoceïma",
+        "pays": "Maroc",
+        "lat": 35.8811,
+        "lon": -5.505,
+        "degree": 38,
+        "betweenness": 0.3285,
+        "pagerank": 0.0457,
+        "is_articulation_point": false,
+        "pct_pairs_impacted": 28.97,
+        "pct_pairs_broken": 0.0,
+        "avg_delay_increase_h": 3.51,
+        "fragility_index": 28.44
+      },
+      {
+        "id": "PLT-004",
+        "nom": "Plateforme Casablanca Port",
+        "label": "Plateforme",
+        "ville": "Casablanca Port",
+        "region": "Casablanca-Settat",
+        "pays": "Maroc",
+        "lat": 33.6069,
+        "lon": -7.6114,
+        "degree": 38,
+        "betweenness": 0.2107,
+        "pagerank": 0.0514,
+        "is_articulation_point": false,
+        "pct_pairs_impacted": 21.03,
+        "pct_pairs_broken": 0.0,
+        "avg_delay_increase_h": 2.97,
+        "fragility_index": 21.28
+      },
+      {
+        "id": "PLT-021",
+        "nom": "Plateforme Agadir Souss",
+        "label": "Plateforme",
+        "ville": "Agadir Souss",
+        "region": "Souss-Massa",
+        "pays": "Maroc",
+        "lat": 30.4278,
+        "lon": -9.5981,
+        "degree": 14,
+        "betweenness": 0.1323,
+        "pagerank": 0.0084,
+        "is_articulation_point": false,
+        "pct_pairs_impacted": 12.92,
+        "pct_pairs_broken": 0.0,
+        "avg_delay_increase_h": 3.71,
+        "fragility_index": 15.9
+      },
+      {
+        "id": "PLT-019",
+        "nom": "Plateforme Nador West Med",
+        "label": "Plateforme",
+        "ville": "Nador West Med",
+        "region": "Oriental",
+        "pays": "Maroc",
+        "lat": 35.1681,
+        "lon": -2.9335,
+        "degree": 32,
+        "betweenness": 0.1766,
+        "pagerank": 0.0439,
+        "is_articulation_point": false,
+        "pct_pairs_impacted": 11.05,
+        "pct_pairs_broken": 0.0,
+        "avg_delay_increase_h": 3.56,
+        "fragility_index": 14.18
+      },
+      {
+        "id": "PLT-012",
+        "nom": "Plateforme Marrakech Sidi Ghanem",
+        "label": "Plateforme",
+        "ville": "Marrakech Sidi Ghanem",
+        "region": "Marrakech-Safi",
+        "pays": "Maroc",
+        "lat": 31.6697,
+        "lon": -8.0347,
+        "degree": 20,
+        "betweenness": 0.1341,
+        "pagerank": 0.0156,
+        "is_articulation_point": false,
+        "pct_pairs_impacted": 11.76,
+        "pct_pairs_broken": 0.0,
+        "avg_delay_increase_h": 2.14,
+        "fragility_index": 12.62
+      },
+      {
+        "id": "PLT-030",
+        "nom": "Plateforme Algésiras Port",
+        "label": "Plateforme",
+        "ville": "Algésiras Port",
+        "region": "Andalousie",
+        "pays": "Espagne",
+        "lat": 36.1408,
+        "lon": -5.4562,
+        "degree": 7,
+        "betweenness": 0.1168,
+        "pagerank": 0.0049,
+        "is_articulation_point": false,
+        "pct_pairs_impacted": 8.73,
+        "pct_pairs_broken": 0.0,
+        "avg_delay_increase_h": 2.47,
+        "fragility_index": 10.69
+      },
+      {
+        "id": "PLT-010",
+        "nom": "Plateforme Rabat Salé",
+        "label": "Plateforme",
+        "ville": "Rabat Salé",
+        "region": "Rabat-Salé-Kénitra",
+        "pays": "Maroc",
+        "lat": 34.0209,
+        "lon": -6.8416,
+        "degree": 18,
+        "betweenness": 0.1281,
+        "pagerank": 0.0122,
+        "is_articulation_point": false,
+        "pct_pairs_impacted": 10.7,
+        "pct_pairs_broken": 0.0,
+        "avg_delay_increase_h": 0.71,
+        "fragility_index": 9.62
+      },
+      {
+        "id": "PLT-015",
+        "nom": "Plateforme Fès Saïss",
+        "label": "Plateforme",
+        "ville": "Fès Saïss",
+        "region": "Fès-Meknès",
+        "pays": "Maroc",
+        "lat": 34.0331,
+        "lon": -5.0003,
+        "degree": 20,
+        "betweenness": 0.0864,
+        "pagerank": 0.0163,
+        "is_articulation_point": false,
+        "pct_pairs_impacted": 7.84,
+        "pct_pairs_broken": 0.0,
+        "avg_delay_increase_h": 1.23,
+        "fragility_index": 8.12
+      },
+      {
+        "id": "PLT-016",
+        "nom": "Plateforme Meknès Agropolis",
+        "label": "Plateforme",
+        "ville": "Meknès Agropolis",
+        "region": "Fès-Meknès",
+        "pays": "Maroc",
+        "lat": 33.8935,
+        "lon": -5.5473,
+        "degree": 18,
+        "betweenness": 0.0528,
+        "pagerank": 0.0173,
+        "is_articulation_point": false,
+        "pct_pairs_impacted": 4.99,
+        "pct_pairs_broken": 0.0,
+        "avg_delay_increase_h": 1.33,
+        "fragility_index": 5.99
+      },
+      {
+        "id": "PLT-011",
+        "nom": "Plateforme Kénitra Atlantic FZ",
+        "label": "Plateforme",
+        "ville": "Kénitra Atlantic FZ",
+        "region": "Rabat-Salé-Kénitra",
+        "pays": "Maroc",
+        "lat": 34.261,
+        "lon": -6.5802,
+        "degree": 18,
+        "betweenness": 0.0676,
+        "pagerank": 0.0126,
+        "is_articulation_point": false,
+        "pct_pairs_impacted": 4.9,
+        "pct_pairs_broken": 0.0,
+        "avg_delay_increase_h": 1.12,
+        "fragility_index": 5.6
+      }
+    ]
+  },
+  "communities": {
+    "num_communities": 9,
+    "modularity": 0.7756,
+    "communities": [
+      {
+        "community_id": 1,
+        "size": 20,
+        "regions": [
+          "Andalousie",
+          "Casablanca-Settat",
+          "Communauté valencienne",
+          "Dakar",
+          "Drâa-Tafilalet",
+          "Hollande-Méridionale",
+          "Ligurie",
+          "Marrakech-Safi",
+          "Provence-Alpes-Côte d'Azur"
+        ],
+        "sample_cities": [
+          "Algésiras Port",
+          "Casablanca Nouaceur",
+          "Dakar Port",
+          "El Jadida Jorf Lasfar",
+          "Gênes Port",
+          "Marrakech Sidi Ghanem"
+        ],
+        "node_ids": [
+          "ENT-005",
+          "ENT-008",
+          "ENT-009",
+          "ENT-012",
+          "ENT-026",
+          "ENT-037",
+          "ENT-038",
+          "ENT-041",
+          "PLT-005",
+          "PLT-008",
+          "PLT-009",
+          "PLT-012",
+          "PLT-026",
+          "PLT-030",
+          "PLT-031",
+          "PLT-032",
+          "PLT-033",
+          "PLT-034",
+          "PLT-035",
+          "PLT-040"
+        ]
+      },
+      {
+        "community_id": 2,
+        "size": 13,
+        "regions": [
+          "Tanger-Tétouan-Al Hoceïma"
+        ],
+        "sample_cities": [
+          "Tanger Med",
+          "Tanger Ville",
+          "Tétouan"
+        ],
+        "node_ids": [
+          "ENT-001",
+          "ENT-002",
+          "ENT-003",
+          "ENT-030",
+          "ENT-031",
+          "ENT-032",
+          "PLT-001",
+          "PLT-002",
+          "PLT-003",
+          "PLT-042",
+          "PLT-046",
+          "PLT-047",
+          "PLT-055"
+        ]
+      },
+      {
+        "community_id": 3,
+        "size": 12,
+        "regions": [
+          "Dakhla-Oued Ed-Dahab",
+          "Guelmim-Oued Noun",
+          "Laâyoune-Sakia El Hamra",
+          "Souss-Massa"
+        ],
+        "sample_cities": [
+          "Agadir Souss",
+          "Dakhla Atlantique",
+          "Guelmim",
+          "Laâyoune Port",
+          "Tiznit"
+        ],
+        "node_ids": [
+          "ENT-021",
+          "ENT-022",
+          "ENT-027",
+          "ENT-028",
+          "ENT-029",
+          "PLT-021",
+          "PLT-022",
+          "PLT-027",
+          "PLT-028",
+          "PLT-029",
+          "PLT-036",
+          "PLT-050"
+        ]
+      },
+      {
+        "community_id": 4,
+        "size": 11,
+        "regions": [
+          "Casablanca-Settat"
+        ],
+        "sample_cities": [
+          "Casablanca Nouaceur",
+          "Casablanca Port",
+          "Casablanca Zenata",
+          "Mohammédia"
+        ],
+        "node_ids": [
+          "ENT-004",
+          "ENT-006",
+          "ENT-007",
+          "ENT-033",
+          "ENT-034",
+          "ENT-035",
+          "ENT-036",
+          "PLT-004",
+          "PLT-006",
+          "PLT-007",
+          "PLT-044"
+        ]
+      },
+      {
+        "community_id": 5,
+        "size": 11,
+        "regions": [
+          "Oriental"
+        ],
+        "sample_cities": [
+          "Berkane",
+          "Nador West Med",
+          "Oujda Technopole"
+        ],
+        "node_ids": [
+          "ENT-018",
+          "ENT-019",
+          "ENT-020",
+          "PLT-018",
+          "PLT-019",
+          "PLT-020",
+          "PLT-037",
+          "PLT-041",
+          "PLT-049",
+          "PLT-051",
+          "PLT-052"
+        ]
+      },
+      {
+        "community_id": 6,
+        "size": 10,
+        "regions": [
+          "Fès-Meknès"
+        ],
+        "sample_cities": [
+          "Fès Saïss",
+          "Meknès Agropolis",
+          "Taza"
+        ],
+        "node_ids": [
+          "ENT-015",
+          "ENT-016",
+          "ENT-017",
+          "ENT-044",
+          "ENT-045",
+          "PLT-015",
+          "PLT-016",
+          "PLT-017",
+          "PLT-039",
+          "PLT-053"
+        ]
+      },
+      {
+        "community_id": 7,
+        "size": 9,
+        "regions": [
+          "Rabat-Salé-Kénitra"
+        ],
+        "sample_cities": [
+          "Kénitra Atlantic FZ",
+          "Rabat Salé"
+        ],
+        "node_ids": [
+          "ENT-010",
+          "ENT-011",
+          "ENT-039",
+          "ENT-040",
+          "PLT-010",
+          "PLT-011",
+          "PLT-045",
+          "PLT-048",
+          "PLT-054"
+        ]
+      },
+      {
+        "community_id": 8,
+        "size": 7,
+        "regions": [
+          "Marrakech-Safi"
+        ],
+        "sample_cities": [
+          "Essaouira",
+          "Safi Port"
+        ],
+        "node_ids": [
+          "ENT-013",
+          "ENT-014",
+          "ENT-042",
+          "ENT-043",
+          "PLT-013",
+          "PLT-014",
+          "PLT-043"
+        ]
+      },
+      {
+        "community_id": 9,
+        "size": 7,
+        "regions": [
+          "Béni Mellal-Khénifra",
+          "Drâa-Tafilalet"
+        ],
+        "sample_cities": [
+          "Béni Mellal",
+          "Errachidia",
+          "Khouribga"
+        ],
+        "node_ids": [
+          "ENT-023",
+          "ENT-024",
+          "ENT-025",
+          "PLT-023",
+          "PLT-024",
+          "PLT-025",
+          "PLT-038"
+        ]
+      }
+    ],
+    "inter_cluster_bridges_count": 72,
+    "sample_inter_cluster_bridges": [
+      {
+        "from_id": "PLT-036",
+        "from_ville": "Agadir Souss",
+        "from_cluster": 3,
+        "to_id": "PLT-014",
+        "to_ville": "Essaouira",
+        "to_cluster": 8,
+        "mode_transport": "Routier",
+        "delai_h": 3.3
+      },
+      {
+        "from_id": "ENT-016",
+        "from_ville": "Meknès Agropolis",
+        "from_cluster": 6,
+        "to_id": "PLT-054",
+        "to_ville": "Kénitra Atlantic FZ",
+        "to_cluster": 7,
+        "mode_transport": "Routier",
+        "delai_h": 2.34
+      },
+      {
+        "from_id": "ENT-016",
+        "from_ville": "Meknès Agropolis",
+        "from_cluster": 6,
+        "to_id": "ENT-025",
+        "to_ville": "Errachidia",
+        "to_cluster": 9,
+        "mode_transport": "Routier",
+        "delai_h": 5.24
+      },
+      {
+        "from_id": "ENT-021",
+        "from_ville": "Agadir Souss",
+        "from_cluster": 3,
+        "to_id": "ENT-043",
+        "to_ville": "Essaouira",
+        "to_cluster": 8,
+        "mode_transport": "Routier",
+        "delai_h": 3.02
+      },
+      {
+        "from_id": "PLT-004",
+        "from_ville": "Casablanca Port",
+        "from_cluster": 4,
+        "to_id": "PLT-001",
+        "to_ville": "Tanger Med",
+        "to_cluster": 2,
+        "mode_transport": "Routier",
+        "delai_h": 6.9
+      },
+      {
+        "from_id": "PLT-004",
+        "from_ville": "Casablanca Port",
+        "from_cluster": 4,
+        "to_id": "PLT-008",
+        "to_ville": "El Jadida Jorf Lasfar",
+        "to_cluster": 1,
+        "mode_transport": "Routier",
+        "delai_h": 2.31
+      },
+      {
+        "from_id": "PLT-004",
+        "from_ville": "Casablanca Port",
+        "from_cluster": 4,
+        "to_id": "PLT-021",
+        "to_ville": "Agadir Souss",
+        "to_cluster": 3,
+        "mode_transport": "Routier",
+        "delai_h": 7.69
+      },
+      {
+        "from_id": "PLT-004",
+        "from_ville": "Casablanca Port",
+        "from_cluster": 4,
+        "to_id": "PLT-030",
+        "to_ville": "Algésiras Port",
+        "to_cluster": 1,
+        "mode_transport": "Maritime",
+        "delai_h": 15.1
+      },
+      {
+        "from_id": "PLT-004",
+        "from_ville": "Casablanca Port",
+        "from_cluster": 4,
+        "to_id": "PLT-031",
+        "to_ville": "Valence Port",
+        "to_cluster": 1,
+        "mode_transport": "Maritime",
+        "delai_h": 36.39
+      },
+      {
+        "from_id": "PLT-004",
+        "from_ville": "Casablanca Port",
+        "from_cluster": 4,
+        "to_id": "PLT-032",
+        "to_ville": "Marseille Fos",
+        "to_cluster": 1,
+        "mode_transport": "Maritime",
+        "delai_h": 62.28
+      },
+      {
+        "from_id": "PLT-004",
+        "from_ville": "Casablanca Port",
+        "from_cluster": 4,
+        "to_id": "PLT-033",
+        "to_ville": "Rotterdam Europort",
+        "to_cluster": 1,
+        "mode_transport": "Maritime",
+        "delai_h": 88.51
+      },
+      {
+        "from_id": "PLT-004",
+        "from_ville": "Casablanca Port",
+        "from_cluster": 4,
+        "to_id": "PLT-034",
+        "to_ville": "Gênes Port",
+        "to_cluster": 1,
+        "mode_transport": "Maritime",
+        "delai_h": 72.45
+      },
+      {
+        "from_id": "PLT-004",
+        "from_ville": "Casablanca Port",
+        "from_cluster": 4,
+        "to_id": "PLT-035",
+        "to_ville": "Dakar Port",
+        "to_cluster": 1,
+        "mode_transport": "Maritime",
+        "delai_h": 91.45
+      },
+      {
+        "from_id": "PLT-023",
+        "from_ville": "Béni Mellal",
+        "from_cluster": 9,
+        "to_id": "ENT-026",
+        "to_ville": "Ouarzazate",
+        "to_cluster": 1,
+        "mode_transport": "Routier",
+        "delai_h": 3.75
+      },
+      {
+        "from_id": "PLT-023",
+        "from_ville": "Béni Mellal",
+        "from_cluster": 9,
+        "to_id": "PLT-012",
+        "to_ville": "Marrakech Sidi Ghanem",
+        "to_cluster": 1,
+        "mode_transport": "Routier",
+        "delai_h": 4.5
+      }
+    ]
+  },
+  "ml_metrics": {
+    "dataset_rows": 800,
+    "late_rate_pct": 6.9,
+    "regression_comparison": {
+      "RandomForestRegressor": {
+        "mae_h": 3.12,
+        "rmse_h": 3.86,
+        "r2": 0.7605
+      },
+      "GradientBoostingRegressor": {
+        "mae_h": 2.57,
+        "rmse_h": 3.22,
+        "r2": 0.8333
+      }
+    },
+    "classification_comparison": {
+      "RandomForestClassifier": {
+        "accuracy": 0.9545,
+        "f1_score": 0.5,
+        "roc_auc": 0.9787
+      },
+      "GradientBoostingClassifier": {
+        "accuracy": 0.9545,
+        "f1_score": 0.5556,
+        "roc_auc": 0.97
+      }
+    },
+    "top_feature_importances": [
+      {
+        "feature": "distance_estimee_km",
+        "importance": 0.3673
+      },
+      {
+        "feature": "poids_total_kg",
+        "importance": 0.3615
+      },
+      {
+        "feature": "chaine_froid",
+        "importance": 0.0642
+      },
+      {
+        "feature": "mode_transport_Aérien",
+        "importance": 0.0563
+      },
+      {
+        "feature": "mois_commande",
+        "importance": 0.0363
+      },
+      {
+        "feature": "temps_transit_entrepot_h",
+        "importance": 0.0323
+      },
+      {
+        "feature": "entrepot_non_actif",
+        "importance": 0.0238
+      },
+      {
+        "feature": "mode_transport_Maritime",
+        "importance": 0.0212
+      },
+      {
+        "feature": "delai_max_h",
+        "importance": 0.0116
+      },
+      {
+        "feature": "taux_occupation_entrepot",
+        "importance": 0.0114
+      }
+    ]
+  }
+}

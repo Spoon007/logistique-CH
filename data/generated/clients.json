@@ -1,0 +1,4322 @@
+[
+  {
+    "client_id": "CLI-001",
+    "nom": "Label'Vie Tanger #1",
+    "secteur": "Grande Distribution",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 20",
+      "ville": "Tanger Med",
+      "region": "Tanger-Tétouan-Al Hoceïma",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 35.845,
+      "lon": -5.4935
+    },
+    "entrepot_rattache_id": "ENT-030",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 8205160.85,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-002",
+    "nom": "Aswak Tanger #2",
+    "secteur": "Industrie Automobile",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 99",
+      "ville": "Tanger Ville",
+      "region": "Tanger-Tétouan-Al Hoceïma",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 35.8055,
+      "lon": -5.8988
+    },
+    "entrepot_rattache_id": "ENT-031",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 6134316.01,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-003",
+    "nom": "PharmaDist Tétouan #3",
+    "secteur": "Santé & Pharma",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 14",
+      "ville": "Tétouan",
+      "region": "Tanger-Tétouan-Al Hoceïma",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 35.5165,
+      "lon": -5.4108
+    },
+    "entrepot_rattache_id": "ENT-032",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 4251964.77,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-004",
+    "nom": "AutoParts Casablanca #4",
+    "secteur": "Export Agro",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 245",
+      "ville": "Casablanca Port",
+      "region": "Casablanca-Settat",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.6241,
+      "lon": -7.527
+    },
+    "entrepot_rattache_id": "ENT-004",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "24h/24"
+    },
+    "volume_annuel_estime_mad": 598101.49,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-005",
+    "nom": "SoussAgro Casablanca #5",
+    "secteur": "E-Commerce",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 116",
+      "ville": "Casablanca Nouaceur",
+      "region": "Casablanca-Settat",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.3658,
+      "lon": -7.6159
+    },
+    "entrepot_rattache_id": "ENT-034",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 5324213.37,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-006",
+    "nom": "AtlasBuild Casablanca #6",
+    "secteur": "BTP & Énergie",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 170",
+      "ville": "Casablanca Zenata",
+      "region": "Casablanca-Settat",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.6134,
+      "lon": -7.426
+    },
+    "entrepot_rattache_id": "ENT-035",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "24h/24"
+    },
+    "volume_annuel_estime_mad": 9627148.29,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-007",
+    "nom": "TechMaroc Mohammédia #7",
+    "secteur": "Grande Distribution",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 22",
+      "ville": "Mohammédia",
+      "region": "Casablanca-Settat",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.6448,
+      "lon": -7.4045
+    },
+    "entrepot_rattache_id": "ENT-036",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 8940949.65,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-008",
+    "nom": "NovaRetail El #8",
+    "secteur": "Industrie Automobile",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 28",
+      "ville": "El Jadida Jorf Lasfar",
+      "region": "Casablanca-Settat",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.0432,
+      "lon": -8.5536
+    },
+    "entrepot_rattache_id": "ENT-008",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 4479030.59,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-009",
+    "nom": "MedLog Settat #9",
+    "secteur": "Santé & Pharma",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 34",
+      "ville": "Settat",
+      "region": "Casablanca-Settat",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 32.9267,
+      "lon": -7.629
+    },
+    "entrepot_rattache_id": "ENT-009",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 1463691.9,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-010",
+    "nom": "MaghrebSteel Rabat #10",
+    "secteur": "Export Agro",
+    "segment_tier": "PLATINUM",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 142",
+      "ville": "Rabat Salé",
+      "region": "Rabat-Salé-Kénitra",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.9477,
+      "lon": -6.824
+    },
+    "entrepot_rattache_id": "ENT-010",
+    "contraintes_sla": {
+      "delai_max_h": 24,
+      "penalite_retard_mad_h": 850.0,
+      "creneau_livraison": "24h/24"
+    },
+    "volume_annuel_estime_mad": 10398688.58,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-011",
+    "nom": "CasaFresh Kénitra #11",
+    "secteur": "E-Commerce",
+    "segment_tier": "PLATINUM",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 106",
+      "ville": "Kénitra Atlantic FZ",
+      "region": "Rabat-Salé-Kénitra",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 34.2408,
+      "lon": -6.655
+    },
+    "entrepot_rattache_id": "ENT-040",
+    "contraintes_sla": {
+      "delai_max_h": 24,
+      "penalite_retard_mad_h": 850.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 6970535.06,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-012",
+    "nom": "Marjane Marrakech #12",
+    "secteur": "BTP & Énergie",
+    "segment_tier": "PLATINUM",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 98",
+      "ville": "Marrakech Sidi Ghanem",
+      "region": "Marrakech-Safi",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 31.6102,
+      "lon": -8.0763
+    },
+    "entrepot_rattache_id": "ENT-012",
+    "contraintes_sla": {
+      "delai_max_h": 24,
+      "penalite_retard_mad_h": 850.0,
+      "creneau_livraison": "24h/24"
+    },
+    "volume_annuel_estime_mad": 6044206.32,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-013",
+    "nom": "Label'Vie Safi #13",
+    "secteur": "Grande Distribution",
+    "segment_tier": "PLATINUM",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 112",
+      "ville": "Safi Port",
+      "region": "Marrakech-Safi",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 32.2591,
+      "lon": -9.2732
+    },
+    "entrepot_rattache_id": "ENT-013",
+    "contraintes_sla": {
+      "delai_max_h": 24,
+      "penalite_retard_mad_h": 850.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 4493217.72,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-014",
+    "nom": "Aswak Essaouira #14",
+    "secteur": "Industrie Automobile",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 185",
+      "ville": "Essaouira",
+      "region": "Marrakech-Safi",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 31.531,
+      "lon": -9.7426
+    },
+    "entrepot_rattache_id": "ENT-043",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 5629874.19,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-015",
+    "nom": "PharmaDist Fès #15",
+    "secteur": "Santé & Pharma",
+    "segment_tier": "PLATINUM",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 2",
+      "ville": "Fès Saïss",
+      "region": "Fès-Meknès",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 34.1139,
+      "lon": -5.0305
+    },
+    "entrepot_rattache_id": "ENT-015",
+    "contraintes_sla": {
+      "delai_max_h": 24,
+      "penalite_retard_mad_h": 850.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 9697898.43,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-016",
+    "nom": "AutoParts Meknès #16",
+    "secteur": "Export Agro",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 86",
+      "ville": "Meknès Agropolis",
+      "region": "Fès-Meknès",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.881,
+      "lon": -5.4891
+    },
+    "entrepot_rattache_id": "ENT-045",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 3780114.59,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-017",
+    "nom": "SoussAgro Taza #17",
+    "secteur": "E-Commerce",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 178",
+      "ville": "Taza",
+      "region": "Fès-Meknès",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 34.1595,
+      "lon": -4.0437
+    },
+    "entrepot_rattache_id": "ENT-017",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 11632521.36,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-018",
+    "nom": "AtlasBuild Oujda #18",
+    "secteur": "BTP & Énergie",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 178",
+      "ville": "Oujda Technopole",
+      "region": "Oriental",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 34.7053,
+      "lon": -1.8244
+    },
+    "entrepot_rattache_id": "ENT-018",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 4079163.29,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-019",
+    "nom": "TechMaroc Nador #19",
+    "secteur": "Grande Distribution",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 202",
+      "ville": "Nador West Med",
+      "region": "Oriental",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 35.1488,
+      "lon": -3.003
+    },
+    "entrepot_rattache_id": "ENT-019",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 7208667.65,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-020",
+    "nom": "NovaRetail Berkane #20",
+    "secteur": "Industrie Automobile",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 175",
+      "ville": "Berkane",
+      "region": "Oriental",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 34.9682,
+      "lon": -2.4052
+    },
+    "entrepot_rattache_id": "ENT-020",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 11329955.26,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-021",
+    "nom": "MedLog Agadir #21",
+    "secteur": "Santé & Pharma",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 205",
+      "ville": "Agadir Souss",
+      "region": "Souss-Massa",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 30.3902,
+      "lon": -9.5634
+    },
+    "entrepot_rattache_id": "ENT-021",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 8157487.42,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-022",
+    "nom": "MaghrebSteel Tiznit #22",
+    "secteur": "Export Agro",
+    "segment_tier": "PLATINUM",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 78",
+      "ville": "Tiznit",
+      "region": "Souss-Massa",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 29.651,
+      "lon": -9.703
+    },
+    "entrepot_rattache_id": "ENT-022",
+    "contraintes_sla": {
+      "delai_max_h": 24,
+      "penalite_retard_mad_h": 850.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 9521651.97,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-023",
+    "nom": "CasaFresh Béni #23",
+    "secteur": "E-Commerce",
+    "segment_tier": "PLATINUM",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 154",
+      "ville": "Béni Mellal",
+      "region": "Béni Mellal-Khénifra",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 32.3336,
+      "lon": -6.3677
+    },
+    "entrepot_rattache_id": "ENT-023",
+    "contraintes_sla": {
+      "delai_max_h": 24,
+      "penalite_retard_mad_h": 850.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 6637831.14,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-024",
+    "nom": "Marjane Khouribga #24",
+    "secteur": "BTP & Énergie",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 93",
+      "ville": "Khouribga",
+      "region": "Béni Mellal-Khénifra",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 32.9174,
+      "lon": -6.8501
+    },
+    "entrepot_rattache_id": "ENT-024",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 1535090.75,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-025",
+    "nom": "Label'Vie Errachidia #25",
+    "secteur": "Grande Distribution",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 171",
+      "ville": "Errachidia",
+      "region": "Drâa-Tafilalet",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 31.9053,
+      "lon": -4.4001
+    },
+    "entrepot_rattache_id": "ENT-025",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 6867838.43,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-026",
+    "nom": "Aswak Ouarzazate #26",
+    "secteur": "Industrie Automobile",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 166",
+      "ville": "Ouarzazate",
+      "region": "Drâa-Tafilalet",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 30.9008,
+      "lon": -6.8481
+    },
+    "entrepot_rattache_id": "ENT-026",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 1494848.48,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-027",
+    "nom": "PharmaDist Guelmim #27",
+    "secteur": "Santé & Pharma",
+    "segment_tier": "PLATINUM",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 57",
+      "ville": "Guelmim",
+      "region": "Guelmim-Oued Noun",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 28.9889,
+      "lon": -10.054
+    },
+    "entrepot_rattache_id": "ENT-027",
+    "contraintes_sla": {
+      "delai_max_h": 24,
+      "penalite_retard_mad_h": 850.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 5487897.98,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-028",
+    "nom": "AutoParts Laâyoune #28",
+    "secteur": "Export Agro",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 198",
+      "ville": "Laâyoune Port",
+      "region": "Laâyoune-Sakia El Hamra",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 27.1859,
+      "lon": -13.169
+    },
+    "entrepot_rattache_id": "ENT-028",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 4303366.8,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-029",
+    "nom": "SoussAgro Dakhla #29",
+    "secteur": "E-Commerce",
+    "segment_tier": "PLATINUM",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 27",
+      "ville": "Dakhla Atlantique",
+      "region": "Dakhla-Oued Ed-Dahab",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 23.648,
+      "lon": -15.8813
+    },
+    "entrepot_rattache_id": "ENT-029",
+    "contraintes_sla": {
+      "delai_max_h": 24,
+      "penalite_retard_mad_h": 850.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 1613814.72,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-030",
+    "nom": "AtlasBuild Tanger #30",
+    "secteur": "BTP & Énergie",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 37",
+      "ville": "Tanger Med",
+      "region": "Tanger-Tétouan-Al Hoceïma",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 35.8538,
+      "lon": -5.5332
+    },
+    "entrepot_rattache_id": "ENT-030",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 6373099.25,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-031",
+    "nom": "TechMaroc Tanger #31",
+    "secteur": "Grande Distribution",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 25",
+      "ville": "Tanger Ville",
+      "region": "Tanger-Tétouan-Al Hoceïma",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 35.7484,
+      "lon": -5.7986
+    },
+    "entrepot_rattache_id": "ENT-031",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "24h/24"
+    },
+    "volume_annuel_estime_mad": 1039298.5,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-032",
+    "nom": "NovaRetail Tétouan #32",
+    "secteur": "Industrie Automobile",
+    "segment_tier": "PLATINUM",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 182",
+      "ville": "Tétouan",
+      "region": "Tanger-Tétouan-Al Hoceïma",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 35.5196,
+      "lon": -5.2997
+    },
+    "entrepot_rattache_id": "ENT-032",
+    "contraintes_sla": {
+      "delai_max_h": 24,
+      "penalite_retard_mad_h": 850.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 8206387.16,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-033",
+    "nom": "MedLog Casablanca #33",
+    "secteur": "Santé & Pharma",
+    "segment_tier": "PLATINUM",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 190",
+      "ville": "Casablanca Port",
+      "region": "Casablanca-Settat",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.5608,
+      "lon": -7.67
+    },
+    "entrepot_rattache_id": "ENT-004",
+    "contraintes_sla": {
+      "delai_max_h": 24,
+      "penalite_retard_mad_h": 850.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 4139128.45,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-034",
+    "nom": "MaghrebSteel Casablanca #34",
+    "secteur": "Export Agro",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 119",
+      "ville": "Casablanca Nouaceur",
+      "region": "Casablanca-Settat",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.3192,
+      "lon": -7.607
+    },
+    "entrepot_rattache_id": "ENT-034",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 2440046.37,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-035",
+    "nom": "CasaFresh Casablanca #35",
+    "secteur": "E-Commerce",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 102",
+      "ville": "Casablanca Zenata",
+      "region": "Casablanca-Settat",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.5503,
+      "lon": -7.4545
+    },
+    "entrepot_rattache_id": "ENT-035",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 5532506.38,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-036",
+    "nom": "Marjane Mohammédia #36",
+    "secteur": "BTP & Énergie",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 2",
+      "ville": "Mohammédia",
+      "region": "Casablanca-Settat",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.7235,
+      "lon": -7.4359
+    },
+    "entrepot_rattache_id": "ENT-036",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 7033837.89,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-037",
+    "nom": "Label'Vie El #37",
+    "secteur": "Grande Distribution",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 138",
+      "ville": "El Jadida Jorf Lasfar",
+      "region": "Casablanca-Settat",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.0604,
+      "lon": -8.6646
+    },
+    "entrepot_rattache_id": "ENT-008",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 1588970.91,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-038",
+    "nom": "Aswak Settat #38",
+    "secteur": "Industrie Automobile",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 126",
+      "ville": "Settat",
+      "region": "Casablanca-Settat",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.006,
+      "lon": -7.5916
+    },
+    "entrepot_rattache_id": "ENT-009",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 7432873.95,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-039",
+    "nom": "PharmaDist Rabat #39",
+    "secteur": "Santé & Pharma",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 90",
+      "ville": "Rabat Salé",
+      "region": "Rabat-Salé-Kénitra",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.9943,
+      "lon": -6.8492
+    },
+    "entrepot_rattache_id": "ENT-010",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 9811424.49,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-040",
+    "nom": "AutoParts Kénitra #40",
+    "secteur": "Export Agro",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 77",
+      "ville": "Kénitra Atlantic FZ",
+      "region": "Rabat-Salé-Kénitra",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 34.3364,
+      "lon": -6.564
+    },
+    "entrepot_rattache_id": "ENT-040",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 3929932.5,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-041",
+    "nom": "SoussAgro Marrakech #41",
+    "secteur": "E-Commerce",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 30",
+      "ville": "Marrakech Sidi Ghanem",
+      "region": "Marrakech-Safi",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 31.6126,
+      "lon": -7.9999
+    },
+    "entrepot_rattache_id": "ENT-012",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 5164309.5,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-042",
+    "nom": "AtlasBuild Safi #42",
+    "secteur": "BTP & Énergie",
+    "segment_tier": "PLATINUM",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 99",
+      "ville": "Safi Port",
+      "region": "Marrakech-Safi",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 32.2855,
+      "lon": -9.2396
+    },
+    "entrepot_rattache_id": "ENT-013",
+    "contraintes_sla": {
+      "delai_max_h": 24,
+      "penalite_retard_mad_h": 850.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 6770222.77,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-043",
+    "nom": "TechMaroc Essaouira #43",
+    "secteur": "Grande Distribution",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 36",
+      "ville": "Essaouira",
+      "region": "Marrakech-Safi",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 31.4522,
+      "lon": -9.6979
+    },
+    "entrepot_rattache_id": "ENT-043",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 10419886.21,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-044",
+    "nom": "NovaRetail Fès #44",
+    "secteur": "Industrie Automobile",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 125",
+      "ville": "Fès Saïss",
+      "region": "Fès-Meknès",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.9677,
+      "lon": -4.9436
+    },
+    "entrepot_rattache_id": "ENT-015",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 5057328.59,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-045",
+    "nom": "MedLog Meknès #45",
+    "secteur": "Santé & Pharma",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 182",
+      "ville": "Meknès Agropolis",
+      "region": "Fès-Meknès",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.9547,
+      "lon": -5.5493
+    },
+    "entrepot_rattache_id": "ENT-045",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 6893424.14,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-046",
+    "nom": "MaghrebSteel Taza #46",
+    "secteur": "Export Agro",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 57",
+      "ville": "Taza",
+      "region": "Fès-Meknès",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 34.1759,
+      "lon": -4.0508
+    },
+    "entrepot_rattache_id": "ENT-017",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "24h/24"
+    },
+    "volume_annuel_estime_mad": 2226455.48,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-047",
+    "nom": "CasaFresh Oujda #47",
+    "secteur": "E-Commerce",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 191",
+      "ville": "Oujda Technopole",
+      "region": "Oriental",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 34.7305,
+      "lon": -1.9094
+    },
+    "entrepot_rattache_id": "ENT-018",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 6979390.13,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-048",
+    "nom": "Marjane Nador #48",
+    "secteur": "BTP & Énergie",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 140",
+      "ville": "Nador West Med",
+      "region": "Oriental",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 35.2263,
+      "lon": -2.9575
+    },
+    "entrepot_rattache_id": "ENT-019",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 9180048.54,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-049",
+    "nom": "Label'Vie Berkane #49",
+    "secteur": "Grande Distribution",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 56",
+      "ville": "Berkane",
+      "region": "Oriental",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 35.0082,
+      "lon": -2.3916
+    },
+    "entrepot_rattache_id": "ENT-020",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 3748079.99,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-050",
+    "nom": "Aswak Agadir #50",
+    "secteur": "Industrie Automobile",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 116",
+      "ville": "Agadir Souss",
+      "region": "Souss-Massa",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 30.3851,
+      "lon": -9.5329
+    },
+    "entrepot_rattache_id": "ENT-021",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 5409071.36,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-051",
+    "nom": "PharmaDist Tiznit #51",
+    "secteur": "Santé & Pharma",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 199",
+      "ville": "Tiznit",
+      "region": "Souss-Massa",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 29.7535,
+      "lon": -9.7838
+    },
+    "entrepot_rattache_id": "ENT-022",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "24h/24"
+    },
+    "volume_annuel_estime_mad": 10367322.18,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-052",
+    "nom": "AutoParts Béni #52",
+    "secteur": "Export Agro",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 110",
+      "ville": "Béni Mellal",
+      "region": "Béni Mellal-Khénifra",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 32.2772,
+      "lon": -6.4147
+    },
+    "entrepot_rattache_id": "ENT-023",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 9808975.92,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-053",
+    "nom": "SoussAgro Khouribga #53",
+    "secteur": "E-Commerce",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 146",
+      "ville": "Khouribga",
+      "region": "Béni Mellal-Khénifra",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 32.8542,
+      "lon": -6.9457
+    },
+    "entrepot_rattache_id": "ENT-024",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 4052929.99,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-054",
+    "nom": "AtlasBuild Errachidia #54",
+    "secteur": "BTP & Énergie",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 75",
+      "ville": "Errachidia",
+      "region": "Drâa-Tafilalet",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 31.9445,
+      "lon": -4.3452
+    },
+    "entrepot_rattache_id": "ENT-025",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 1843169.65,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-055",
+    "nom": "TechMaroc Ouarzazate #55",
+    "secteur": "Grande Distribution",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 106",
+      "ville": "Ouarzazate",
+      "region": "Drâa-Tafilalet",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 30.9943,
+      "lon": -6.805
+    },
+    "entrepot_rattache_id": "ENT-026",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 8491761.7,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-056",
+    "nom": "NovaRetail Guelmim #56",
+    "secteur": "Industrie Automobile",
+    "segment_tier": "PLATINUM",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 38",
+      "ville": "Guelmim",
+      "region": "Guelmim-Oued Noun",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 29.0251,
+      "lon": -9.9983
+    },
+    "entrepot_rattache_id": "ENT-027",
+    "contraintes_sla": {
+      "delai_max_h": 24,
+      "penalite_retard_mad_h": 850.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 6001140.03,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-057",
+    "nom": "MedLog Laâyoune #57",
+    "secteur": "Santé & Pharma",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 69",
+      "ville": "Laâyoune Port",
+      "region": "Laâyoune-Sakia El Hamra",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 27.1766,
+      "lon": -13.2258
+    },
+    "entrepot_rattache_id": "ENT-028",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 7695126.22,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-058",
+    "nom": "MaghrebSteel Dakhla #58",
+    "secteur": "Export Agro",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 24",
+      "ville": "Dakhla Atlantique",
+      "region": "Dakhla-Oued Ed-Dahab",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 23.6673,
+      "lon": -15.912
+    },
+    "entrepot_rattache_id": "ENT-029",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "24h/24"
+    },
+    "volume_annuel_estime_mad": 5592673.88,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-059",
+    "nom": "CasaFresh Tanger #59",
+    "secteur": "E-Commerce",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 149",
+      "ville": "Tanger Med",
+      "region": "Tanger-Tétouan-Al Hoceïma",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 35.7915,
+      "lon": -5.4557
+    },
+    "entrepot_rattache_id": "ENT-030",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 8838450.27,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-060",
+    "nom": "Marjane Tanger #60",
+    "secteur": "BTP & Énergie",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 171",
+      "ville": "Tanger Ville",
+      "region": "Tanger-Tétouan-Al Hoceïma",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 35.795,
+      "lon": -5.771
+    },
+    "entrepot_rattache_id": "ENT-031",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 2809501.74,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-061",
+    "nom": "Label'Vie Tétouan #61",
+    "secteur": "Grande Distribution",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 55",
+      "ville": "Tétouan",
+      "region": "Tanger-Tétouan-Al Hoceïma",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 35.5879,
+      "lon": -5.3945
+    },
+    "entrepot_rattache_id": "ENT-032",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "24h/24"
+    },
+    "volume_annuel_estime_mad": 4218623.07,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-062",
+    "nom": "Aswak Casablanca #62",
+    "secteur": "Industrie Automobile",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 145",
+      "ville": "Casablanca Port",
+      "region": "Casablanca-Settat",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.6703,
+      "lon": -7.5595
+    },
+    "entrepot_rattache_id": "ENT-004",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 789829.38,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-063",
+    "nom": "PharmaDist Casablanca #63",
+    "secteur": "Santé & Pharma",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 215",
+      "ville": "Casablanca Nouaceur",
+      "region": "Casablanca-Settat",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.3602,
+      "lon": -7.6575
+    },
+    "entrepot_rattache_id": "ENT-034",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 5435109.9,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-064",
+    "nom": "AutoParts Casablanca #64",
+    "secteur": "Export Agro",
+    "segment_tier": "PLATINUM",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 246",
+      "ville": "Casablanca Zenata",
+      "region": "Casablanca-Settat",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.622,
+      "lon": -7.3858
+    },
+    "entrepot_rattache_id": "ENT-035",
+    "contraintes_sla": {
+      "delai_max_h": 24,
+      "penalite_retard_mad_h": 850.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 10615236.23,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-065",
+    "nom": "SoussAgro Mohammédia #65",
+    "secteur": "E-Commerce",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 224",
+      "ville": "Mohammédia",
+      "region": "Casablanca-Settat",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.7645,
+      "lon": -7.4236
+    },
+    "entrepot_rattache_id": "ENT-036",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "24h/24"
+    },
+    "volume_annuel_estime_mad": 3192074.02,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-066",
+    "nom": "AtlasBuild El #66",
+    "secteur": "BTP & Énergie",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 232",
+      "ville": "El Jadida Jorf Lasfar",
+      "region": "Casablanca-Settat",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.1435,
+      "lon": -8.714
+    },
+    "entrepot_rattache_id": "ENT-008",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "24h/24"
+    },
+    "volume_annuel_estime_mad": 8780363.27,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-067",
+    "nom": "TechMaroc Settat #67",
+    "secteur": "Grande Distribution",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 110",
+      "ville": "Settat",
+      "region": "Casablanca-Settat",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.029,
+      "lon": -7.5799
+    },
+    "entrepot_rattache_id": "ENT-009",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 2757698.83,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-068",
+    "nom": "NovaRetail Rabat #68",
+    "secteur": "Industrie Automobile",
+    "segment_tier": "PLATINUM",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 152",
+      "ville": "Rabat Salé",
+      "region": "Rabat-Salé-Kénitra",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.9716,
+      "lon": -6.8092
+    },
+    "entrepot_rattache_id": "ENT-010",
+    "contraintes_sla": {
+      "delai_max_h": 24,
+      "penalite_retard_mad_h": 850.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 344735.19,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-069",
+    "nom": "MedLog Kénitra #69",
+    "secteur": "Santé & Pharma",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 31",
+      "ville": "Kénitra Atlantic FZ",
+      "region": "Rabat-Salé-Kénitra",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 34.3489,
+      "lon": -6.5942
+    },
+    "entrepot_rattache_id": "ENT-040",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 5862977.84,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-070",
+    "nom": "MaghrebSteel Marrakech #70",
+    "secteur": "Export Agro",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 23",
+      "ville": "Marrakech Sidi Ghanem",
+      "region": "Marrakech-Safi",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 31.7112,
+      "lon": -8.1063
+    },
+    "entrepot_rattache_id": "ENT-012",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "24h/24"
+    },
+    "volume_annuel_estime_mad": 4568849.85,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-071",
+    "nom": "CasaFresh Safi #71",
+    "secteur": "E-Commerce",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 98",
+      "ville": "Safi Port",
+      "region": "Marrakech-Safi",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 32.3486,
+      "lon": -9.1916
+    },
+    "entrepot_rattache_id": "ENT-013",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 7788519.75,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-072",
+    "nom": "Marjane Essaouira #72",
+    "secteur": "BTP & Énergie",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 18",
+      "ville": "Essaouira",
+      "region": "Marrakech-Safi",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 31.514,
+      "lon": -9.848
+    },
+    "entrepot_rattache_id": "ENT-043",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 5421168.19,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-073",
+    "nom": "Label'Vie Fès #73",
+    "secteur": "Grande Distribution",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 161",
+      "ville": "Fès Saïss",
+      "region": "Fès-Meknès",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 34.0778,
+      "lon": -4.9247
+    },
+    "entrepot_rattache_id": "ENT-015",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 10354559.66,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-074",
+    "nom": "Aswak Meknès #74",
+    "secteur": "Industrie Automobile",
+    "segment_tier": "PLATINUM",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 26",
+      "ville": "Meknès Agropolis",
+      "region": "Fès-Meknès",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.8287,
+      "lon": -5.6151
+    },
+    "entrepot_rattache_id": "ENT-045",
+    "contraintes_sla": {
+      "delai_max_h": 24,
+      "penalite_retard_mad_h": 850.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 4380543.77,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-075",
+    "nom": "PharmaDist Taza #75",
+    "secteur": "Santé & Pharma",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 203",
+      "ville": "Taza",
+      "region": "Fès-Meknès",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 34.1485,
+      "lon": -4.0504
+    },
+    "entrepot_rattache_id": "ENT-017",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 3165962.57,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-076",
+    "nom": "AutoParts Oujda #76",
+    "secteur": "Export Agro",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 185",
+      "ville": "Oujda Technopole",
+      "region": "Oriental",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 34.7008,
+      "lon": -1.8584
+    },
+    "entrepot_rattache_id": "ENT-018",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 10212732.23,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-077",
+    "nom": "SoussAgro Nador #77",
+    "secteur": "E-Commerce",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 78",
+      "ville": "Nador West Med",
+      "region": "Oriental",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 35.1151,
+      "lon": -2.9143
+    },
+    "entrepot_rattache_id": "ENT-019",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 9037162.78,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-078",
+    "nom": "AtlasBuild Berkane #78",
+    "secteur": "BTP & Énergie",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 14",
+      "ville": "Berkane",
+      "region": "Oriental",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 34.9711,
+      "lon": -2.2671
+    },
+    "entrepot_rattache_id": "ENT-020",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 6064930.71,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-079",
+    "nom": "TechMaroc Agadir #79",
+    "secteur": "Grande Distribution",
+    "segment_tier": "PLATINUM",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 128",
+      "ville": "Agadir Souss",
+      "region": "Souss-Massa",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 30.4527,
+      "lon": -9.6753
+    },
+    "entrepot_rattache_id": "ENT-021",
+    "contraintes_sla": {
+      "delai_max_h": 24,
+      "penalite_retard_mad_h": 850.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 11845869.76,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-080",
+    "nom": "NovaRetail Tiznit #80",
+    "secteur": "Industrie Automobile",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 34",
+      "ville": "Tiznit",
+      "region": "Souss-Massa",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 29.677,
+      "lon": -9.6706
+    },
+    "entrepot_rattache_id": "ENT-022",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 4543596.44,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-081",
+    "nom": "MedLog Béni #81",
+    "secteur": "Santé & Pharma",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 196",
+      "ville": "Béni Mellal",
+      "region": "Béni Mellal-Khénifra",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 32.3321,
+      "lon": -6.2621
+    },
+    "entrepot_rattache_id": "ENT-023",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 446100.47,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-082",
+    "nom": "MaghrebSteel Khouribga #82",
+    "secteur": "Export Agro",
+    "segment_tier": "PLATINUM",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 68",
+      "ville": "Khouribga",
+      "region": "Béni Mellal-Khénifra",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 32.8299,
+      "lon": -6.8302
+    },
+    "entrepot_rattache_id": "ENT-024",
+    "contraintes_sla": {
+      "delai_max_h": 24,
+      "penalite_retard_mad_h": 850.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 6202674.6,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-083",
+    "nom": "CasaFresh Errachidia #83",
+    "secteur": "E-Commerce",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 129",
+      "ville": "Errachidia",
+      "region": "Drâa-Tafilalet",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 31.9795,
+      "lon": -4.4404
+    },
+    "entrepot_rattache_id": "ENT-025",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 1218526.79,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-084",
+    "nom": "Marjane Ouarzazate #84",
+    "secteur": "BTP & Énergie",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 158",
+      "ville": "Ouarzazate",
+      "region": "Drâa-Tafilalet",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 30.8564,
+      "lon": -6.9686
+    },
+    "entrepot_rattache_id": "ENT-026",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 6257830.2,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-085",
+    "nom": "Label'Vie Guelmim #85",
+    "secteur": "Grande Distribution",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 207",
+      "ville": "Guelmim",
+      "region": "Guelmim-Oued Noun",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 28.925,
+      "lon": -10.0886
+    },
+    "entrepot_rattache_id": "ENT-027",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 3894491.55,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-086",
+    "nom": "Aswak Laâyoune #86",
+    "secteur": "Industrie Automobile",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 245",
+      "ville": "Laâyoune Port",
+      "region": "Laâyoune-Sakia El Hamra",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 27.216,
+      "lon": -13.2829
+    },
+    "entrepot_rattache_id": "ENT-028",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 11114376.11,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-087",
+    "nom": "PharmaDist Dakhla #87",
+    "secteur": "Santé & Pharma",
+    "segment_tier": "PLATINUM",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 157",
+      "ville": "Dakhla Atlantique",
+      "region": "Dakhla-Oued Ed-Dahab",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 23.7044,
+      "lon": -15.9913
+    },
+    "entrepot_rattache_id": "ENT-029",
+    "contraintes_sla": {
+      "delai_max_h": 24,
+      "penalite_retard_mad_h": 850.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 1653455.33,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-088",
+    "nom": "AutoParts Tanger #88",
+    "secteur": "Export Agro",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 180",
+      "ville": "Tanger Med",
+      "region": "Tanger-Tétouan-Al Hoceïma",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 35.7931,
+      "lon": -5.5056
+    },
+    "entrepot_rattache_id": "ENT-030",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "24h/24"
+    },
+    "volume_annuel_estime_mad": 6395313.01,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-089",
+    "nom": "SoussAgro Tanger #89",
+    "secteur": "E-Commerce",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 185",
+      "ville": "Tanger Ville",
+      "region": "Tanger-Tétouan-Al Hoceïma",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 35.7162,
+      "lon": -5.8571
+    },
+    "entrepot_rattache_id": "ENT-031",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "24h/24"
+    },
+    "volume_annuel_estime_mad": 8861996.09,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-090",
+    "nom": "AtlasBuild Tétouan #90",
+    "secteur": "BTP & Énergie",
+    "segment_tier": "PLATINUM",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 231",
+      "ville": "Tétouan",
+      "region": "Tanger-Tétouan-Al Hoceïma",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 35.5042,
+      "lon": -5.3073
+    },
+    "entrepot_rattache_id": "ENT-032",
+    "contraintes_sla": {
+      "delai_max_h": 24,
+      "penalite_retard_mad_h": 850.0,
+      "creneau_livraison": "24h/24"
+    },
+    "volume_annuel_estime_mad": 6405286.98,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-091",
+    "nom": "TechMaroc Casablanca #91",
+    "secteur": "Grande Distribution",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 250",
+      "ville": "Casablanca Port",
+      "region": "Casablanca-Settat",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.6207,
+      "lon": -7.6875
+    },
+    "entrepot_rattache_id": "ENT-004",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 6251687.08,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-092",
+    "nom": "NovaRetail Casablanca #92",
+    "secteur": "Industrie Automobile",
+    "segment_tier": "PLATINUM",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 220",
+      "ville": "Casablanca Nouaceur",
+      "region": "Casablanca-Settat",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.3795,
+      "lon": -7.6137
+    },
+    "entrepot_rattache_id": "ENT-034",
+    "contraintes_sla": {
+      "delai_max_h": 24,
+      "penalite_retard_mad_h": 850.0,
+      "creneau_livraison": "24h/24"
+    },
+    "volume_annuel_estime_mad": 9336615.2,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-093",
+    "nom": "MedLog Casablanca #93",
+    "secteur": "Santé & Pharma",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 173",
+      "ville": "Casablanca Zenata",
+      "region": "Casablanca-Settat",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.6751,
+      "lon": -7.5239
+    },
+    "entrepot_rattache_id": "ENT-035",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 767445.41,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-094",
+    "nom": "MaghrebSteel Mohammédia #94",
+    "secteur": "Export Agro",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 63",
+      "ville": "Mohammédia",
+      "region": "Casablanca-Settat",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.6049,
+      "lon": -7.4074
+    },
+    "entrepot_rattache_id": "ENT-036",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 2352790.97,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-095",
+    "nom": "CasaFresh El #95",
+    "secteur": "E-Commerce",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 10",
+      "ville": "El Jadida Jorf Lasfar",
+      "region": "Casablanca-Settat",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.1262,
+      "lon": -8.5588
+    },
+    "entrepot_rattache_id": "ENT-008",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 2888054.94,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-096",
+    "nom": "Marjane Settat #96",
+    "secteur": "BTP & Énergie",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 235",
+      "ville": "Settat",
+      "region": "Casablanca-Settat",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.0407,
+      "lon": -7.6578
+    },
+    "entrepot_rattache_id": "ENT-009",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 6965547.56,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-097",
+    "nom": "Label'Vie Rabat #97",
+    "secteur": "Grande Distribution",
+    "segment_tier": "PLATINUM",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 173",
+      "ville": "Rabat Salé",
+      "region": "Rabat-Salé-Kénitra",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 34.0932,
+      "lon": -6.8993
+    },
+    "entrepot_rattache_id": "ENT-010",
+    "contraintes_sla": {
+      "delai_max_h": 24,
+      "penalite_retard_mad_h": 850.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 11460433.04,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-098",
+    "nom": "Aswak Kénitra #98",
+    "secteur": "Industrie Automobile",
+    "segment_tier": "PLATINUM",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 120",
+      "ville": "Kénitra Atlantic FZ",
+      "region": "Rabat-Salé-Kénitra",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 34.3269,
+      "lon": -6.531
+    },
+    "entrepot_rattache_id": "ENT-040",
+    "contraintes_sla": {
+      "delai_max_h": 24,
+      "penalite_retard_mad_h": 850.0,
+      "creneau_livraison": "24h/24"
+    },
+    "volume_annuel_estime_mad": 4095785.83,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-099",
+    "nom": "PharmaDist Marrakech #99",
+    "secteur": "Santé & Pharma",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 3",
+      "ville": "Marrakech Sidi Ghanem",
+      "region": "Marrakech-Safi",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 31.6461,
+      "lon": -8.0722
+    },
+    "entrepot_rattache_id": "ENT-012",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "24h/24"
+    },
+    "volume_annuel_estime_mad": 8940017.84,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-100",
+    "nom": "AutoParts Safi #100",
+    "secteur": "Export Agro",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 95",
+      "ville": "Safi Port",
+      "region": "Marrakech-Safi",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 32.3159,
+      "lon": -9.2384
+    },
+    "entrepot_rattache_id": "ENT-013",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 8856444.21,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-101",
+    "nom": "SoussAgro Essaouira #101",
+    "secteur": "E-Commerce",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 204",
+      "ville": "Essaouira",
+      "region": "Marrakech-Safi",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 31.4626,
+      "lon": -9.8484
+    },
+    "entrepot_rattache_id": "ENT-043",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 530945.51,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-102",
+    "nom": "AtlasBuild Fès #102",
+    "secteur": "BTP & Énergie",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 163",
+      "ville": "Fès Saïss",
+      "region": "Fès-Meknès",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 34.0942,
+      "lon": -4.9324
+    },
+    "entrepot_rattache_id": "ENT-015",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "24h/24"
+    },
+    "volume_annuel_estime_mad": 267178.98,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-103",
+    "nom": "TechMaroc Meknès #103",
+    "secteur": "Grande Distribution",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 218",
+      "ville": "Meknès Agropolis",
+      "region": "Fès-Meknès",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.9364,
+      "lon": -5.5819
+    },
+    "entrepot_rattache_id": "ENT-045",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 6475320.25,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-104",
+    "nom": "NovaRetail Taza #104",
+    "secteur": "Industrie Automobile",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 126",
+      "ville": "Taza",
+      "region": "Fès-Meknès",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 34.2963,
+      "lon": -3.9252
+    },
+    "entrepot_rattache_id": "ENT-017",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 8611916.58,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-105",
+    "nom": "MedLog Oujda #105",
+    "secteur": "Santé & Pharma",
+    "segment_tier": "PLATINUM",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 236",
+      "ville": "Oujda Technopole",
+      "region": "Oriental",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 34.6331,
+      "lon": -1.8464
+    },
+    "entrepot_rattache_id": "ENT-018",
+    "contraintes_sla": {
+      "delai_max_h": 24,
+      "penalite_retard_mad_h": 850.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 8484951.19,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-106",
+    "nom": "MaghrebSteel Nador #106",
+    "secteur": "Export Agro",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 250",
+      "ville": "Nador West Med",
+      "region": "Oriental",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 35.2127,
+      "lon": -2.919
+    },
+    "entrepot_rattache_id": "ENT-019",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 7737284.24,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-107",
+    "nom": "CasaFresh Berkane #107",
+    "secteur": "E-Commerce",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 152",
+      "ville": "Berkane",
+      "region": "Oriental",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 34.9322,
+      "lon": -2.3317
+    },
+    "entrepot_rattache_id": "ENT-020",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 3032067.88,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-108",
+    "nom": "Marjane Agadir #108",
+    "secteur": "BTP & Énergie",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 81",
+      "ville": "Agadir Souss",
+      "region": "Souss-Massa",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 30.5045,
+      "lon": -9.6174
+    },
+    "entrepot_rattache_id": "ENT-021",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "24h/24"
+    },
+    "volume_annuel_estime_mad": 3987178.2,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-109",
+    "nom": "Label'Vie Tiznit #109",
+    "secteur": "Grande Distribution",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 20",
+      "ville": "Tiznit",
+      "region": "Souss-Massa",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 29.7772,
+      "lon": -9.7971
+    },
+    "entrepot_rattache_id": "ENT-022",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 2076073.98,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-110",
+    "nom": "Aswak Béni #110",
+    "secteur": "Industrie Automobile",
+    "segment_tier": "PLATINUM",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 120",
+      "ville": "Béni Mellal",
+      "region": "Béni Mellal-Khénifra",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 32.3038,
+      "lon": -6.4181
+    },
+    "entrepot_rattache_id": "ENT-023",
+    "contraintes_sla": {
+      "delai_max_h": 24,
+      "penalite_retard_mad_h": 850.0,
+      "creneau_livraison": "24h/24"
+    },
+    "volume_annuel_estime_mad": 11584457.99,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-111",
+    "nom": "PharmaDist Khouribga #111",
+    "secteur": "Santé & Pharma",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 79",
+      "ville": "Khouribga",
+      "region": "Béni Mellal-Khénifra",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 32.8745,
+      "lon": -6.8429
+    },
+    "entrepot_rattache_id": "ENT-024",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 2101980.68,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-112",
+    "nom": "AutoParts Errachidia #112",
+    "secteur": "Export Agro",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 212",
+      "ville": "Errachidia",
+      "region": "Drâa-Tafilalet",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 31.9682,
+      "lon": -4.408
+    },
+    "entrepot_rattache_id": "ENT-025",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 10072115.82,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-113",
+    "nom": "SoussAgro Ouarzazate #113",
+    "secteur": "E-Commerce",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 24",
+      "ville": "Ouarzazate",
+      "region": "Drâa-Tafilalet",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 30.9569,
+      "lon": -6.8093
+    },
+    "entrepot_rattache_id": "ENT-026",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 6283151.19,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-114",
+    "nom": "AtlasBuild Guelmim #114",
+    "secteur": "BTP & Énergie",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 67",
+      "ville": "Guelmim",
+      "region": "Guelmim-Oued Noun",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 29.0446,
+      "lon": -10.1161
+    },
+    "entrepot_rattache_id": "ENT-027",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 10291565.33,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-115",
+    "nom": "TechMaroc Laâyoune #115",
+    "secteur": "Grande Distribution",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 141",
+      "ville": "Laâyoune Port",
+      "region": "Laâyoune-Sakia El Hamra",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 27.1086,
+      "lon": -13.2101
+    },
+    "entrepot_rattache_id": "ENT-028",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 1677075.75,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-116",
+    "nom": "NovaRetail Dakhla #116",
+    "secteur": "Industrie Automobile",
+    "segment_tier": "PLATINUM",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 200",
+      "ville": "Dakhla Atlantique",
+      "region": "Dakhla-Oued Ed-Dahab",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 23.7717,
+      "lon": -16.0235
+    },
+    "entrepot_rattache_id": "ENT-029",
+    "contraintes_sla": {
+      "delai_max_h": 24,
+      "penalite_retard_mad_h": 850.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 4623816.99,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-117",
+    "nom": "MedLog Tanger #117",
+    "secteur": "Santé & Pharma",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 166",
+      "ville": "Tanger Med",
+      "region": "Tanger-Tétouan-Al Hoceïma",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 35.8062,
+      "lon": -5.4895
+    },
+    "entrepot_rattache_id": "ENT-030",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 506152.15,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-118",
+    "nom": "MaghrebSteel Tanger #118",
+    "secteur": "Export Agro",
+    "segment_tier": "PLATINUM",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 232",
+      "ville": "Tanger Ville",
+      "region": "Tanger-Tétouan-Al Hoceïma",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 35.7858,
+      "lon": -5.7783
+    },
+    "entrepot_rattache_id": "ENT-031",
+    "contraintes_sla": {
+      "delai_max_h": 24,
+      "penalite_retard_mad_h": 850.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 10884666.15,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-119",
+    "nom": "CasaFresh Tétouan #119",
+    "secteur": "E-Commerce",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 85",
+      "ville": "Tétouan",
+      "region": "Tanger-Tétouan-Al Hoceïma",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 35.521,
+      "lon": -5.283
+    },
+    "entrepot_rattache_id": "ENT-032",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 2223873.2,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-120",
+    "nom": "Marjane Casablanca #120",
+    "secteur": "BTP & Énergie",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 211",
+      "ville": "Casablanca Port",
+      "region": "Casablanca-Settat",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.6473,
+      "lon": -7.6121
+    },
+    "entrepot_rattache_id": "ENT-004",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 8277751.77,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-121",
+    "nom": "Label'Vie Casablanca #121",
+    "secteur": "Grande Distribution",
+    "segment_tier": "PLATINUM",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 55",
+      "ville": "Casablanca Nouaceur",
+      "region": "Casablanca-Settat",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.441,
+      "lon": -7.6304
+    },
+    "entrepot_rattache_id": "ENT-034",
+    "contraintes_sla": {
+      "delai_max_h": 24,
+      "penalite_retard_mad_h": 850.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 10630229.64,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-122",
+    "nom": "Aswak Casablanca #122",
+    "secteur": "Industrie Automobile",
+    "segment_tier": "PLATINUM",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 159",
+      "ville": "Casablanca Zenata",
+      "region": "Casablanca-Settat",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.6561,
+      "lon": -7.4485
+    },
+    "entrepot_rattache_id": "ENT-035",
+    "contraintes_sla": {
+      "delai_max_h": 24,
+      "penalite_retard_mad_h": 850.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 5090908.42,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-123",
+    "nom": "PharmaDist Mohammédia #123",
+    "secteur": "Santé & Pharma",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 16",
+      "ville": "Mohammédia",
+      "region": "Casablanca-Settat",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.6124,
+      "lon": -7.404
+    },
+    "entrepot_rattache_id": "ENT-036",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 2593629.23,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-124",
+    "nom": "AutoParts El #124",
+    "secteur": "Export Agro",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 135",
+      "ville": "El Jadida Jorf Lasfar",
+      "region": "Casablanca-Settat",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.0715,
+      "lon": -8.5444
+    },
+    "entrepot_rattache_id": "ENT-008",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 11875492.49,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-125",
+    "nom": "SoussAgro Settat #125",
+    "secteur": "E-Commerce",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 92",
+      "ville": "Settat",
+      "region": "Casablanca-Settat",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 32.9973,
+      "lon": -7.5659
+    },
+    "entrepot_rattache_id": "ENT-009",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "24h/24"
+    },
+    "volume_annuel_estime_mad": 10973954.95,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-126",
+    "nom": "AtlasBuild Rabat #126",
+    "secteur": "BTP & Énergie",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 100",
+      "ville": "Rabat Salé",
+      "region": "Rabat-Salé-Kénitra",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.9796,
+      "lon": -6.9269
+    },
+    "entrepot_rattache_id": "ENT-010",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 594315.66,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-127",
+    "nom": "TechMaroc Kénitra #127",
+    "secteur": "Grande Distribution",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 72",
+      "ville": "Kénitra Atlantic FZ",
+      "region": "Rabat-Salé-Kénitra",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 34.1815,
+      "lon": -6.4917
+    },
+    "entrepot_rattache_id": "ENT-040",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "24h/24"
+    },
+    "volume_annuel_estime_mad": 9260395.48,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-128",
+    "nom": "NovaRetail Marrakech #128",
+    "secteur": "Industrie Automobile",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 250",
+      "ville": "Marrakech Sidi Ghanem",
+      "region": "Marrakech-Safi",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 31.6084,
+      "lon": -8.0801
+    },
+    "entrepot_rattache_id": "ENT-012",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 3381692.26,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-129",
+    "nom": "MedLog Safi #129",
+    "secteur": "Santé & Pharma",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 235",
+      "ville": "Safi Port",
+      "region": "Marrakech-Safi",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 32.3421,
+      "lon": -9.1897
+    },
+    "entrepot_rattache_id": "ENT-013",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 7014382.28,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-130",
+    "nom": "MaghrebSteel Essaouira #130",
+    "secteur": "Export Agro",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 100",
+      "ville": "Essaouira",
+      "region": "Marrakech-Safi",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 31.4824,
+      "lon": -9.6984
+    },
+    "entrepot_rattache_id": "ENT-043",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 2319179.32,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-131",
+    "nom": "CasaFresh Fès #131",
+    "secteur": "E-Commerce",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 207",
+      "ville": "Fès Saïss",
+      "region": "Fès-Meknès",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 34.076,
+      "lon": -5.0257
+    },
+    "entrepot_rattache_id": "ENT-015",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 8515571.37,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-132",
+    "nom": "Marjane Meknès #132",
+    "secteur": "BTP & Énergie",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 146",
+      "ville": "Meknès Agropolis",
+      "region": "Fès-Meknès",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.9049,
+      "lon": -5.5359
+    },
+    "entrepot_rattache_id": "ENT-045",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 10081187.88,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-133",
+    "nom": "Label'Vie Taza #133",
+    "secteur": "Grande Distribution",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 249",
+      "ville": "Taza",
+      "region": "Fès-Meknès",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 34.2119,
+      "lon": -4.0447
+    },
+    "entrepot_rattache_id": "ENT-017",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 696073.96,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-134",
+    "nom": "Aswak Oujda #134",
+    "secteur": "Industrie Automobile",
+    "segment_tier": "PLATINUM",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 155",
+      "ville": "Oujda Technopole",
+      "region": "Oriental",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 34.6308,
+      "lon": -1.9038
+    },
+    "entrepot_rattache_id": "ENT-018",
+    "contraintes_sla": {
+      "delai_max_h": 24,
+      "penalite_retard_mad_h": 850.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 4147874.42,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-135",
+    "nom": "PharmaDist Nador #135",
+    "secteur": "Santé & Pharma",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 207",
+      "ville": "Nador West Med",
+      "region": "Oriental",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 35.1016,
+      "lon": -2.8945
+    },
+    "entrepot_rattache_id": "ENT-019",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "24h/24"
+    },
+    "volume_annuel_estime_mad": 949782.56,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-136",
+    "nom": "AutoParts Berkane #136",
+    "secteur": "Export Agro",
+    "segment_tier": "PLATINUM",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 181",
+      "ville": "Berkane",
+      "region": "Oriental",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 34.9951,
+      "lon": -2.2706
+    },
+    "entrepot_rattache_id": "ENT-020",
+    "contraintes_sla": {
+      "delai_max_h": 24,
+      "penalite_retard_mad_h": 850.0,
+      "creneau_livraison": "24h/24"
+    },
+    "volume_annuel_estime_mad": 11536565.32,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-137",
+    "nom": "SoussAgro Agadir #137",
+    "secteur": "E-Commerce",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 242",
+      "ville": "Agadir Souss",
+      "region": "Souss-Massa",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 30.457,
+      "lon": -9.5826
+    },
+    "entrepot_rattache_id": "ENT-021",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "24h/24"
+    },
+    "volume_annuel_estime_mad": 3795740.56,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-138",
+    "nom": "AtlasBuild Tiznit #138",
+    "secteur": "BTP & Énergie",
+    "segment_tier": "PLATINUM",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 41",
+      "ville": "Tiznit",
+      "region": "Souss-Massa",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 29.7392,
+      "lon": -9.743
+    },
+    "entrepot_rattache_id": "ENT-022",
+    "contraintes_sla": {
+      "delai_max_h": 24,
+      "penalite_retard_mad_h": 850.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 7877868.12,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-139",
+    "nom": "TechMaroc Béni #139",
+    "secteur": "Grande Distribution",
+    "segment_tier": "PLATINUM",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 248",
+      "ville": "Béni Mellal",
+      "region": "Béni Mellal-Khénifra",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 32.3485,
+      "lon": -6.2797
+    },
+    "entrepot_rattache_id": "ENT-023",
+    "contraintes_sla": {
+      "delai_max_h": 24,
+      "penalite_retard_mad_h": 850.0,
+      "creneau_livraison": "24h/24"
+    },
+    "volume_annuel_estime_mad": 2873037.26,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-140",
+    "nom": "NovaRetail Khouribga #140",
+    "secteur": "Industrie Automobile",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 45",
+      "ville": "Khouribga",
+      "region": "Béni Mellal-Khénifra",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 32.8592,
+      "lon": -6.8642
+    },
+    "entrepot_rattache_id": "ENT-024",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "24h/24"
+    },
+    "volume_annuel_estime_mad": 1746343.29,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-141",
+    "nom": "MedLog Errachidia #141",
+    "secteur": "Santé & Pharma",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 243",
+      "ville": "Errachidia",
+      "region": "Drâa-Tafilalet",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 31.9678,
+      "lon": -4.4135
+    },
+    "entrepot_rattache_id": "ENT-025",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 2389460.63,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-142",
+    "nom": "MaghrebSteel Ouarzazate #142",
+    "secteur": "Export Agro",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 208",
+      "ville": "Ouarzazate",
+      "region": "Drâa-Tafilalet",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 31.0031,
+      "lon": -6.9438
+    },
+    "entrepot_rattache_id": "ENT-026",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 11256081.57,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-143",
+    "nom": "CasaFresh Guelmim #143",
+    "secteur": "E-Commerce",
+    "segment_tier": "PLATINUM",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 191",
+      "ville": "Guelmim",
+      "region": "Guelmim-Oued Noun",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 28.911,
+      "lon": -10.085
+    },
+    "entrepot_rattache_id": "ENT-027",
+    "contraintes_sla": {
+      "delai_max_h": 24,
+      "penalite_retard_mad_h": 850.0,
+      "creneau_livraison": "24h/24"
+    },
+    "volume_annuel_estime_mad": 2222677.15,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-144",
+    "nom": "Marjane Laâyoune #144",
+    "secteur": "BTP & Énergie",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 23",
+      "ville": "Laâyoune Port",
+      "region": "Laâyoune-Sakia El Hamra",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 27.2115,
+      "lon": -13.1727
+    },
+    "entrepot_rattache_id": "ENT-028",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "24h/24"
+    },
+    "volume_annuel_estime_mad": 5497901.73,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-145",
+    "nom": "Label'Vie Dakhla #145",
+    "secteur": "Grande Distribution",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 64",
+      "ville": "Dakhla Atlantique",
+      "region": "Dakhla-Oued Ed-Dahab",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 23.7196,
+      "lon": -15.9839
+    },
+    "entrepot_rattache_id": "ENT-029",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 8714859.66,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-146",
+    "nom": "Aswak Tanger #146",
+    "secteur": "Industrie Automobile",
+    "segment_tier": "PLATINUM",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 113",
+      "ville": "Tanger Med",
+      "region": "Tanger-Tétouan-Al Hoceïma",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 35.923,
+      "lon": -5.4206
+    },
+    "entrepot_rattache_id": "ENT-030",
+    "contraintes_sla": {
+      "delai_max_h": 24,
+      "penalite_retard_mad_h": 850.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 6043713.42,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-147",
+    "nom": "PharmaDist Tanger #147",
+    "secteur": "Santé & Pharma",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 140",
+      "ville": "Tanger Ville",
+      "region": "Tanger-Tétouan-Al Hoceïma",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 35.7371,
+      "lon": -5.7748
+    },
+    "entrepot_rattache_id": "ENT-031",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 2161214.01,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-148",
+    "nom": "AutoParts Tétouan #148",
+    "secteur": "Export Agro",
+    "segment_tier": "PLATINUM",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 217",
+      "ville": "Tétouan",
+      "region": "Tanger-Tétouan-Al Hoceïma",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 35.5049,
+      "lon": -5.449
+    },
+    "entrepot_rattache_id": "ENT-032",
+    "contraintes_sla": {
+      "delai_max_h": 24,
+      "penalite_retard_mad_h": 850.0,
+      "creneau_livraison": "24h/24"
+    },
+    "volume_annuel_estime_mad": 11432030.04,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-149",
+    "nom": "SoussAgro Casablanca #149",
+    "secteur": "E-Commerce",
+    "segment_tier": "PLATINUM",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 44",
+      "ville": "Casablanca Port",
+      "region": "Casablanca-Settat",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.6767,
+      "lon": -7.6724
+    },
+    "entrepot_rattache_id": "ENT-004",
+    "contraintes_sla": {
+      "delai_max_h": 24,
+      "penalite_retard_mad_h": 850.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 6677793.54,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-150",
+    "nom": "AtlasBuild Casablanca #150",
+    "secteur": "BTP & Énergie",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 24",
+      "ville": "Casablanca Nouaceur",
+      "region": "Casablanca-Settat",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.3383,
+      "lon": -7.5026
+    },
+    "entrepot_rattache_id": "ENT-034",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 8527929.6,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-151",
+    "nom": "TechMaroc Casablanca #151",
+    "secteur": "Grande Distribution",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 168",
+      "ville": "Casablanca Zenata",
+      "region": "Casablanca-Settat",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.5747,
+      "lon": -7.4048
+    },
+    "entrepot_rattache_id": "ENT-035",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 879279.98,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-152",
+    "nom": "NovaRetail Mohammédia #152",
+    "secteur": "Industrie Automobile",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 250",
+      "ville": "Mohammédia",
+      "region": "Casablanca-Settat",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.6308,
+      "lon": -7.3474
+    },
+    "entrepot_rattache_id": "ENT-036",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "24h/24"
+    },
+    "volume_annuel_estime_mad": 8012025.24,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-153",
+    "nom": "MedLog El #153",
+    "secteur": "Santé & Pharma",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 25",
+      "ville": "El Jadida Jorf Lasfar",
+      "region": "Casablanca-Settat",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.0356,
+      "lon": -8.6204
+    },
+    "entrepot_rattache_id": "ENT-008",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 2054681.73,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-154",
+    "nom": "MaghrebSteel Settat #154",
+    "secteur": "Export Agro",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 110",
+      "ville": "Settat",
+      "region": "Casablanca-Settat",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 32.9268,
+      "lon": -7.5583
+    },
+    "entrepot_rattache_id": "ENT-009",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 2596178.91,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-155",
+    "nom": "CasaFresh Rabat #155",
+    "secteur": "E-Commerce",
+    "segment_tier": "PLATINUM",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 44",
+      "ville": "Rabat Salé",
+      "region": "Rabat-Salé-Kénitra",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 34.0458,
+      "lon": -6.7557
+    },
+    "entrepot_rattache_id": "ENT-010",
+    "contraintes_sla": {
+      "delai_max_h": 24,
+      "penalite_retard_mad_h": 850.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 10164286.62,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-156",
+    "nom": "Marjane Kénitra #156",
+    "secteur": "BTP & Énergie",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 102",
+      "ville": "Kénitra Atlantic FZ",
+      "region": "Rabat-Salé-Kénitra",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 34.2558,
+      "lon": -6.5091
+    },
+    "entrepot_rattache_id": "ENT-040",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "24h/24"
+    },
+    "volume_annuel_estime_mad": 1320858.31,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-157",
+    "nom": "Label'Vie Marrakech #157",
+    "secteur": "Grande Distribution",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 48",
+      "ville": "Marrakech Sidi Ghanem",
+      "region": "Marrakech-Safi",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 31.6465,
+      "lon": -8.056
+    },
+    "entrepot_rattache_id": "ENT-012",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 5487859.43,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-158",
+    "nom": "Aswak Safi #158",
+    "secteur": "Industrie Automobile",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 120",
+      "ville": "Safi Port",
+      "region": "Marrakech-Safi",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 32.2568,
+      "lon": -9.1765
+    },
+    "entrepot_rattache_id": "ENT-013",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 2025785.42,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-159",
+    "nom": "PharmaDist Essaouira #159",
+    "secteur": "Santé & Pharma",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 25",
+      "ville": "Essaouira",
+      "region": "Marrakech-Safi",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 31.4339,
+      "lon": -9.7876
+    },
+    "entrepot_rattache_id": "ENT-043",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 11655790.06,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-160",
+    "nom": "AutoParts Fès #160",
+    "secteur": "Export Agro",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 142",
+      "ville": "Fès Saïss",
+      "region": "Fès-Meknès",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.9541,
+      "lon": -5.0206
+    },
+    "entrepot_rattache_id": "ENT-015",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 11596125.52,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-161",
+    "nom": "SoussAgro Meknès #161",
+    "secteur": "E-Commerce",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 240",
+      "ville": "Meknès Agropolis",
+      "region": "Fès-Meknès",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.889,
+      "lon": -5.4786
+    },
+    "entrepot_rattache_id": "ENT-045",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 3761512.28,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-162",
+    "nom": "AtlasBuild Taza #162",
+    "secteur": "BTP & Énergie",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 219",
+      "ville": "Taza",
+      "region": "Fès-Meknès",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 34.2519,
+      "lon": -4.0099
+    },
+    "entrepot_rattache_id": "ENT-017",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 1663312.03,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-163",
+    "nom": "TechMaroc Oujda #163",
+    "secteur": "Grande Distribution",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 45",
+      "ville": "Oujda Technopole",
+      "region": "Oriental",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 34.7622,
+      "lon": -1.9685
+    },
+    "entrepot_rattache_id": "ENT-018",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 9749413.48,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-164",
+    "nom": "NovaRetail Nador #164",
+    "secteur": "Industrie Automobile",
+    "segment_tier": "PLATINUM",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 109",
+      "ville": "Nador West Med",
+      "region": "Oriental",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 35.0922,
+      "lon": -2.9005
+    },
+    "entrepot_rattache_id": "ENT-019",
+    "contraintes_sla": {
+      "delai_max_h": 24,
+      "penalite_retard_mad_h": 850.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 11967913.41,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-165",
+    "nom": "MedLog Berkane #165",
+    "secteur": "Santé & Pharma",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 214",
+      "ville": "Berkane",
+      "region": "Oriental",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 34.9371,
+      "lon": -2.3524
+    },
+    "entrepot_rattache_id": "ENT-020",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 1272572.43,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-166",
+    "nom": "MaghrebSteel Agadir #166",
+    "secteur": "Export Agro",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 142",
+      "ville": "Agadir Souss",
+      "region": "Souss-Massa",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 30.3965,
+      "lon": -9.6384
+    },
+    "entrepot_rattache_id": "ENT-021",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 11026652.45,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-167",
+    "nom": "CasaFresh Tiznit #167",
+    "secteur": "E-Commerce",
+    "segment_tier": "PLATINUM",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 180",
+      "ville": "Tiznit",
+      "region": "Souss-Massa",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 29.7196,
+      "lon": -9.7275
+    },
+    "entrepot_rattache_id": "ENT-022",
+    "contraintes_sla": {
+      "delai_max_h": 24,
+      "penalite_retard_mad_h": 850.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 1572096.4,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-168",
+    "nom": "Marjane Béni #168",
+    "secteur": "BTP & Énergie",
+    "segment_tier": "PLATINUM",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 146",
+      "ville": "Béni Mellal",
+      "region": "Béni Mellal-Khénifra",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 32.3531,
+      "lon": -6.3033
+    },
+    "entrepot_rattache_id": "ENT-023",
+    "contraintes_sla": {
+      "delai_max_h": 24,
+      "penalite_retard_mad_h": 850.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 11117905.96,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-169",
+    "nom": "Label'Vie Khouribga #169",
+    "secteur": "Grande Distribution",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 26",
+      "ville": "Khouribga",
+      "region": "Béni Mellal-Khénifra",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 32.9325,
+      "lon": -6.8402
+    },
+    "entrepot_rattache_id": "ENT-024",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "24h/24"
+    },
+    "volume_annuel_estime_mad": 10565249.36,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-170",
+    "nom": "Aswak Errachidia #170",
+    "secteur": "Industrie Automobile",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 168",
+      "ville": "Errachidia",
+      "region": "Drâa-Tafilalet",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 31.9288,
+      "lon": -4.407
+    },
+    "entrepot_rattache_id": "ENT-025",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 2273346.81,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-171",
+    "nom": "PharmaDist Ouarzazate #171",
+    "secteur": "Santé & Pharma",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 159",
+      "ville": "Ouarzazate",
+      "region": "Drâa-Tafilalet",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 30.9385,
+      "lon": -6.8587
+    },
+    "entrepot_rattache_id": "ENT-026",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 4900564.74,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-172",
+    "nom": "AutoParts Guelmim #172",
+    "secteur": "Export Agro",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 177",
+      "ville": "Guelmim",
+      "region": "Guelmim-Oued Noun",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 28.9398,
+      "lon": -10.0132
+    },
+    "entrepot_rattache_id": "ENT-027",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "24h/24"
+    },
+    "volume_annuel_estime_mad": 10790118.51,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-173",
+    "nom": "SoussAgro Laâyoune #173",
+    "secteur": "E-Commerce",
+    "segment_tier": "PLATINUM",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 210",
+      "ville": "Laâyoune Port",
+      "region": "Laâyoune-Sakia El Hamra",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 27.2065,
+      "lon": -13.2373
+    },
+    "entrepot_rattache_id": "ENT-028",
+    "contraintes_sla": {
+      "delai_max_h": 24,
+      "penalite_retard_mad_h": 850.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 10334258.7,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-174",
+    "nom": "AtlasBuild Dakhla #174",
+    "secteur": "BTP & Énergie",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 249",
+      "ville": "Dakhla Atlantique",
+      "region": "Dakhla-Oued Ed-Dahab",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 23.7512,
+      "lon": -16.0228
+    },
+    "entrepot_rattache_id": "ENT-029",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 9344863.08,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-175",
+    "nom": "TechMaroc Tanger #175",
+    "secteur": "Grande Distribution",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 187",
+      "ville": "Tanger Med",
+      "region": "Tanger-Tétouan-Al Hoceïma",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 35.8661,
+      "lon": -5.4788
+    },
+    "entrepot_rattache_id": "ENT-030",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 5440170.03,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-176",
+    "nom": "NovaRetail Tanger #176",
+    "secteur": "Industrie Automobile",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 105",
+      "ville": "Tanger Ville",
+      "region": "Tanger-Tétouan-Al Hoceïma",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 35.8029,
+      "lon": -5.7873
+    },
+    "entrepot_rattache_id": "ENT-031",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "24h/24"
+    },
+    "volume_annuel_estime_mad": 9896954.36,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-177",
+    "nom": "MedLog Tétouan #177",
+    "secteur": "Santé & Pharma",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 41",
+      "ville": "Tétouan",
+      "region": "Tanger-Tétouan-Al Hoceïma",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 35.5107,
+      "lon": -5.3249
+    },
+    "entrepot_rattache_id": "ENT-032",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "14h-20h"
+    },
+    "volume_annuel_estime_mad": 1843885.4,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-178",
+    "nom": "MaghrebSteel Casablanca #178",
+    "secteur": "Export Agro",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 226",
+      "ville": "Casablanca Port",
+      "region": "Casablanca-Settat",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.6193,
+      "lon": -7.6701
+    },
+    "entrepot_rattache_id": "ENT-004",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 10084475.96,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-179",
+    "nom": "CasaFresh Casablanca #179",
+    "secteur": "E-Commerce",
+    "segment_tier": "GOLD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 117",
+      "ville": "Casablanca Nouaceur",
+      "region": "Casablanca-Settat",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.2866,
+      "lon": -7.615
+    },
+    "entrepot_rattache_id": "ENT-034",
+    "contraintes_sla": {
+      "delai_max_h": 48,
+      "penalite_retard_mad_h": 400.0,
+      "creneau_livraison": "08h-18h"
+    },
+    "volume_annuel_estime_mad": 3469235.61,
+    "statut": "ACTIF"
+  },
+  {
+    "client_id": "CLI-180",
+    "nom": "Marjane Casablanca #180",
+    "secteur": "BTP & Énergie",
+    "segment_tier": "STANDARD",
+    "adresse": {
+      "rue": "Zone Industrielle Lot 130",
+      "ville": "Casablanca Zenata",
+      "region": "Casablanca-Settat",
+      "pays": "Maroc"
+    },
+    "coordonnees": {
+      "lat": 33.6164,
+      "lon": -7.3988
+    },
+    "entrepot_rattache_id": "ENT-035",
+    "contraintes_sla": {
+      "delai_max_h": 72,
+      "penalite_retard_mad_h": 150.0,
+      "creneau_livraison": "06h-12h"
+    },
+    "volume_annuel_estime_mad": 3092772.61,
+    "statut": "ACTIF"
+  }
+]

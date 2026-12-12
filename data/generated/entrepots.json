@@ -1,0 +1,2502 @@
+[
+  {
+    "entrepot_id": "PLT-001",
+    "nom": "Plateforme Tanger Med",
+    "type_site": "PLATEFORME",
+    "sous_type": "PORT_MAJEUR",
+    "ville": "Tanger Med",
+    "region": "Tanger-Tétouan-Al Hoceïma",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 35.8811,
+      "lon": -5.505
+    },
+    "capacite_tonnes": 6442,
+    "taux_occupation": 0.71,
+    "cout_traitement_mad_t": 124.29,
+    "temps_transit_h": 6.7,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": true,
+      "quais_chargement": 19,
+      "acces_ferroviaire": true
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.916
+  },
+  {
+    "entrepot_id": "PLT-002",
+    "nom": "Plateforme Tanger Ville",
+    "type_site": "PLATEFORME",
+    "sous_type": "HUB_REGIONAL",
+    "ville": "Tanger Ville",
+    "region": "Tanger-Tétouan-Al Hoceïma",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 35.7595,
+      "lon": -5.834
+    },
+    "capacite_tonnes": 1842,
+    "taux_occupation": 0.59,
+    "cout_traitement_mad_t": 130.4,
+    "temps_transit_h": 8.4,
+    "equipements": {
+      "chambre_froide": false,
+      "dedouanement": false,
+      "quais_chargement": 32,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.887
+  },
+  {
+    "entrepot_id": "PLT-003",
+    "nom": "Plateforme Tétouan",
+    "type_site": "PLATEFORME",
+    "sous_type": "REGIONAL",
+    "ville": "Tétouan",
+    "region": "Tanger-Tétouan-Al Hoceïma",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 35.5889,
+      "lon": -5.3626
+    },
+    "capacite_tonnes": 3544,
+    "taux_occupation": 0.76,
+    "cout_traitement_mad_t": 78.6,
+    "temps_transit_h": 6.5,
+    "equipements": {
+      "chambre_froide": false,
+      "dedouanement": false,
+      "quais_chargement": 19,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.98
+  },
+  {
+    "entrepot_id": "PLT-004",
+    "nom": "Plateforme Casablanca Port",
+    "type_site": "PLATEFORME",
+    "sous_type": "PORT_MAJEUR",
+    "ville": "Casablanca Port",
+    "region": "Casablanca-Settat",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 33.6069,
+      "lon": -7.6114
+    },
+    "capacite_tonnes": 7878,
+    "taux_occupation": 0.86,
+    "cout_traitement_mad_t": 137.74,
+    "temps_transit_h": 8.5,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": true,
+      "quais_chargement": 36,
+      "acces_ferroviaire": true
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.863
+  },
+  {
+    "entrepot_id": "PLT-005",
+    "nom": "Plateforme Casablanca Nouaceur",
+    "type_site": "PLATEFORME",
+    "sous_type": "HUB_AERIEN",
+    "ville": "Casablanca Nouaceur",
+    "region": "Casablanca-Settat",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 33.3675,
+      "lon": -7.5899
+    },
+    "capacite_tonnes": 4221,
+    "taux_occupation": 0.82,
+    "cout_traitement_mad_t": 84.11,
+    "temps_transit_h": 7.4,
+    "equipements": {
+      "chambre_froide": false,
+      "dedouanement": true,
+      "quais_chargement": 25,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.895
+  },
+  {
+    "entrepot_id": "PLT-006",
+    "nom": "Plateforme Casablanca Zenata",
+    "type_site": "PLATEFORME",
+    "sous_type": "HUB_CENTRAL",
+    "ville": "Casablanca Zenata",
+    "region": "Casablanca-Settat",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 33.635,
+      "lon": -7.475
+    },
+    "capacite_tonnes": 16900,
+    "taux_occupation": 0.78,
+    "cout_traitement_mad_t": 81.34,
+    "temps_transit_h": 2.3,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 22,
+      "acces_ferroviaire": true
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.966
+  },
+  {
+    "entrepot_id": "PLT-007",
+    "nom": "Plateforme Mohammédia",
+    "type_site": "PLATEFORME",
+    "sous_type": "HUB_REGIONAL",
+    "ville": "Mohammédia",
+    "region": "Casablanca-Settat",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 33.6866,
+      "lon": -7.3829
+    },
+    "capacite_tonnes": 5270,
+    "taux_occupation": 0.61,
+    "cout_traitement_mad_t": 122.95,
+    "temps_transit_h": 9.0,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 22,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.912
+  },
+  {
+    "entrepot_id": "PLT-008",
+    "nom": "Plateforme El Jadida Jorf Lasfar",
+    "type_site": "PLATEFORME",
+    "sous_type": "PORT_REGIONAL",
+    "ville": "El Jadida Jorf Lasfar",
+    "region": "Casablanca-Settat",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 33.1167,
+      "lon": -8.6333
+    },
+    "capacite_tonnes": 8564,
+    "taux_occupation": 0.86,
+    "cout_traitement_mad_t": 136.85,
+    "temps_transit_h": 4.2,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": true,
+      "quais_chargement": 42,
+      "acces_ferroviaire": true
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.912
+  },
+  {
+    "entrepot_id": "PLT-009",
+    "nom": "Plateforme Settat",
+    "type_site": "PLATEFORME",
+    "sous_type": "REGIONAL",
+    "ville": "Settat",
+    "region": "Casablanca-Settat",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 33.001,
+      "lon": -7.6166
+    },
+    "capacite_tonnes": 5892,
+    "taux_occupation": 0.61,
+    "cout_traitement_mad_t": 47.62,
+    "temps_transit_h": 9.0,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 26,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.865
+  },
+  {
+    "entrepot_id": "PLT-010",
+    "nom": "Plateforme Rabat Salé",
+    "type_site": "PLATEFORME",
+    "sous_type": "HUB_REGIONAL",
+    "ville": "Rabat Salé",
+    "region": "Rabat-Salé-Kénitra",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 34.0209,
+      "lon": -6.8416
+    },
+    "capacite_tonnes": 5059,
+    "taux_occupation": 0.61,
+    "cout_traitement_mad_t": 119.71,
+    "temps_transit_h": 5.5,
+    "equipements": {
+      "chambre_froide": false,
+      "dedouanement": false,
+      "quais_chargement": 17,
+      "acces_ferroviaire": true
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.91
+  },
+  {
+    "entrepot_id": "PLT-011",
+    "nom": "Plateforme Kénitra Atlantic FZ",
+    "type_site": "PLATEFORME",
+    "sous_type": "HUB_INDUSTRIEL",
+    "ville": "Kénitra Atlantic FZ",
+    "region": "Rabat-Salé-Kénitra",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 34.261,
+      "lon": -6.5802
+    },
+    "capacite_tonnes": 3057,
+    "taux_occupation": 0.57,
+    "cout_traitement_mad_t": 112.33,
+    "temps_transit_h": 2.0,
+    "equipements": {
+      "chambre_froide": false,
+      "dedouanement": false,
+      "quais_chargement": 44,
+      "acces_ferroviaire": true
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.949
+  },
+  {
+    "entrepot_id": "PLT-012",
+    "nom": "Plateforme Marrakech Sidi Ghanem",
+    "type_site": "PLATEFORME",
+    "sous_type": "HUB_REGIONAL",
+    "ville": "Marrakech Sidi Ghanem",
+    "region": "Marrakech-Safi",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 31.6697,
+      "lon": -8.0347
+    },
+    "capacite_tonnes": 3114,
+    "taux_occupation": 0.62,
+    "cout_traitement_mad_t": 51.65,
+    "temps_transit_h": 7.3,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 30,
+      "acces_ferroviaire": true
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.946
+  },
+  {
+    "entrepot_id": "PLT-013",
+    "nom": "Plateforme Safi Port",
+    "type_site": "PLATEFORME",
+    "sous_type": "PORT_REGIONAL",
+    "ville": "Safi Port",
+    "region": "Marrakech-Safi",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 32.2994,
+      "lon": -9.2372
+    },
+    "capacite_tonnes": 6041,
+    "taux_occupation": 0.79,
+    "cout_traitement_mad_t": 73.53,
+    "temps_transit_h": 4.5,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": true,
+      "quais_chargement": 36,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.902
+  },
+  {
+    "entrepot_id": "PLT-014",
+    "nom": "Plateforme Essaouira",
+    "type_site": "PLATEFORME",
+    "sous_type": "PERIPHERIQUE",
+    "ville": "Essaouira",
+    "region": "Marrakech-Safi",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 31.5085,
+      "lon": -9.7595
+    },
+    "capacite_tonnes": 3922,
+    "taux_occupation": 0.71,
+    "cout_traitement_mad_t": 63.22,
+    "temps_transit_h": 7.3,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 21,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.94
+  },
+  {
+    "entrepot_id": "PLT-015",
+    "nom": "Plateforme Fès Saïss",
+    "type_site": "PLATEFORME",
+    "sous_type": "HUB_REGIONAL",
+    "ville": "Fès Saïss",
+    "region": "Fès-Meknès",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 34.0331,
+      "lon": -5.0003
+    },
+    "capacite_tonnes": 3965,
+    "taux_occupation": 0.64,
+    "cout_traitement_mad_t": 124.2,
+    "temps_transit_h": 4.4,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 30,
+      "acces_ferroviaire": true
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.92
+  },
+  {
+    "entrepot_id": "PLT-016",
+    "nom": "Plateforme Meknès Agropolis",
+    "type_site": "PLATEFORME",
+    "sous_type": "HUB_REGIONAL",
+    "ville": "Meknès Agropolis",
+    "region": "Fès-Meknès",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 33.8935,
+      "lon": -5.5473
+    },
+    "capacite_tonnes": 5122,
+    "taux_occupation": 0.77,
+    "cout_traitement_mad_t": 93.56,
+    "temps_transit_h": 8.3,
+    "equipements": {
+      "chambre_froide": false,
+      "dedouanement": false,
+      "quais_chargement": 20,
+      "acces_ferroviaire": true
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.946
+  },
+  {
+    "entrepot_id": "PLT-017",
+    "nom": "Plateforme Taza",
+    "type_site": "PLATEFORME",
+    "sous_type": "CORRIDOR",
+    "ville": "Taza",
+    "region": "Fès-Meknès",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 34.2133,
+      "lon": -4.0103
+    },
+    "capacite_tonnes": 3824,
+    "taux_occupation": 0.69,
+    "cout_traitement_mad_t": 105.13,
+    "temps_transit_h": 4.7,
+    "equipements": {
+      "chambre_froide": false,
+      "dedouanement": false,
+      "quais_chargement": 25,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.947
+  },
+  {
+    "entrepot_id": "PLT-018",
+    "nom": "Plateforme Oujda Technopole",
+    "type_site": "PLATEFORME",
+    "sous_type": "HUB_REGIONAL",
+    "ville": "Oujda Technopole",
+    "region": "Oriental",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 34.6814,
+      "lon": -1.9086
+    },
+    "capacite_tonnes": 3340,
+    "taux_occupation": 0.83,
+    "cout_traitement_mad_t": 59.0,
+    "temps_transit_h": 2.4,
+    "equipements": {
+      "chambre_froide": false,
+      "dedouanement": false,
+      "quais_chargement": 14,
+      "acces_ferroviaire": true
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.919
+  },
+  {
+    "entrepot_id": "PLT-019",
+    "nom": "Plateforme Nador West Med",
+    "type_site": "PLATEFORME",
+    "sous_type": "PORT_REGIONAL",
+    "ville": "Nador West Med",
+    "region": "Oriental",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 35.1681,
+      "lon": -2.9335
+    },
+    "capacite_tonnes": 14318,
+    "taux_occupation": 0.72,
+    "cout_traitement_mad_t": 113.24,
+    "temps_transit_h": 5.1,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": true,
+      "quais_chargement": 35,
+      "acces_ferroviaire": true
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.892
+  },
+  {
+    "entrepot_id": "PLT-020",
+    "nom": "Plateforme Berkane",
+    "type_site": "PLATEFORME",
+    "sous_type": "PERIPHERIQUE",
+    "ville": "Berkane",
+    "region": "Oriental",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 34.92,
+      "lon": -2.32
+    },
+    "capacite_tonnes": 1545,
+    "taux_occupation": 0.87,
+    "cout_traitement_mad_t": 126.74,
+    "temps_transit_h": 9.1,
+    "equipements": {
+      "chambre_froide": false,
+      "dedouanement": false,
+      "quais_chargement": 24,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.883
+  },
+  {
+    "entrepot_id": "PLT-021",
+    "nom": "Plateforme Agadir Souss",
+    "type_site": "PLATEFORME",
+    "sous_type": "PORT_REGIONAL",
+    "ville": "Agadir Souss",
+    "region": "Souss-Massa",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 30.4278,
+      "lon": -9.5981
+    },
+    "capacite_tonnes": 15401,
+    "taux_occupation": 0.69,
+    "cout_traitement_mad_t": 49.77,
+    "temps_transit_h": 4.0,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": true,
+      "quais_chargement": 17,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.919
+  },
+  {
+    "entrepot_id": "PLT-022",
+    "nom": "Plateforme Tiznit",
+    "type_site": "PLATEFORME",
+    "sous_type": "PERIPHERIQUE",
+    "ville": "Tiznit",
+    "region": "Souss-Massa",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 29.6974,
+      "lon": -9.7316
+    },
+    "capacite_tonnes": 5306,
+    "taux_occupation": 0.76,
+    "cout_traitement_mad_t": 138.85,
+    "temps_transit_h": 6.8,
+    "equipements": {
+      "chambre_froide": false,
+      "dedouanement": false,
+      "quais_chargement": 38,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.94
+  },
+  {
+    "entrepot_id": "PLT-023",
+    "nom": "Plateforme Béni Mellal",
+    "type_site": "PLATEFORME",
+    "sous_type": "HUB_REGIONAL",
+    "ville": "Béni Mellal",
+    "region": "Béni Mellal-Khénifra",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 32.3373,
+      "lon": -6.3498
+    },
+    "capacite_tonnes": 5635,
+    "taux_occupation": 0.65,
+    "cout_traitement_mad_t": 131.15,
+    "temps_transit_h": 5.6,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 40,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.919
+  },
+  {
+    "entrepot_id": "PLT-024",
+    "nom": "Plateforme Khouribga",
+    "type_site": "PLATEFORME",
+    "sous_type": "REGIONAL",
+    "ville": "Khouribga",
+    "region": "Béni Mellal-Khénifra",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 32.8811,
+      "lon": -6.9063
+    },
+    "capacite_tonnes": 3525,
+    "taux_occupation": 0.84,
+    "cout_traitement_mad_t": 71.34,
+    "temps_transit_h": 8.2,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 25,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.896
+  },
+  {
+    "entrepot_id": "PLT-025",
+    "nom": "Plateforme Errachidia",
+    "type_site": "PLATEFORME",
+    "sous_type": "PERIPHERIQUE",
+    "ville": "Errachidia",
+    "region": "Drâa-Tafilalet",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 31.9314,
+      "lon": -4.4266
+    },
+    "capacite_tonnes": 2134,
+    "taux_occupation": 0.79,
+    "cout_traitement_mad_t": 67.28,
+    "temps_transit_h": 4.7,
+    "equipements": {
+      "chambre_froide": false,
+      "dedouanement": false,
+      "quais_chargement": 15,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.878
+  },
+  {
+    "entrepot_id": "PLT-026",
+    "nom": "Plateforme Ouarzazate",
+    "type_site": "PLATEFORME",
+    "sous_type": "PERIPHERIQUE",
+    "ville": "Ouarzazate",
+    "region": "Drâa-Tafilalet",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 30.9189,
+      "lon": -6.8936
+    },
+    "capacite_tonnes": 3394,
+    "taux_occupation": 0.63,
+    "cout_traitement_mad_t": 59.52,
+    "temps_transit_h": 3.7,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 31,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.931
+  },
+  {
+    "entrepot_id": "PLT-027",
+    "nom": "Plateforme Guelmim",
+    "type_site": "PLATEFORME",
+    "sous_type": "CORRIDOR",
+    "ville": "Guelmim",
+    "region": "Guelmim-Oued Noun",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 28.987,
+      "lon": -10.0574
+    },
+    "capacite_tonnes": 4906,
+    "taux_occupation": 0.48,
+    "cout_traitement_mad_t": 124.12,
+    "temps_transit_h": 5.1,
+    "equipements": {
+      "chambre_froide": false,
+      "dedouanement": false,
+      "quais_chargement": 11,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.971
+  },
+  {
+    "entrepot_id": "PLT-028",
+    "nom": "Plateforme Laâyoune Port",
+    "type_site": "PLATEFORME",
+    "sous_type": "PORT_REGIONAL",
+    "ville": "Laâyoune Port",
+    "region": "Laâyoune-Sakia El Hamra",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 27.1536,
+      "lon": -13.2033
+    },
+    "capacite_tonnes": 16543,
+    "taux_occupation": 0.72,
+    "cout_traitement_mad_t": 90.31,
+    "temps_transit_h": 9.5,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": true,
+      "quais_chargement": 29,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.958
+  },
+  {
+    "entrepot_id": "PLT-029",
+    "nom": "Plateforme Dakhla Atlantique",
+    "type_site": "PLATEFORME",
+    "sous_type": "PERIPHERIQUE",
+    "ville": "Dakhla Atlantique",
+    "region": "Dakhla-Oued Ed-Dahab",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 23.6848,
+      "lon": -15.957
+    },
+    "capacite_tonnes": 4932,
+    "taux_occupation": 0.7,
+    "cout_traitement_mad_t": 114.79,
+    "temps_transit_h": 8.4,
+    "equipements": {
+      "chambre_froide": false,
+      "dedouanement": false,
+      "quais_chargement": 41,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.889
+  },
+  {
+    "entrepot_id": "PLT-030",
+    "nom": "Plateforme Algésiras Port",
+    "type_site": "PLATEFORME",
+    "sous_type": "PORT_INTERNATIONAL",
+    "ville": "Algésiras Port",
+    "region": "Andalousie",
+    "pays": "Espagne",
+    "coordonnees": {
+      "lat": 36.1408,
+      "lon": -5.4562
+    },
+    "capacite_tonnes": 11140,
+    "taux_occupation": 0.68,
+    "cout_traitement_mad_t": 81.94,
+    "temps_transit_h": 7.4,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": true,
+      "quais_chargement": 35,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.954
+  },
+  {
+    "entrepot_id": "PLT-031",
+    "nom": "Plateforme Valence Port",
+    "type_site": "PLATEFORME",
+    "sous_type": "PORT_INTERNATIONAL",
+    "ville": "Valence Port",
+    "region": "Communauté valencienne",
+    "pays": "Espagne",
+    "coordonnees": {
+      "lat": 39.446,
+      "lon": -0.322
+    },
+    "capacite_tonnes": 17770,
+    "taux_occupation": 0.67,
+    "cout_traitement_mad_t": 57.12,
+    "temps_transit_h": 7.0,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": true,
+      "quais_chargement": 11,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.978
+  },
+  {
+    "entrepot_id": "PLT-032",
+    "nom": "Plateforme Marseille Fos",
+    "type_site": "PLATEFORME",
+    "sous_type": "PORT_INTERNATIONAL",
+    "ville": "Marseille Fos",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "pays": "France",
+    "coordonnees": {
+      "lat": 43.3026,
+      "lon": 5.3691
+    },
+    "capacite_tonnes": 13697,
+    "taux_occupation": 0.72,
+    "cout_traitement_mad_t": 47.57,
+    "temps_transit_h": 7.1,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": true,
+      "quais_chargement": 18,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.973
+  },
+  {
+    "entrepot_id": "PLT-033",
+    "nom": "Plateforme Rotterdam Europort",
+    "type_site": "PLATEFORME",
+    "sous_type": "PORT_INTERNATIONAL",
+    "ville": "Rotterdam Europort",
+    "region": "Hollande-Méridionale",
+    "pays": "Pays-Bas",
+    "coordonnees": {
+      "lat": 51.9244,
+      "lon": 4.4777
+    },
+    "capacite_tonnes": 6977,
+    "taux_occupation": 0.47,
+    "cout_traitement_mad_t": 81.01,
+    "temps_transit_h": 3.7,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": true,
+      "quais_chargement": 30,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.904
+  },
+  {
+    "entrepot_id": "PLT-034",
+    "nom": "Plateforme Gênes Port",
+    "type_site": "PLATEFORME",
+    "sous_type": "PORT_INTERNATIONAL",
+    "ville": "Gênes Port",
+    "region": "Ligurie",
+    "pays": "Italie",
+    "coordonnees": {
+      "lat": 44.4056,
+      "lon": 8.9463
+    },
+    "capacite_tonnes": 10211,
+    "taux_occupation": 0.58,
+    "cout_traitement_mad_t": 135.36,
+    "temps_transit_h": 5.4,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": true,
+      "quais_chargement": 15,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.921
+  },
+  {
+    "entrepot_id": "PLT-035",
+    "nom": "Plateforme Dakar Port",
+    "type_site": "PLATEFORME",
+    "sous_type": "PORT_INTERNATIONAL",
+    "ville": "Dakar Port",
+    "region": "Dakar",
+    "pays": "Sénégal",
+    "coordonnees": {
+      "lat": 14.6928,
+      "lon": -17.4467
+    },
+    "capacite_tonnes": 16272,
+    "taux_occupation": 0.7,
+    "cout_traitement_mad_t": 139.99,
+    "temps_transit_h": 4.8,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": true,
+      "quais_chargement": 14,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.962
+  },
+  {
+    "entrepot_id": "PLT-036",
+    "nom": "Hub Cross-Dock Agadir Souss #1",
+    "type_site": "PLATEFORME",
+    "sous_type": "CROSS_DOCK",
+    "ville": "Agadir Souss",
+    "region": "Souss-Massa",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 30.3175,
+      "lon": -9.7107
+    },
+    "capacite_tonnes": 2012,
+    "taux_occupation": 0.5,
+    "cout_traitement_mad_t": 36.63,
+    "temps_transit_h": 2.3,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 12,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.879
+  },
+  {
+    "entrepot_id": "PLT-037",
+    "nom": "Hub Cross-Dock Berkane #2",
+    "type_site": "PLATEFORME",
+    "sous_type": "CROSS_DOCK",
+    "ville": "Berkane",
+    "region": "Oriental",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 34.9457,
+      "lon": -2.2605
+    },
+    "capacite_tonnes": 1469,
+    "taux_occupation": 0.79,
+    "cout_traitement_mad_t": 48.1,
+    "temps_transit_h": 3.1,
+    "equipements": {
+      "chambre_froide": false,
+      "dedouanement": false,
+      "quais_chargement": 18,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.832
+  },
+  {
+    "entrepot_id": "PLT-038",
+    "nom": "Hub Cross-Dock Béni Mellal #3",
+    "type_site": "PLATEFORME",
+    "sous_type": "CROSS_DOCK",
+    "ville": "Béni Mellal",
+    "region": "Béni Mellal-Khénifra",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 32.4166,
+      "lon": -6.4115
+    },
+    "capacite_tonnes": 3855,
+    "taux_occupation": 0.79,
+    "cout_traitement_mad_t": 103.02,
+    "temps_transit_h": 4.5,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 7,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.879
+  },
+  {
+    "entrepot_id": "PLT-039",
+    "nom": "Hub Cross-Dock Taza #4",
+    "type_site": "PLATEFORME",
+    "sous_type": "CROSS_DOCK",
+    "ville": "Taza",
+    "region": "Fès-Meknès",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 34.2487,
+      "lon": -4.1273
+    },
+    "capacite_tonnes": 2720,
+    "taux_occupation": 0.81,
+    "cout_traitement_mad_t": 43.44,
+    "temps_transit_h": 6.3,
+    "equipements": {
+      "chambre_froide": false,
+      "dedouanement": false,
+      "quais_chargement": 10,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.974
+  },
+  {
+    "entrepot_id": "PLT-040",
+    "nom": "Hub Cross-Dock Settat #5",
+    "type_site": "PLATEFORME",
+    "sous_type": "CROSS_DOCK",
+    "ville": "Settat",
+    "region": "Casablanca-Settat",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 33.0288,
+      "lon": -7.5159
+    },
+    "capacite_tonnes": 4172,
+    "taux_occupation": 0.64,
+    "cout_traitement_mad_t": 69.85,
+    "temps_transit_h": 5.2,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 8,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.94
+  },
+  {
+    "entrepot_id": "PLT-041",
+    "nom": "Hub Cross-Dock Nador West Med #6",
+    "type_site": "PLATEFORME",
+    "sous_type": "CROSS_DOCK",
+    "ville": "Nador West Med",
+    "region": "Oriental",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 35.1946,
+      "lon": -2.9625
+    },
+    "capacite_tonnes": 1117,
+    "taux_occupation": 0.65,
+    "cout_traitement_mad_t": 61.0,
+    "temps_transit_h": 3.9,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 14,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.864
+  },
+  {
+    "entrepot_id": "PLT-042",
+    "nom": "Hub Cross-Dock Tanger Med #7",
+    "type_site": "PLATEFORME",
+    "sous_type": "CROSS_DOCK",
+    "ville": "Tanger Med",
+    "region": "Tanger-Tétouan-Al Hoceïma",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 35.8851,
+      "lon": -5.5791
+    },
+    "capacite_tonnes": 1988,
+    "taux_occupation": 0.76,
+    "cout_traitement_mad_t": 74.09,
+    "temps_transit_h": 5.3,
+    "equipements": {
+      "chambre_froide": false,
+      "dedouanement": false,
+      "quais_chargement": 21,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.867
+  },
+  {
+    "entrepot_id": "PLT-043",
+    "nom": "Hub Cross-Dock Safi Port #8",
+    "type_site": "PLATEFORME",
+    "sous_type": "CROSS_DOCK",
+    "ville": "Safi Port",
+    "region": "Marrakech-Safi",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 32.3454,
+      "lon": -9.2837
+    },
+    "capacite_tonnes": 3382,
+    "taux_occupation": 0.58,
+    "cout_traitement_mad_t": 79.28,
+    "temps_transit_h": 3.2,
+    "equipements": {
+      "chambre_froide": false,
+      "dedouanement": false,
+      "quais_chargement": 17,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.86
+  },
+  {
+    "entrepot_id": "PLT-044",
+    "nom": "Hub Cross-Dock Casablanca Port #9",
+    "type_site": "PLATEFORME",
+    "sous_type": "CROSS_DOCK",
+    "ville": "Casablanca Port",
+    "region": "Casablanca-Settat",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 33.66,
+      "lon": -7.6557
+    },
+    "capacite_tonnes": 4042,
+    "taux_occupation": 0.67,
+    "cout_traitement_mad_t": 95.98,
+    "temps_transit_h": 2.4,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 22,
+      "acces_ferroviaire": false
+    },
+    "statut": "CONGESTIONNE",
+    "fiabilite_site": 0.953
+  },
+  {
+    "entrepot_id": "PLT-045",
+    "nom": "Hub Cross-Dock Rabat Salé #10",
+    "type_site": "PLATEFORME",
+    "sous_type": "CROSS_DOCK",
+    "ville": "Rabat Salé",
+    "region": "Rabat-Salé-Kénitra",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 33.9555,
+      "lon": -6.9185
+    },
+    "capacite_tonnes": 1057,
+    "taux_occupation": 0.75,
+    "cout_traitement_mad_t": 45.13,
+    "temps_transit_h": 1.7,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 10,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.836
+  },
+  {
+    "entrepot_id": "PLT-046",
+    "nom": "Hub Cross-Dock Tanger Med #11",
+    "type_site": "PLATEFORME",
+    "sous_type": "CROSS_DOCK",
+    "ville": "Tanger Med",
+    "region": "Tanger-Tétouan-Al Hoceïma",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 35.8989,
+      "lon": -5.5123
+    },
+    "capacite_tonnes": 2804,
+    "taux_occupation": 0.57,
+    "cout_traitement_mad_t": 112.24,
+    "temps_transit_h": 2.8,
+    "equipements": {
+      "chambre_froide": false,
+      "dedouanement": true,
+      "quais_chargement": 8,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.921
+  },
+  {
+    "entrepot_id": "PLT-047",
+    "nom": "Hub Cross-Dock Tanger Ville #12",
+    "type_site": "PLATEFORME",
+    "sous_type": "CROSS_DOCK",
+    "ville": "Tanger Ville",
+    "region": "Tanger-Tétouan-Al Hoceïma",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 35.6759,
+      "lon": -5.7593
+    },
+    "capacite_tonnes": 2244,
+    "taux_occupation": 0.44,
+    "cout_traitement_mad_t": 54.86,
+    "temps_transit_h": 4.3,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 13,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.965
+  },
+  {
+    "entrepot_id": "PLT-048",
+    "nom": "Hub Cross-Dock Rabat Salé #13",
+    "type_site": "PLATEFORME",
+    "sous_type": "CROSS_DOCK",
+    "ville": "Rabat Salé",
+    "region": "Rabat-Salé-Kénitra",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 34.1073,
+      "lon": -6.724
+    },
+    "capacite_tonnes": 2250,
+    "taux_occupation": 0.68,
+    "cout_traitement_mad_t": 39.82,
+    "temps_transit_h": 6.3,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 12,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.858
+  },
+  {
+    "entrepot_id": "PLT-049",
+    "nom": "Hub Cross-Dock Oujda Technopole #14",
+    "type_site": "PLATEFORME",
+    "sous_type": "CROSS_DOCK",
+    "ville": "Oujda Technopole",
+    "region": "Oriental",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 34.5794,
+      "lon": -2.028
+    },
+    "capacite_tonnes": 2845,
+    "taux_occupation": 0.74,
+    "cout_traitement_mad_t": 72.59,
+    "temps_transit_h": 1.7,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 20,
+      "acces_ferroviaire": true
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.862
+  },
+  {
+    "entrepot_id": "PLT-050",
+    "nom": "Hub Cross-Dock Agadir Souss #15",
+    "type_site": "PLATEFORME",
+    "sous_type": "CROSS_DOCK",
+    "ville": "Agadir Souss",
+    "region": "Souss-Massa",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 30.4493,
+      "lon": -9.5252
+    },
+    "capacite_tonnes": 1810,
+    "taux_occupation": 0.61,
+    "cout_traitement_mad_t": 78.56,
+    "temps_transit_h": 4.7,
+    "equipements": {
+      "chambre_froide": false,
+      "dedouanement": false,
+      "quais_chargement": 8,
+      "acces_ferroviaire": true
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.915
+  },
+  {
+    "entrepot_id": "PLT-051",
+    "nom": "Hub Cross-Dock Nador West Med #16",
+    "type_site": "PLATEFORME",
+    "sous_type": "CROSS_DOCK",
+    "ville": "Nador West Med",
+    "region": "Oriental",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 35.2692,
+      "lon": -2.9481
+    },
+    "capacite_tonnes": 2919,
+    "taux_occupation": 0.74,
+    "cout_traitement_mad_t": 90.98,
+    "temps_transit_h": 6.2,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 8,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.938
+  },
+  {
+    "entrepot_id": "PLT-052",
+    "nom": "Hub Cross-Dock Berkane #17",
+    "type_site": "PLATEFORME",
+    "sous_type": "CROSS_DOCK",
+    "ville": "Berkane",
+    "region": "Oriental",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 34.8601,
+      "lon": -2.4181
+    },
+    "capacite_tonnes": 3761,
+    "taux_occupation": 0.82,
+    "cout_traitement_mad_t": 81.02,
+    "temps_transit_h": 6.3,
+    "equipements": {
+      "chambre_froide": false,
+      "dedouanement": false,
+      "quais_chargement": 14,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.848
+  },
+  {
+    "entrepot_id": "PLT-053",
+    "nom": "Hub Cross-Dock Taza #18",
+    "type_site": "PLATEFORME",
+    "sous_type": "CROSS_DOCK",
+    "ville": "Taza",
+    "region": "Fès-Meknès",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 34.2497,
+      "lon": -3.9104
+    },
+    "capacite_tonnes": 1743,
+    "taux_occupation": 0.9,
+    "cout_traitement_mad_t": 69.87,
+    "temps_transit_h": 5.6,
+    "equipements": {
+      "chambre_froide": false,
+      "dedouanement": false,
+      "quais_chargement": 19,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.957
+  },
+  {
+    "entrepot_id": "PLT-054",
+    "nom": "Hub Cross-Dock Kénitra Atlantic FZ #19",
+    "type_site": "PLATEFORME",
+    "sous_type": "CROSS_DOCK",
+    "ville": "Kénitra Atlantic FZ",
+    "region": "Rabat-Salé-Kénitra",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 34.2398,
+      "lon": -6.5813
+    },
+    "capacite_tonnes": 3713,
+    "taux_occupation": 0.87,
+    "cout_traitement_mad_t": 100.09,
+    "temps_transit_h": 4.3,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 16,
+      "acces_ferroviaire": true
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.958
+  },
+  {
+    "entrepot_id": "PLT-055",
+    "nom": "Hub Cross-Dock Tanger Med #20",
+    "type_site": "PLATEFORME",
+    "sous_type": "CROSS_DOCK",
+    "ville": "Tanger Med",
+    "region": "Tanger-Tétouan-Al Hoceïma",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 35.9189,
+      "lon": -5.4948
+    },
+    "capacite_tonnes": 2692,
+    "taux_occupation": 0.43,
+    "cout_traitement_mad_t": 76.48,
+    "temps_transit_h": 4.6,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 7,
+      "acces_ferroviaire": true
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.968
+  },
+  {
+    "entrepot_id": "ENT-001",
+    "nom": "Entrepôt Tanger Med Zone 1",
+    "type_site": "ENTREPOT",
+    "sous_type": "FULFILLMENT",
+    "ville": "Tanger Med",
+    "region": "Tanger-Tétouan-Al Hoceïma",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 35.942,
+      "lon": -5.5074
+    },
+    "capacite_tonnes": 1036,
+    "taux_occupation": 0.93,
+    "cout_traitement_mad_t": 69.58,
+    "temps_transit_h": 2.0,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 12,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.968
+  },
+  {
+    "entrepot_id": "ENT-002",
+    "nom": "Entrepôt Tanger Ville Zone 1",
+    "type_site": "ENTREPOT",
+    "sous_type": "DISTRIBUTION",
+    "ville": "Tanger Ville",
+    "region": "Tanger-Tétouan-Al Hoceïma",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 35.7533,
+      "lon": -5.8952
+    },
+    "capacite_tonnes": 2061,
+    "taux_occupation": 0.65,
+    "cout_traitement_mad_t": 76.58,
+    "temps_transit_h": 3.0,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 11,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.904
+  },
+  {
+    "entrepot_id": "ENT-003",
+    "nom": "Entrepôt Tétouan Zone 1",
+    "type_site": "ENTREPOT",
+    "sous_type": "STOCKAGE_MASSIF",
+    "ville": "Tétouan",
+    "region": "Tanger-Tétouan-Al Hoceïma",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 35.6471,
+      "lon": -5.3984
+    },
+    "capacite_tonnes": 4199,
+    "taux_occupation": 0.55,
+    "cout_traitement_mad_t": 81.2,
+    "temps_transit_h": 2.1,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 17,
+      "acces_ferroviaire": false
+    },
+    "statut": "MAINTENANCE",
+    "fiabilite_site": 0.919
+  },
+  {
+    "entrepot_id": "ENT-004",
+    "nom": "Entrepôt Casablanca Port Zone 1",
+    "type_site": "ENTREPOT",
+    "sous_type": "STOCKAGE_MASSIF",
+    "ville": "Casablanca Port",
+    "region": "Casablanca-Settat",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 33.5983,
+      "lon": -7.6139
+    },
+    "capacite_tonnes": 3523,
+    "taux_occupation": 0.68,
+    "cout_traitement_mad_t": 65.32,
+    "temps_transit_h": 2.8,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": true,
+      "quais_chargement": 15,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.97
+  },
+  {
+    "entrepot_id": "ENT-005",
+    "nom": "Entrepôt Casablanca Nouaceur Zone 1",
+    "type_site": "ENTREPOT",
+    "sous_type": "FULFILLMENT",
+    "ville": "Casablanca Nouaceur",
+    "region": "Casablanca-Settat",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 33.2945,
+      "lon": -7.5507
+    },
+    "capacite_tonnes": 3923,
+    "taux_occupation": 0.58,
+    "cout_traitement_mad_t": 73.14,
+    "temps_transit_h": 4.3,
+    "equipements": {
+      "chambre_froide": false,
+      "dedouanement": false,
+      "quais_chargement": 4,
+      "acces_ferroviaire": true
+    },
+    "statut": "MAINTENANCE",
+    "fiabilite_site": 0.896
+  },
+  {
+    "entrepot_id": "ENT-006",
+    "nom": "Entrepôt Casablanca Zenata Zone 1",
+    "type_site": "ENTREPOT",
+    "sous_type": "DISTRIBUTION",
+    "ville": "Casablanca Zenata",
+    "region": "Casablanca-Settat",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 33.6949,
+      "lon": -7.4846
+    },
+    "capacite_tonnes": 4543,
+    "taux_occupation": 0.36,
+    "cout_traitement_mad_t": 39.37,
+    "temps_transit_h": 4.5,
+    "equipements": {
+      "chambre_froide": false,
+      "dedouanement": true,
+      "quais_chargement": 16,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.947
+  },
+  {
+    "entrepot_id": "ENT-007",
+    "nom": "Entrepôt Mohammédia Zone 1",
+    "type_site": "ENTREPOT",
+    "sous_type": "DISTRIBUTION",
+    "ville": "Mohammédia",
+    "region": "Casablanca-Settat",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 33.7429,
+      "lon": -7.3265
+    },
+    "capacite_tonnes": 3913,
+    "taux_occupation": 0.92,
+    "cout_traitement_mad_t": 70.74,
+    "temps_transit_h": 4.5,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 13,
+      "acces_ferroviaire": true
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.979
+  },
+  {
+    "entrepot_id": "ENT-008",
+    "nom": "Entrepôt El Jadida Jorf Lasfar Zone 1",
+    "type_site": "ENTREPOT",
+    "sous_type": "STOCKAGE_MASSIF",
+    "ville": "El Jadida Jorf Lasfar",
+    "region": "Casablanca-Settat",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 33.1562,
+      "lon": -8.6439
+    },
+    "capacite_tonnes": 1606,
+    "taux_occupation": 0.81,
+    "cout_traitement_mad_t": 75.75,
+    "temps_transit_h": 1.4,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 4,
+      "acces_ferroviaire": true
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.891
+  },
+  {
+    "entrepot_id": "ENT-009",
+    "nom": "Entrepôt Settat Zone 1",
+    "type_site": "ENTREPOT",
+    "sous_type": "FRIGORIFIQUE",
+    "ville": "Settat",
+    "region": "Casablanca-Settat",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 32.9899,
+      "lon": -7.6575
+    },
+    "capacite_tonnes": 4175,
+    "taux_occupation": 0.69,
+    "cout_traitement_mad_t": 81.51,
+    "temps_transit_h": 1.7,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 13,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.932
+  },
+  {
+    "entrepot_id": "ENT-010",
+    "nom": "Entrepôt Rabat Salé Zone 1",
+    "type_site": "ENTREPOT",
+    "sous_type": "STOCKAGE_MASSIF",
+    "ville": "Rabat Salé",
+    "region": "Rabat-Salé-Kénitra",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 34.0147,
+      "lon": -6.881
+    },
+    "capacite_tonnes": 2891,
+    "taux_occupation": 0.75,
+    "cout_traitement_mad_t": 88.43,
+    "temps_transit_h": 2.9,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 5,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.932
+  },
+  {
+    "entrepot_id": "ENT-011",
+    "nom": "Entrepôt Kénitra Atlantic FZ Zone 1",
+    "type_site": "ENTREPOT",
+    "sous_type": "FULFILLMENT",
+    "ville": "Kénitra Atlantic FZ",
+    "region": "Rabat-Salé-Kénitra",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 34.2915,
+      "lon": -6.5871
+    },
+    "capacite_tonnes": 3274,
+    "taux_occupation": 0.47,
+    "cout_traitement_mad_t": 55.01,
+    "temps_transit_h": 2.9,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 13,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.853
+  },
+  {
+    "entrepot_id": "ENT-012",
+    "nom": "Entrepôt Marrakech Sidi Ghanem Zone 1",
+    "type_site": "ENTREPOT",
+    "sous_type": "FULFILLMENT",
+    "ville": "Marrakech Sidi Ghanem",
+    "region": "Marrakech-Safi",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 31.6336,
+      "lon": -8.0242
+    },
+    "capacite_tonnes": 1201,
+    "taux_occupation": 0.9,
+    "cout_traitement_mad_t": 78.44,
+    "temps_transit_h": 4.3,
+    "equipements": {
+      "chambre_froide": false,
+      "dedouanement": false,
+      "quais_chargement": 7,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.939
+  },
+  {
+    "entrepot_id": "ENT-013",
+    "nom": "Entrepôt Safi Port Zone 1",
+    "type_site": "ENTREPOT",
+    "sous_type": "FRIGORIFIQUE",
+    "ville": "Safi Port",
+    "region": "Marrakech-Safi",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 32.3278,
+      "lon": -9.2019
+    },
+    "capacite_tonnes": 1920,
+    "taux_occupation": 0.73,
+    "cout_traitement_mad_t": 88.72,
+    "temps_transit_h": 3.6,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 13,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.977
+  },
+  {
+    "entrepot_id": "ENT-014",
+    "nom": "Entrepôt Essaouira Zone 1",
+    "type_site": "ENTREPOT",
+    "sous_type": "FRIGORIFIQUE",
+    "ville": "Essaouira",
+    "region": "Marrakech-Safi",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 31.5481,
+      "lon": -9.8114
+    },
+    "capacite_tonnes": 1882,
+    "taux_occupation": 0.82,
+    "cout_traitement_mad_t": 86.97,
+    "temps_transit_h": 2.5,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 6,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.917
+  },
+  {
+    "entrepot_id": "ENT-015",
+    "nom": "Entrepôt Fès Saïss Zone 1",
+    "type_site": "ENTREPOT",
+    "sous_type": "FRIGORIFIQUE",
+    "ville": "Fès Saïss",
+    "region": "Fès-Meknès",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 34.0725,
+      "lon": -5.0261
+    },
+    "capacite_tonnes": 1743,
+    "taux_occupation": 0.63,
+    "cout_traitement_mad_t": 34.89,
+    "temps_transit_h": 4.0,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 14,
+      "acces_ferroviaire": false
+    },
+    "statut": "MAINTENANCE",
+    "fiabilite_site": 0.963
+  },
+  {
+    "entrepot_id": "ENT-016",
+    "nom": "Entrepôt Meknès Agropolis Zone 1",
+    "type_site": "ENTREPOT",
+    "sous_type": "FRIGORIFIQUE",
+    "ville": "Meknès Agropolis",
+    "region": "Fès-Meknès",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 33.8279,
+      "lon": -5.5642
+    },
+    "capacite_tonnes": 2966,
+    "taux_occupation": 0.67,
+    "cout_traitement_mad_t": 59.56,
+    "temps_transit_h": 3.7,
+    "equipements": {
+      "chambre_froide": false,
+      "dedouanement": false,
+      "quais_chargement": 17,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.944
+  },
+  {
+    "entrepot_id": "ENT-017",
+    "nom": "Entrepôt Taza Zone 1",
+    "type_site": "ENTREPOT",
+    "sous_type": "FULFILLMENT",
+    "ville": "Taza",
+    "region": "Fès-Meknès",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 34.1373,
+      "lon": -3.9488
+    },
+    "capacite_tonnes": 3487,
+    "taux_occupation": 0.9,
+    "cout_traitement_mad_t": 44.39,
+    "temps_transit_h": 1.3,
+    "equipements": {
+      "chambre_froide": false,
+      "dedouanement": false,
+      "quais_chargement": 8,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.856
+  },
+  {
+    "entrepot_id": "ENT-018",
+    "nom": "Entrepôt Oujda Technopole Zone 1",
+    "type_site": "ENTREPOT",
+    "sous_type": "DISTRIBUTION",
+    "ville": "Oujda Technopole",
+    "region": "Oriental",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 34.6501,
+      "lon": -1.9098
+    },
+    "capacite_tonnes": 1596,
+    "taux_occupation": 0.49,
+    "cout_traitement_mad_t": 64.94,
+    "temps_transit_h": 2.6,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 15,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.954
+  },
+  {
+    "entrepot_id": "ENT-019",
+    "nom": "Entrepôt Nador West Med Zone 1",
+    "type_site": "ENTREPOT",
+    "sous_type": "STOCKAGE_MASSIF",
+    "ville": "Nador West Med",
+    "region": "Oriental",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 35.2298,
+      "lon": -2.9087
+    },
+    "capacite_tonnes": 4808,
+    "taux_occupation": 0.72,
+    "cout_traitement_mad_t": 91.04,
+    "temps_transit_h": 2.1,
+    "equipements": {
+      "chambre_froide": false,
+      "dedouanement": false,
+      "quais_chargement": 11,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.864
+  },
+  {
+    "entrepot_id": "ENT-020",
+    "nom": "Entrepôt Berkane Zone 1",
+    "type_site": "ENTREPOT",
+    "sous_type": "FRIGORIFIQUE",
+    "ville": "Berkane",
+    "region": "Oriental",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 34.9271,
+      "lon": -2.2435
+    },
+    "capacite_tonnes": 3738,
+    "taux_occupation": 0.39,
+    "cout_traitement_mad_t": 47.93,
+    "temps_transit_h": 4.9,
+    "equipements": {
+      "chambre_froide": false,
+      "dedouanement": false,
+      "quais_chargement": 5,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.934
+  },
+  {
+    "entrepot_id": "ENT-021",
+    "nom": "Entrepôt Agadir Souss Zone 1",
+    "type_site": "ENTREPOT",
+    "sous_type": "DISTRIBUTION",
+    "ville": "Agadir Souss",
+    "region": "Souss-Massa",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 30.3559,
+      "lon": -9.6247
+    },
+    "capacite_tonnes": 1831,
+    "taux_occupation": 0.82,
+    "cout_traitement_mad_t": 43.34,
+    "temps_transit_h": 4.3,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 17,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.871
+  },
+  {
+    "entrepot_id": "ENT-022",
+    "nom": "Entrepôt Tiznit Zone 1",
+    "type_site": "ENTREPOT",
+    "sous_type": "DISTRIBUTION",
+    "ville": "Tiznit",
+    "region": "Souss-Massa",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 29.6618,
+      "lon": -9.6542
+    },
+    "capacite_tonnes": 1864,
+    "taux_occupation": 0.67,
+    "cout_traitement_mad_t": 81.9,
+    "temps_transit_h": 1.4,
+    "equipements": {
+      "chambre_froide": false,
+      "dedouanement": true,
+      "quais_chargement": 9,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.895
+  },
+  {
+    "entrepot_id": "ENT-023",
+    "nom": "Entrepôt Béni Mellal Zone 1",
+    "type_site": "ENTREPOT",
+    "sous_type": "STOCKAGE_MASSIF",
+    "ville": "Béni Mellal",
+    "region": "Béni Mellal-Khénifra",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 32.2998,
+      "lon": -6.4095
+    },
+    "capacite_tonnes": 4248,
+    "taux_occupation": 0.67,
+    "cout_traitement_mad_t": 78.47,
+    "temps_transit_h": 2.9,
+    "equipements": {
+      "chambre_froide": false,
+      "dedouanement": false,
+      "quais_chargement": 5,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.936
+  },
+  {
+    "entrepot_id": "ENT-024",
+    "nom": "Entrepôt Khouribga Zone 1",
+    "type_site": "ENTREPOT",
+    "sous_type": "FRIGORIFIQUE",
+    "ville": "Khouribga",
+    "region": "Béni Mellal-Khénifra",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 32.8744,
+      "lon": -6.8321
+    },
+    "capacite_tonnes": 1298,
+    "taux_occupation": 0.95,
+    "cout_traitement_mad_t": 85.07,
+    "temps_transit_h": 2.7,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 11,
+      "acces_ferroviaire": true
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.935
+  },
+  {
+    "entrepot_id": "ENT-025",
+    "nom": "Entrepôt Errachidia Zone 1",
+    "type_site": "ENTREPOT",
+    "sous_type": "DISTRIBUTION",
+    "ville": "Errachidia",
+    "region": "Drâa-Tafilalet",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 31.8716,
+      "lon": -4.4067
+    },
+    "capacite_tonnes": 3463,
+    "taux_occupation": 0.58,
+    "cout_traitement_mad_t": 68.83,
+    "temps_transit_h": 2.2,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 16,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.941
+  },
+  {
+    "entrepot_id": "ENT-026",
+    "nom": "Entrepôt Ouarzazate Zone 1",
+    "type_site": "ENTREPOT",
+    "sous_type": "STOCKAGE_MASSIF",
+    "ville": "Ouarzazate",
+    "region": "Drâa-Tafilalet",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 30.9077,
+      "lon": -6.8315
+    },
+    "capacite_tonnes": 4189,
+    "taux_occupation": 0.55,
+    "cout_traitement_mad_t": 59.48,
+    "temps_transit_h": 2.7,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 14,
+      "acces_ferroviaire": false
+    },
+    "statut": "MAINTENANCE",
+    "fiabilite_site": 0.946
+  },
+  {
+    "entrepot_id": "ENT-027",
+    "nom": "Entrepôt Guelmim Zone 1",
+    "type_site": "ENTREPOT",
+    "sous_type": "FULFILLMENT",
+    "ville": "Guelmim",
+    "region": "Guelmim-Oued Noun",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 28.9177,
+      "lon": -10.0043
+    },
+    "capacite_tonnes": 1563,
+    "taux_occupation": 0.61,
+    "cout_traitement_mad_t": 78.4,
+    "temps_transit_h": 2.5,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": true,
+      "quais_chargement": 12,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.908
+  },
+  {
+    "entrepot_id": "ENT-028",
+    "nom": "Entrepôt Laâyoune Port Zone 1",
+    "type_site": "ENTREPOT",
+    "sous_type": "FULFILLMENT",
+    "ville": "Laâyoune Port",
+    "region": "Laâyoune-Sakia El Hamra",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 27.2125,
+      "lon": -13.1679
+    },
+    "capacite_tonnes": 3156,
+    "taux_occupation": 0.71,
+    "cout_traitement_mad_t": 52.86,
+    "temps_transit_h": 3.3,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 7,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.928
+  },
+  {
+    "entrepot_id": "ENT-029",
+    "nom": "Entrepôt Dakhla Atlantique Zone 1",
+    "type_site": "ENTREPOT",
+    "sous_type": "DISTRIBUTION",
+    "ville": "Dakhla Atlantique",
+    "region": "Dakhla-Oued Ed-Dahab",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 23.7268,
+      "lon": -15.9451
+    },
+    "capacite_tonnes": 4315,
+    "taux_occupation": 0.86,
+    "cout_traitement_mad_t": 93.35,
+    "temps_transit_h": 4.3,
+    "equipements": {
+      "chambre_froide": false,
+      "dedouanement": false,
+      "quais_chargement": 4,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.947
+  },
+  {
+    "entrepot_id": "ENT-030",
+    "nom": "Entrepôt Tanger Med Zone 2",
+    "type_site": "ENTREPOT",
+    "sous_type": "DISTRIBUTION",
+    "ville": "Tanger Med",
+    "region": "Tanger-Tétouan-Al Hoceïma",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 35.83,
+      "lon": -5.4726
+    },
+    "capacite_tonnes": 3331,
+    "taux_occupation": 0.9,
+    "cout_traitement_mad_t": 52.82,
+    "temps_transit_h": 1.7,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 5,
+      "acces_ferroviaire": true
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.854
+  },
+  {
+    "entrepot_id": "ENT-031",
+    "nom": "Entrepôt Tanger Ville Zone 2",
+    "type_site": "ENTREPOT",
+    "sous_type": "STOCKAGE_MASSIF",
+    "ville": "Tanger Ville",
+    "region": "Tanger-Tétouan-Al Hoceïma",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 35.7397,
+      "lon": -5.8414
+    },
+    "capacite_tonnes": 2089,
+    "taux_occupation": 0.57,
+    "cout_traitement_mad_t": 76.9,
+    "temps_transit_h": 4.1,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": true,
+      "quais_chargement": 4,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.857
+  },
+  {
+    "entrepot_id": "ENT-032",
+    "nom": "Entrepôt Tétouan Zone 2",
+    "type_site": "ENTREPOT",
+    "sous_type": "DISTRIBUTION",
+    "ville": "Tétouan",
+    "region": "Tanger-Tétouan-Al Hoceïma",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 35.5524,
+      "lon": -5.3367
+    },
+    "capacite_tonnes": 4778,
+    "taux_occupation": 0.71,
+    "cout_traitement_mad_t": 56.92,
+    "temps_transit_h": 1.9,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 5,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.918
+  },
+  {
+    "entrepot_id": "ENT-033",
+    "nom": "Entrepôt Casablanca Port Zone 2",
+    "type_site": "ENTREPOT",
+    "sous_type": "FRIGORIFIQUE",
+    "ville": "Casablanca Port",
+    "region": "Casablanca-Settat",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 33.5342,
+      "lon": -7.6282
+    },
+    "capacite_tonnes": 1248,
+    "taux_occupation": 0.35,
+    "cout_traitement_mad_t": 49.59,
+    "temps_transit_h": 1.8,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 9,
+      "acces_ferroviaire": true
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.91
+  },
+  {
+    "entrepot_id": "ENT-034",
+    "nom": "Entrepôt Casablanca Nouaceur Zone 2",
+    "type_site": "ENTREPOT",
+    "sous_type": "STOCKAGE_MASSIF",
+    "ville": "Casablanca Nouaceur",
+    "region": "Casablanca-Settat",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 33.3483,
+      "lon": -7.5573
+    },
+    "capacite_tonnes": 4898,
+    "taux_occupation": 0.69,
+    "cout_traitement_mad_t": 73.42,
+    "temps_transit_h": 2.4,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 10,
+      "acces_ferroviaire": true
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.971
+  },
+  {
+    "entrepot_id": "ENT-035",
+    "nom": "Entrepôt Casablanca Zenata Zone 2",
+    "type_site": "ENTREPOT",
+    "sous_type": "FULFILLMENT",
+    "ville": "Casablanca Zenata",
+    "region": "Casablanca-Settat",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 33.6467,
+      "lon": -7.4415
+    },
+    "capacite_tonnes": 4221,
+    "taux_occupation": 0.52,
+    "cout_traitement_mad_t": 56.33,
+    "temps_transit_h": 4.9,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 11,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.862
+  },
+  {
+    "entrepot_id": "ENT-036",
+    "nom": "Entrepôt Mohammédia Zone 2",
+    "type_site": "ENTREPOT",
+    "sous_type": "DISTRIBUTION",
+    "ville": "Mohammédia",
+    "region": "Casablanca-Settat",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 33.6455,
+      "lon": -7.3687
+    },
+    "capacite_tonnes": 1444,
+    "taux_occupation": 0.59,
+    "cout_traitement_mad_t": 50.17,
+    "temps_transit_h": 2.4,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": true,
+      "quais_chargement": 12,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.877
+  },
+  {
+    "entrepot_id": "ENT-037",
+    "nom": "Entrepôt El Jadida Jorf Lasfar Zone 2",
+    "type_site": "ENTREPOT",
+    "sous_type": "FRIGORIFIQUE",
+    "ville": "El Jadida Jorf Lasfar",
+    "region": "Casablanca-Settat",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 33.0929,
+      "lon": -8.56
+    },
+    "capacite_tonnes": 2009,
+    "taux_occupation": 0.49,
+    "cout_traitement_mad_t": 39.52,
+    "temps_transit_h": 1.8,
+    "equipements": {
+      "chambre_froide": false,
+      "dedouanement": false,
+      "quais_chargement": 14,
+      "acces_ferroviaire": true
+    },
+    "statut": "MAINTENANCE",
+    "fiabilite_site": 0.938
+  },
+  {
+    "entrepot_id": "ENT-038",
+    "nom": "Entrepôt Settat Zone 2",
+    "type_site": "ENTREPOT",
+    "sous_type": "FULFILLMENT",
+    "ville": "Settat",
+    "region": "Casablanca-Settat",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 33.0417,
+      "lon": -7.575
+    },
+    "capacite_tonnes": 4477,
+    "taux_occupation": 0.76,
+    "cout_traitement_mad_t": 87.33,
+    "temps_transit_h": 3.6,
+    "equipements": {
+      "chambre_froide": false,
+      "dedouanement": false,
+      "quais_chargement": 14,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.916
+  },
+  {
+    "entrepot_id": "ENT-039",
+    "nom": "Entrepôt Rabat Salé Zone 2",
+    "type_site": "ENTREPOT",
+    "sous_type": "FRIGORIFIQUE",
+    "ville": "Rabat Salé",
+    "region": "Rabat-Salé-Kénitra",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 34.0683,
+      "lon": -6.827
+    },
+    "capacite_tonnes": 3683,
+    "taux_occupation": 0.65,
+    "cout_traitement_mad_t": 50.18,
+    "temps_transit_h": 2.8,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 5,
+      "acces_ferroviaire": false
+    },
+    "statut": "MAINTENANCE",
+    "fiabilite_site": 0.863
+  },
+  {
+    "entrepot_id": "ENT-040",
+    "nom": "Entrepôt Kénitra Atlantic FZ Zone 2",
+    "type_site": "ENTREPOT",
+    "sous_type": "FULFILLMENT",
+    "ville": "Kénitra Atlantic FZ",
+    "region": "Rabat-Salé-Kénitra",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 34.255,
+      "lon": -6.5715
+    },
+    "capacite_tonnes": 1136,
+    "taux_occupation": 0.62,
+    "cout_traitement_mad_t": 82.64,
+    "temps_transit_h": 3.6,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 6,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.964
+  },
+  {
+    "entrepot_id": "ENT-041",
+    "nom": "Entrepôt Marrakech Sidi Ghanem Zone 2",
+    "type_site": "ENTREPOT",
+    "sous_type": "FRIGORIFIQUE",
+    "ville": "Marrakech Sidi Ghanem",
+    "region": "Marrakech-Safi",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 31.7469,
+      "lon": -8.1012
+    },
+    "capacite_tonnes": 2213,
+    "taux_occupation": 0.37,
+    "cout_traitement_mad_t": 76.0,
+    "temps_transit_h": 5.0,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 9,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.907
+  },
+  {
+    "entrepot_id": "ENT-042",
+    "nom": "Entrepôt Safi Port Zone 2",
+    "type_site": "ENTREPOT",
+    "sous_type": "FRIGORIFIQUE",
+    "ville": "Safi Port",
+    "region": "Marrakech-Safi",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 32.328,
+      "lon": -9.3088
+    },
+    "capacite_tonnes": 3541,
+    "taux_occupation": 0.39,
+    "cout_traitement_mad_t": 36.14,
+    "temps_transit_h": 3.7,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 14,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.871
+  },
+  {
+    "entrepot_id": "ENT-043",
+    "nom": "Entrepôt Essaouira Zone 2",
+    "type_site": "ENTREPOT",
+    "sous_type": "DISTRIBUTION",
+    "ville": "Essaouira",
+    "region": "Marrakech-Safi",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 31.5217,
+      "lon": -9.8169
+    },
+    "capacite_tonnes": 3665,
+    "taux_occupation": 0.54,
+    "cout_traitement_mad_t": 72.64,
+    "temps_transit_h": 3.6,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 5,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.961
+  },
+  {
+    "entrepot_id": "ENT-044",
+    "nom": "Entrepôt Fès Saïss Zone 2",
+    "type_site": "ENTREPOT",
+    "sous_type": "STOCKAGE_MASSIF",
+    "ville": "Fès Saïss",
+    "region": "Fès-Meknès",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 34.0603,
+      "lon": -4.9477
+    },
+    "capacite_tonnes": 1565,
+    "taux_occupation": 0.74,
+    "cout_traitement_mad_t": 57.52,
+    "temps_transit_h": 2.4,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": true,
+      "quais_chargement": 7,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.877
+  },
+  {
+    "entrepot_id": "ENT-045",
+    "nom": "Entrepôt Meknès Agropolis Zone 2",
+    "type_site": "ENTREPOT",
+    "sous_type": "STOCKAGE_MASSIF",
+    "ville": "Meknès Agropolis",
+    "region": "Fès-Meknès",
+    "pays": "Maroc",
+    "coordonnees": {
+      "lat": 33.8383,
+      "lon": -5.58
+    },
+    "capacite_tonnes": 1628,
+    "taux_occupation": 0.65,
+    "cout_traitement_mad_t": 65.09,
+    "temps_transit_h": 4.0,
+    "equipements": {
+      "chambre_froide": true,
+      "dedouanement": false,
+      "quais_chargement": 18,
+      "acces_ferroviaire": false
+    },
+    "statut": "ACTIF",
+    "fiabilite_site": 0.903
+  }
+]

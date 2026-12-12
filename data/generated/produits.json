@@ -1,0 +1,1202 @@
+[
+  {
+    "produit_id": "PROD-001",
+    "sku": "SKU-AGR-001",
+    "nom": "Huile d'olive Pro #1",
+    "categorie": "Agroalimentaire",
+    "prix_unitaire_mad": 149.69,
+    "poids_kg": 5.88,
+    "chaine_froid": true,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-002",
+    "sku": "SKU-AGR-002",
+    "nom": "Agrumes export Pro #2",
+    "categorie": "Agroalimentaire",
+    "prix_unitaire_mad": 68.53,
+    "poids_kg": 30.78,
+    "chaine_froid": true,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-003",
+    "sku": "SKU-AGR-003",
+    "nom": "Conserves poissons Pro #3",
+    "categorie": "Agroalimentaire",
+    "prix_unitaire_mad": 198.98,
+    "poids_kg": 8.04,
+    "chaine_froid": true,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-004",
+    "sku": "SKU-AGR-004",
+    "nom": "Produits laitiers Pro #4",
+    "categorie": "Agroalimentaire",
+    "prix_unitaire_mad": 30.81,
+    "poids_kg": 12.65,
+    "chaine_froid": true,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-005",
+    "sku": "SKU-AGR-005",
+    "nom": "Tomates cerises Pro #5",
+    "categorie": "Agroalimentaire",
+    "prix_unitaire_mad": 30.17,
+    "poids_kg": 11.96,
+    "chaine_froid": true,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-006",
+    "sku": "SKU-AGR-006",
+    "nom": "Farine blé dur Pro #6",
+    "categorie": "Agroalimentaire",
+    "prix_unitaire_mad": 131.26,
+    "poids_kg": 12.72,
+    "chaine_froid": true,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-007",
+    "sku": "SKU-AGR-007",
+    "nom": "Dattes Majhoul Pro #7",
+    "categorie": "Agroalimentaire",
+    "prix_unitaire_mad": 182.84,
+    "poids_kg": 5.23,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-008",
+    "sku": "SKU-AGR-008",
+    "nom": "Thé vert premium Pro #8",
+    "categorie": "Agroalimentaire",
+    "prix_unitaire_mad": 161.14,
+    "poids_kg": 16.91,
+    "chaine_froid": true,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-009",
+    "sku": "SKU-AGR-009",
+    "nom": "Huile d'olive Standard #9",
+    "categorie": "Agroalimentaire",
+    "prix_unitaire_mad": 211.66,
+    "poids_kg": 16.78,
+    "chaine_froid": true,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-010",
+    "sku": "SKU-AGR-010",
+    "nom": "Agrumes export Standard #10",
+    "categorie": "Agroalimentaire",
+    "prix_unitaire_mad": 43.86,
+    "poids_kg": 34.66,
+    "chaine_froid": true,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-011",
+    "sku": "SKU-AGR-011",
+    "nom": "Conserves poissons Standard #11",
+    "categorie": "Agroalimentaire",
+    "prix_unitaire_mad": 182.39,
+    "poids_kg": 30.54,
+    "chaine_froid": true,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-012",
+    "sku": "SKU-AGR-012",
+    "nom": "Produits laitiers Standard #12",
+    "categorie": "Agroalimentaire",
+    "prix_unitaire_mad": 214.76,
+    "poids_kg": 18.25,
+    "chaine_froid": true,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-013",
+    "sku": "SKU-AGR-013",
+    "nom": "Tomates cerises Standard #13",
+    "categorie": "Agroalimentaire",
+    "prix_unitaire_mad": 186.73,
+    "poids_kg": 26.65,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-014",
+    "sku": "SKU-AGR-014",
+    "nom": "Farine blé dur Standard #14",
+    "categorie": "Agroalimentaire",
+    "prix_unitaire_mad": 137.58,
+    "poids_kg": 29.66,
+    "chaine_froid": true,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-015",
+    "sku": "SKU-AGR-015",
+    "nom": "Dattes Majhoul Standard #15",
+    "categorie": "Agroalimentaire",
+    "prix_unitaire_mad": 69.44,
+    "poids_kg": 15.13,
+    "chaine_froid": true,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-016",
+    "sku": "SKU-AGR-016",
+    "nom": "Thé vert premium Standard #16",
+    "categorie": "Agroalimentaire",
+    "prix_unitaire_mad": 70.39,
+    "poids_kg": 8.54,
+    "chaine_froid": true,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-017",
+    "sku": "SKU-AGR-017",
+    "nom": "Huile d'olive Export #17",
+    "categorie": "Agroalimentaire",
+    "prix_unitaire_mad": 148.96,
+    "poids_kg": 17.77,
+    "chaine_froid": true,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-018",
+    "sku": "SKU-AGR-018",
+    "nom": "Agrumes export Export #18",
+    "categorie": "Agroalimentaire",
+    "prix_unitaire_mad": 65.85,
+    "poids_kg": 14.34,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-019",
+    "sku": "SKU-AGR-019",
+    "nom": "Conserves poissons Export #19",
+    "categorie": "Agroalimentaire",
+    "prix_unitaire_mad": 151.37,
+    "poids_kg": 26.32,
+    "chaine_froid": true,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-020",
+    "sku": "SKU-AGR-020",
+    "nom": "Produits laitiers Export #20",
+    "categorie": "Agroalimentaire",
+    "prix_unitaire_mad": 167.18,
+    "poids_kg": 10.72,
+    "chaine_froid": true,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-021",
+    "sku": "SKU-AUT-021",
+    "nom": "Faisceau câblage Pro #1",
+    "categorie": "Automobile",
+    "prix_unitaire_mad": 4753.38,
+    "poids_kg": 63.68,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-022",
+    "sku": "SKU-AUT-022",
+    "nom": "Disque frein Pro #2",
+    "categorie": "Automobile",
+    "prix_unitaire_mad": 2828.43,
+    "poids_kg": 67.56,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-023",
+    "sku": "SKU-AUT-023",
+    "nom": "Alternateur Pro #3",
+    "categorie": "Automobile",
+    "prix_unitaire_mad": 4100.69,
+    "poids_kg": 75.51,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-024",
+    "sku": "SKU-AUT-024",
+    "nom": "Siège assemblé Pro #4",
+    "categorie": "Automobile",
+    "prix_unitaire_mad": 1369.26,
+    "poids_kg": 10.79,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-025",
+    "sku": "SKU-AUT-025",
+    "nom": "Optique LED Pro #5",
+    "categorie": "Automobile",
+    "prix_unitaire_mad": 1753.77,
+    "poids_kg": 31.29,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-026",
+    "sku": "SKU-AUT-026",
+    "nom": "Calculateur ECU Pro #6",
+    "categorie": "Automobile",
+    "prix_unitaire_mad": 1288.87,
+    "poids_kg": 90.03,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-027",
+    "sku": "SKU-AUT-027",
+    "nom": "Batterie AGM Pro #7",
+    "categorie": "Automobile",
+    "prix_unitaire_mad": 4249.84,
+    "poids_kg": 35.38,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-028",
+    "sku": "SKU-AUT-028",
+    "nom": "Kit embrayage Pro #8",
+    "categorie": "Automobile",
+    "prix_unitaire_mad": 3266.7,
+    "poids_kg": 42.42,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-029",
+    "sku": "SKU-AUT-029",
+    "nom": "Faisceau câblage Standard #9",
+    "categorie": "Automobile",
+    "prix_unitaire_mad": 4419.74,
+    "poids_kg": 47.92,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-030",
+    "sku": "SKU-AUT-030",
+    "nom": "Disque frein Standard #10",
+    "categorie": "Automobile",
+    "prix_unitaire_mad": 1528.72,
+    "poids_kg": 29.46,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-031",
+    "sku": "SKU-AUT-031",
+    "nom": "Alternateur Standard #11",
+    "categorie": "Automobile",
+    "prix_unitaire_mad": 2848.09,
+    "poids_kg": 30.86,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-032",
+    "sku": "SKU-AUT-032",
+    "nom": "Siège assemblé Standard #12",
+    "categorie": "Automobile",
+    "prix_unitaire_mad": 2951.41,
+    "poids_kg": 86.11,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-033",
+    "sku": "SKU-AUT-033",
+    "nom": "Optique LED Standard #13",
+    "categorie": "Automobile",
+    "prix_unitaire_mad": 2127.33,
+    "poids_kg": 27.08,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-034",
+    "sku": "SKU-AUT-034",
+    "nom": "Calculateur ECU Standard #14",
+    "categorie": "Automobile",
+    "prix_unitaire_mad": 4789.04,
+    "poids_kg": 52.33,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-035",
+    "sku": "SKU-AUT-035",
+    "nom": "Batterie AGM Standard #15",
+    "categorie": "Automobile",
+    "prix_unitaire_mad": 754.55,
+    "poids_kg": 12.1,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-036",
+    "sku": "SKU-AUT-036",
+    "nom": "Kit embrayage Standard #16",
+    "categorie": "Automobile",
+    "prix_unitaire_mad": 837.94,
+    "poids_kg": 62.59,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-037",
+    "sku": "SKU-AUT-037",
+    "nom": "Faisceau câblage Export #17",
+    "categorie": "Automobile",
+    "prix_unitaire_mad": 3874.75,
+    "poids_kg": 44.73,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-038",
+    "sku": "SKU-AUT-038",
+    "nom": "Disque frein Export #18",
+    "categorie": "Automobile",
+    "prix_unitaire_mad": 632.7,
+    "poids_kg": 41.2,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-039",
+    "sku": "SKU-AUT-039",
+    "nom": "Alternateur Export #19",
+    "categorie": "Automobile",
+    "prix_unitaire_mad": 4782.74,
+    "poids_kg": 54.03,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-040",
+    "sku": "SKU-AUT-040",
+    "nom": "Siège assemblé Export #20",
+    "categorie": "Automobile",
+    "prix_unitaire_mad": 4671.3,
+    "poids_kg": 82.89,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-041",
+    "sku": "SKU-PHA-041",
+    "nom": "Lot vaccins Pro #1",
+    "categorie": "Pharmaceutique",
+    "prix_unitaire_mad": 211.23,
+    "poids_kg": 11.09,
+    "chaine_froid": true,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-042",
+    "sku": "SKU-PHA-042",
+    "nom": "Antibiotiques Pro #2",
+    "categorie": "Pharmaceutique",
+    "prix_unitaire_mad": 1640.56,
+    "poids_kg": 4.74,
+    "chaine_froid": true,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-043",
+    "sku": "SKU-PHA-043",
+    "nom": "Insuline réfrigérée Pro #3",
+    "categorie": "Pharmaceutique",
+    "prix_unitaire_mad": 483.42,
+    "poids_kg": 7.09,
+    "chaine_froid": true,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-044",
+    "sku": "SKU-PHA-044",
+    "nom": "Réactifs labo Pro #4",
+    "categorie": "Pharmaceutique",
+    "prix_unitaire_mad": 2774.38,
+    "poids_kg": 13.26,
+    "chaine_froid": true,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-045",
+    "sku": "SKU-PHA-045",
+    "nom": "Sérum stérile Pro #5",
+    "categorie": "Pharmaceutique",
+    "prix_unitaire_mad": 1541.59,
+    "poids_kg": 3.5,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-046",
+    "sku": "SKU-PHA-046",
+    "nom": "Matériel chirurgical Pro #6",
+    "categorie": "Pharmaceutique",
+    "prix_unitaire_mad": 2547.81,
+    "poids_kg": 5.18,
+    "chaine_froid": true,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-047",
+    "sku": "SKU-PHA-047",
+    "nom": "Analgésiques Pro #7",
+    "categorie": "Pharmaceutique",
+    "prix_unitaire_mad": 1836.4,
+    "poids_kg": 3.14,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-048",
+    "sku": "SKU-PHA-048",
+    "nom": "Dispositifs diagnostic Pro #8",
+    "categorie": "Pharmaceutique",
+    "prix_unitaire_mad": 1647.11,
+    "poids_kg": 11.9,
+    "chaine_froid": true,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-049",
+    "sku": "SKU-PHA-049",
+    "nom": "Lot vaccins Standard #9",
+    "categorie": "Pharmaceutique",
+    "prix_unitaire_mad": 181.56,
+    "poids_kg": 5.54,
+    "chaine_froid": true,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-050",
+    "sku": "SKU-PHA-050",
+    "nom": "Antibiotiques Standard #10",
+    "categorie": "Pharmaceutique",
+    "prix_unitaire_mad": 2707.15,
+    "poids_kg": 13.3,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-051",
+    "sku": "SKU-PHA-051",
+    "nom": "Insuline réfrigérée Standard #11",
+    "categorie": "Pharmaceutique",
+    "prix_unitaire_mad": 1016.44,
+    "poids_kg": 1.81,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-052",
+    "sku": "SKU-PHA-052",
+    "nom": "Réactifs labo Standard #12",
+    "categorie": "Pharmaceutique",
+    "prix_unitaire_mad": 2755.7,
+    "poids_kg": 2.2,
+    "chaine_froid": true,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-053",
+    "sku": "SKU-PHA-053",
+    "nom": "Sérum stérile Standard #13",
+    "categorie": "Pharmaceutique",
+    "prix_unitaire_mad": 368.26,
+    "poids_kg": 11.65,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-054",
+    "sku": "SKU-PHA-054",
+    "nom": "Matériel chirurgical Standard #14",
+    "categorie": "Pharmaceutique",
+    "prix_unitaire_mad": 529.22,
+    "poids_kg": 7.65,
+    "chaine_froid": true,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-055",
+    "sku": "SKU-PHA-055",
+    "nom": "Analgésiques Standard #15",
+    "categorie": "Pharmaceutique",
+    "prix_unitaire_mad": 900.95,
+    "poids_kg": 13.21,
+    "chaine_froid": true,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-056",
+    "sku": "SKU-PHA-056",
+    "nom": "Dispositifs diagnostic Standard #16",
+    "categorie": "Pharmaceutique",
+    "prix_unitaire_mad": 756.09,
+    "poids_kg": 8.55,
+    "chaine_froid": true,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-057",
+    "sku": "SKU-PHA-057",
+    "nom": "Lot vaccins Export #17",
+    "categorie": "Pharmaceutique",
+    "prix_unitaire_mad": 727.13,
+    "poids_kg": 5.36,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-058",
+    "sku": "SKU-PHA-058",
+    "nom": "Antibiotiques Export #18",
+    "categorie": "Pharmaceutique",
+    "prix_unitaire_mad": 1947.67,
+    "poids_kg": 7.13,
+    "chaine_froid": true,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-059",
+    "sku": "SKU-PHA-059",
+    "nom": "Insuline réfrigérée Export #19",
+    "categorie": "Pharmaceutique",
+    "prix_unitaire_mad": 509.13,
+    "poids_kg": 4.15,
+    "chaine_froid": true,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-060",
+    "sku": "SKU-PHA-060",
+    "nom": "Réactifs labo Export #20",
+    "categorie": "Pharmaceutique",
+    "prix_unitaire_mad": 1780.2,
+    "poids_kg": 4.22,
+    "chaine_froid": true,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-061",
+    "sku": "SKU-ÉLE-061",
+    "nom": "Serveur rack Pro #1",
+    "categorie": "Électronique",
+    "prix_unitaire_mad": 950.5,
+    "poids_kg": 16.33,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-062",
+    "sku": "SKU-ÉLE-062",
+    "nom": "Capteur IoT Pro #2",
+    "categorie": "Électronique",
+    "prix_unitaire_mad": 2064.04,
+    "poids_kg": 22.78,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-063",
+    "sku": "SKU-ÉLE-063",
+    "nom": "Module photovoltaïque Pro #3",
+    "categorie": "Électronique",
+    "prix_unitaire_mad": 6510.43,
+    "poids_kg": 3.17,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-064",
+    "sku": "SKU-ÉLE-064",
+    "nom": "Onduleur industriel Pro #4",
+    "categorie": "Électronique",
+    "prix_unitaire_mad": 2127.93,
+    "poids_kg": 17.22,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-065",
+    "sku": "SKU-ÉLE-065",
+    "nom": "Switch réseau Pro #5",
+    "categorie": "Électronique",
+    "prix_unitaire_mad": 1960.37,
+    "poids_kg": 4.61,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-066",
+    "sku": "SKU-ÉLE-066",
+    "nom": "Écran tactile Pro #6",
+    "categorie": "Électronique",
+    "prix_unitaire_mad": 7045.38,
+    "poids_kg": 14.92,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-067",
+    "sku": "SKU-ÉLE-067",
+    "nom": "Automate PLC Pro #7",
+    "categorie": "Électronique",
+    "prix_unitaire_mad": 3782.33,
+    "poids_kg": 19.94,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-068",
+    "sku": "SKU-ÉLE-068",
+    "nom": "Carte contrôleur Pro #8",
+    "categorie": "Électronique",
+    "prix_unitaire_mad": 6142.85,
+    "poids_kg": 5.97,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-069",
+    "sku": "SKU-ÉLE-069",
+    "nom": "Serveur rack Standard #9",
+    "categorie": "Électronique",
+    "prix_unitaire_mad": 1133.36,
+    "poids_kg": 11.63,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-070",
+    "sku": "SKU-ÉLE-070",
+    "nom": "Capteur IoT Standard #10",
+    "categorie": "Électronique",
+    "prix_unitaire_mad": 3436.23,
+    "poids_kg": 12.48,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-071",
+    "sku": "SKU-ÉLE-071",
+    "nom": "Module photovoltaïque Standard #11",
+    "categorie": "Électronique",
+    "prix_unitaire_mad": 5589.98,
+    "poids_kg": 17.32,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-072",
+    "sku": "SKU-ÉLE-072",
+    "nom": "Onduleur industriel Standard #12",
+    "categorie": "Électronique",
+    "prix_unitaire_mad": 7388.36,
+    "poids_kg": 3.81,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-073",
+    "sku": "SKU-ÉLE-073",
+    "nom": "Switch réseau Standard #13",
+    "categorie": "Électronique",
+    "prix_unitaire_mad": 3288.48,
+    "poids_kg": 9.47,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-074",
+    "sku": "SKU-ÉLE-074",
+    "nom": "Écran tactile Standard #14",
+    "categorie": "Électronique",
+    "prix_unitaire_mad": 6524.79,
+    "poids_kg": 7.34,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-075",
+    "sku": "SKU-ÉLE-075",
+    "nom": "Automate PLC Standard #15",
+    "categorie": "Électronique",
+    "prix_unitaire_mad": 1790.97,
+    "poids_kg": 12.04,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-076",
+    "sku": "SKU-ÉLE-076",
+    "nom": "Carte contrôleur Standard #16",
+    "categorie": "Électronique",
+    "prix_unitaire_mad": 3424.27,
+    "poids_kg": 8.05,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-077",
+    "sku": "SKU-ÉLE-077",
+    "nom": "Serveur rack Export #17",
+    "categorie": "Électronique",
+    "prix_unitaire_mad": 2211.14,
+    "poids_kg": 23.2,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-078",
+    "sku": "SKU-ÉLE-078",
+    "nom": "Capteur IoT Export #18",
+    "categorie": "Électronique",
+    "prix_unitaire_mad": 3574.07,
+    "poids_kg": 21.74,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-079",
+    "sku": "SKU-ÉLE-079",
+    "nom": "Module photovoltaïque Export #19",
+    "categorie": "Électronique",
+    "prix_unitaire_mad": 4329.79,
+    "poids_kg": 2.69,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-080",
+    "sku": "SKU-ÉLE-080",
+    "nom": "Onduleur industriel Export #20",
+    "categorie": "Électronique",
+    "prix_unitaire_mad": 7494.94,
+    "poids_kg": 21.15,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-081",
+    "sku": "SKU-TEX-081",
+    "nom": "Rouleau denim Pro #1",
+    "categorie": "Textile",
+    "prix_unitaire_mad": 408.84,
+    "poids_kg": 26.16,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-082",
+    "sku": "SKU-TEX-082",
+    "nom": "Lots prêt-à-porter Pro #2",
+    "categorie": "Textile",
+    "prix_unitaire_mad": 365.53,
+    "poids_kg": 7.16,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-083",
+    "sku": "SKU-TEX-083",
+    "nom": "Tissu technique Pro #3",
+    "categorie": "Textile",
+    "prix_unitaire_mad": 234.83,
+    "poids_kg": 8.34,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-084",
+    "sku": "SKU-TEX-084",
+    "nom": "Fil coton bio Pro #4",
+    "categorie": "Textile",
+    "prix_unitaire_mad": 204.37,
+    "poids_kg": 4.47,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-085",
+    "sku": "SKU-TEX-085",
+    "nom": "Vêtements travail Pro #5",
+    "categorie": "Textile",
+    "prix_unitaire_mad": 196.43,
+    "poids_kg": 27.63,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-086",
+    "sku": "SKU-TEX-086",
+    "nom": "Cuir traité Pro #6",
+    "categorie": "Textile",
+    "prix_unitaire_mad": 155.47,
+    "poids_kg": 22.6,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-087",
+    "sku": "SKU-TEX-087",
+    "nom": "Accessoires mode Pro #7",
+    "categorie": "Textile",
+    "prix_unitaire_mad": 223.8,
+    "poids_kg": 13.58,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-088",
+    "sku": "SKU-TEX-088",
+    "nom": "Linge hôtelier Pro #8",
+    "categorie": "Textile",
+    "prix_unitaire_mad": 404.63,
+    "poids_kg": 27.89,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-089",
+    "sku": "SKU-TEX-089",
+    "nom": "Rouleau denim Standard #9",
+    "categorie": "Textile",
+    "prix_unitaire_mad": 260.08,
+    "poids_kg": 20.96,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-090",
+    "sku": "SKU-TEX-090",
+    "nom": "Lots prêt-à-porter Standard #10",
+    "categorie": "Textile",
+    "prix_unitaire_mad": 115.73,
+    "poids_kg": 10.42,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-091",
+    "sku": "SKU-TEX-091",
+    "nom": "Tissu technique Standard #11",
+    "categorie": "Textile",
+    "prix_unitaire_mad": 408.74,
+    "poids_kg": 17.48,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-092",
+    "sku": "SKU-TEX-092",
+    "nom": "Fil coton bio Standard #12",
+    "categorie": "Textile",
+    "prix_unitaire_mad": 255.19,
+    "poids_kg": 21.7,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-093",
+    "sku": "SKU-TEX-093",
+    "nom": "Vêtements travail Standard #13",
+    "categorie": "Textile",
+    "prix_unitaire_mad": 80.58,
+    "poids_kg": 17.6,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-094",
+    "sku": "SKU-TEX-094",
+    "nom": "Cuir traité Standard #14",
+    "categorie": "Textile",
+    "prix_unitaire_mad": 241.03,
+    "poids_kg": 24.32,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-095",
+    "sku": "SKU-TEX-095",
+    "nom": "Accessoires mode Standard #15",
+    "categorie": "Textile",
+    "prix_unitaire_mad": 116.68,
+    "poids_kg": 27.02,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-096",
+    "sku": "SKU-TEX-096",
+    "nom": "Linge hôtelier Standard #16",
+    "categorie": "Textile",
+    "prix_unitaire_mad": 88.84,
+    "poids_kg": 7.65,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-097",
+    "sku": "SKU-TEX-097",
+    "nom": "Rouleau denim Export #17",
+    "categorie": "Textile",
+    "prix_unitaire_mad": 274.21,
+    "poids_kg": 19.88,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-098",
+    "sku": "SKU-TEX-098",
+    "nom": "Lots prêt-à-porter Export #18",
+    "categorie": "Textile",
+    "prix_unitaire_mad": 144.67,
+    "poids_kg": 6.0,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-099",
+    "sku": "SKU-TEX-099",
+    "nom": "Tissu technique Export #19",
+    "categorie": "Textile",
+    "prix_unitaire_mad": 380.5,
+    "poids_kg": 9.16,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-100",
+    "sku": "SKU-TEX-100",
+    "nom": "Fil coton bio Export #20",
+    "categorie": "Textile",
+    "prix_unitaire_mad": 274.03,
+    "poids_kg": 18.48,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-101",
+    "sku": "SKU-MAT-101",
+    "nom": "Ciment CPJ45 Pro #1",
+    "categorie": "Matériaux BTP",
+    "prix_unitaire_mad": 639.18,
+    "poids_kg": 115.47,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-102",
+    "sku": "SKU-MAT-102",
+    "nom": "Acier rond béton Pro #2",
+    "categorie": "Matériaux BTP",
+    "prix_unitaire_mad": 1314.47,
+    "poids_kg": 56.66,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-103",
+    "sku": "SKU-MAT-103",
+    "nom": "Résine époxy Pro #3",
+    "categorie": "Matériaux BTP",
+    "prix_unitaire_mad": 402.68,
+    "poids_kg": 86.35,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-104",
+    "sku": "SKU-MAT-104",
+    "nom": "Panneau isolant Pro #4",
+    "categorie": "Matériaux BTP",
+    "prix_unitaire_mad": 483.0,
+    "poids_kg": 74.01,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-105",
+    "sku": "SKU-MAT-105",
+    "nom": "Céramique grès Pro #5",
+    "categorie": "Matériaux BTP",
+    "prix_unitaire_mad": 185.03,
+    "poids_kg": 96.03,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-106",
+    "sku": "SKU-MAT-106",
+    "nom": "Peinture industrielle Pro #6",
+    "categorie": "Matériaux BTP",
+    "prix_unitaire_mad": 1394.89,
+    "poids_kg": 36.36,
+    "chaine_froid": false,
+    "matiere_dangereuse": true
+  },
+  {
+    "produit_id": "PROD-107",
+    "sku": "SKU-MAT-107",
+    "nom": "Tube PVC pression Pro #7",
+    "categorie": "Matériaux BTP",
+    "prix_unitaire_mad": 437.41,
+    "poids_kg": 169.66,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-108",
+    "sku": "SKU-MAT-108",
+    "nom": "Adjuvant béton Pro #8",
+    "categorie": "Matériaux BTP",
+    "prix_unitaire_mad": 1241.84,
+    "poids_kg": 82.28,
+    "chaine_froid": false,
+    "matiere_dangereuse": true
+  },
+  {
+    "produit_id": "PROD-109",
+    "sku": "SKU-MAT-109",
+    "nom": "Ciment CPJ45 Standard #9",
+    "categorie": "Matériaux BTP",
+    "prix_unitaire_mad": 1182.21,
+    "poids_kg": 134.05,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-110",
+    "sku": "SKU-MAT-110",
+    "nom": "Acier rond béton Standard #10",
+    "categorie": "Matériaux BTP",
+    "prix_unitaire_mad": 1383.28,
+    "poids_kg": 126.37,
+    "chaine_froid": false,
+    "matiere_dangereuse": true
+  },
+  {
+    "produit_id": "PROD-111",
+    "sku": "SKU-MAT-111",
+    "nom": "Résine époxy Standard #11",
+    "categorie": "Matériaux BTP",
+    "prix_unitaire_mad": 1160.41,
+    "poids_kg": 71.4,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-112",
+    "sku": "SKU-MAT-112",
+    "nom": "Panneau isolant Standard #12",
+    "categorie": "Matériaux BTP",
+    "prix_unitaire_mad": 1320.0,
+    "poids_kg": 45.82,
+    "chaine_froid": false,
+    "matiere_dangereuse": true
+  },
+  {
+    "produit_id": "PROD-113",
+    "sku": "SKU-MAT-113",
+    "nom": "Céramique grès Standard #13",
+    "categorie": "Matériaux BTP",
+    "prix_unitaire_mad": 230.22,
+    "poids_kg": 110.75,
+    "chaine_froid": false,
+    "matiere_dangereuse": true
+  },
+  {
+    "produit_id": "PROD-114",
+    "sku": "SKU-MAT-114",
+    "nom": "Peinture industrielle Standard #14",
+    "categorie": "Matériaux BTP",
+    "prix_unitaire_mad": 882.33,
+    "poids_kg": 136.23,
+    "chaine_froid": false,
+    "matiere_dangereuse": true
+  },
+  {
+    "produit_id": "PROD-115",
+    "sku": "SKU-MAT-115",
+    "nom": "Tube PVC pression Standard #15",
+    "categorie": "Matériaux BTP",
+    "prix_unitaire_mad": 920.85,
+    "poids_kg": 65.92,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-116",
+    "sku": "SKU-MAT-116",
+    "nom": "Adjuvant béton Standard #16",
+    "categorie": "Matériaux BTP",
+    "prix_unitaire_mad": 1275.99,
+    "poids_kg": 156.15,
+    "chaine_froid": false,
+    "matiere_dangereuse": true
+  },
+  {
+    "produit_id": "PROD-117",
+    "sku": "SKU-MAT-117",
+    "nom": "Ciment CPJ45 Export #17",
+    "categorie": "Matériaux BTP",
+    "prix_unitaire_mad": 644.88,
+    "poids_kg": 67.89,
+    "chaine_froid": false,
+    "matiere_dangereuse": true
+  },
+  {
+    "produit_id": "PROD-118",
+    "sku": "SKU-MAT-118",
+    "nom": "Acier rond béton Export #18",
+    "categorie": "Matériaux BTP",
+    "prix_unitaire_mad": 1100.17,
+    "poids_kg": 123.75,
+    "chaine_froid": false,
+    "matiere_dangereuse": true
+  },
+  {
+    "produit_id": "PROD-119",
+    "sku": "SKU-MAT-119",
+    "nom": "Résine époxy Export #19",
+    "categorie": "Matériaux BTP",
+    "prix_unitaire_mad": 1061.01,
+    "poids_kg": 110.51,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  },
+  {
+    "produit_id": "PROD-120",
+    "sku": "SKU-MAT-120",
+    "nom": "Panneau isolant Export #20",
+    "categorie": "Matériaux BTP",
+    "prix_unitaire_mad": 102.67,
+    "poids_kg": 36.66,
+    "chaine_froid": false,
+    "matiere_dangereuse": false
+  }
+]

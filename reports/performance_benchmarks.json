@@ -1,0 +1,121 @@
+{
+  "mongodb_explain": [
+    {
+      "query": "B_M1: Commandes RETARDEE + priorité URGENTE triées par date",
+      "collection": "commandes",
+      "nReturned": 18,
+      "before_stage": "COLLSCAN",
+      "after_stage": "IXSCAN",
+      "before_docs_examined": 800,
+      "after_docs_examined": 18,
+      "docs_reduction_pct": 97.8,
+      "before_ms": 1.897,
+      "after_ms": 9.089
+    },
+    {
+      "query": "B_M2: Stocks en RUPTURE/ALERTE catégorie Pharmaceutique",
+      "collection": "stocks",
+      "nReturned": 20,
+      "before_stage": "COLLSCAN",
+      "after_stage": "IXSCAN",
+      "before_docs_examined": 500,
+      "after_docs_examined": 20,
+      "docs_reduction_pct": 96.0,
+      "before_ms": 1.442,
+      "after_ms": 12.163
+    },
+    {
+      "query": "B_M3: Commandes en retard pour un client spécifique (CLI-010)",
+      "collection": "commandes",
+      "nReturned": 0,
+      "before_stage": "COLLSCAN",
+      "after_stage": "IXSCAN",
+      "before_docs_examined": 800,
+      "after_docs_examined": 0,
+      "docs_reduction_pct": 100.0,
+      "before_ms": 1.241,
+      "after_ms": 8.816
+    },
+    {
+      "query": "B_M4: Fournisseurs actifs au Maroc triés par fiabilité",
+      "collection": "fournisseurs",
+      "nReturned": 40,
+      "before_stage": "COLLSCAN",
+      "after_stage": "IXSCAN",
+      "before_docs_examined": 60,
+      "after_docs_examined": 40,
+      "docs_reduction_pct": 33.3,
+      "before_ms": 1.093,
+      "after_ms": 9.902
+    },
+    {
+      "query": "B_M5: Clients PLATINUM en région Casablanca-Settat",
+      "collection": "clients",
+      "nReturned": 6,
+      "before_stage": "COLLSCAN",
+      "after_stage": "IXSCAN",
+      "before_docs_examined": 180,
+      "after_docs_examined": 6,
+      "docs_reduction_pct": 96.7,
+      "before_ms": 0.851,
+      "after_ms": 16.627
+    }
+  ],
+  "neo4j_profile": [
+    {
+      "query": "B_N1: Plateformes en région Casablanca-Settat",
+      "rows_returned": 8,
+      "before_operator": "NodeByLabelScan@neo4j",
+      "after_operator": "NodeIndexSeek@neo4j",
+      "before_db_hits": 127,
+      "after_db_hits": 25,
+      "db_hits_reduction_pct": 80.3,
+      "before_ms": 33.445,
+      "after_ms": 76.242
+    },
+    {
+      "query": "B_N2: Clients PLATINUM avec leurs commandes",
+      "rows_returned": 42,
+      "before_operator": "NodeByLabelScan@neo4j",
+      "after_operator": "NodeIndexSeek@neo4j",
+      "before_db_hits": 939,
+      "after_db_hits": 620,
+      "db_hits_reduction_pct": 34.0,
+      "before_ms": 166.205,
+      "after_ms": 99.331
+    },
+    {
+      "query": "B_N3: Commandes RETARDEE de priorité URGENTE",
+      "rows_returned": 18,
+      "before_operator": "NodeByLabelScan@neo4j",
+      "after_operator": "NodeIndexSeek@neo4j",
+      "before_db_hits": 1671,
+      "after_db_hits": 73,
+      "db_hits_reduction_pct": 95.6,
+      "before_ms": 104.313,
+      "after_ms": 91.979
+    },
+    {
+      "query": "B_N4: Produits catégorie Pharmaceutique en alerte/rupture",
+      "rows_returned": 20,
+      "before_operator": "NodeByLabelScan@neo4j",
+      "after_operator": "NodeIndexSeek@neo4j",
+      "before_db_hits": 547,
+      "after_db_hits": 327,
+      "db_hits_reduction_pct": 40.2,
+      "before_ms": 96.266,
+      "after_ms": 123.402
+    },
+    {
+      "query": "B_N5: Corridors Ferroviaire actifs",
+      "rows_returned": 20,
+      "before_operator": "DirectedRelationshipTypeScan@neo4j",
+      "after_operator": "DirectedRelationshipIndexSeek@neo4j",
+      "before_db_hits": 2775,
+      "after_db_hits": 61,
+      "db_hits_reduction_pct": 97.8,
+      "before_ms": 109.703,
+      "after_ms": 79.242
+    }
+  ]
+}

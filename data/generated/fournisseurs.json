@@ -1,0 +1,2145 @@
+[
+  {
+    "fournisseur_id": "FRN-001",
+    "nom": "Maghreb Logistics Supply #1",
+    "pays": "Espagne",
+    "ville": "Algésiras Port",
+    "region": "Andalousie",
+    "coordonnees": {
+      "lat": 36.1733,
+      "lon": -5.4191
+    },
+    "categories_produits": [
+      "Agroalimentaire"
+    ],
+    "certifications": [
+      "IATF 16949",
+      "GDP Pharma"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 1",
+      "email": "contact1@supplier-chain.ma",
+      "telephone": "+212-525-856215"
+    },
+    "sla": {
+      "delai_moyen_jours": 7.0,
+      "taux_fiabilite": 0.866,
+      "taux_conformite": 0.958
+    },
+    "conditions_paiement": "60j net",
+    "score_risque": 0.53,
+    "statut": "ACTIF",
+    "conformite_chaine_froid": {
+      "temperature_min_c": 2.0,
+      "temperature_max_c": 8.0,
+      "capteurs_iot": true
+    },
+    "incoterm_defaut": "EXW"
+  },
+  {
+    "fournisseur_id": "FRN-002",
+    "nom": "MedTech AgroGroup #2",
+    "pays": "Espagne",
+    "ville": "Valence Port",
+    "region": "Communauté valencienne",
+    "coordonnees": {
+      "lat": 39.4301,
+      "lon": -0.2683
+    },
+    "categories_produits": [
+      "Automobile"
+    ],
+    "certifications": [
+      "ISO 14001",
+      "ISO 28000",
+      "OEA Douane",
+      "IATF 16949"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 2",
+      "email": "contact2@supplier-chain.ma",
+      "telephone": "+212-534-584106"
+    },
+    "sla": {
+      "delai_moyen_jours": 11.1,
+      "taux_fiabilite": 0.943,
+      "taux_conformite": 0.938
+    },
+    "conditions_paiement": "45j net",
+    "score_risque": 0.53,
+    "statut": "ACTIF",
+    "incoterm_defaut": "CIF"
+  },
+  {
+    "fournisseur_id": "FRN-003",
+    "nom": "Souss Components #3",
+    "pays": "France",
+    "ville": "Marseille Fos",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "coordonnees": {
+      "lat": 43.328,
+      "lon": 5.371
+    },
+    "categories_produits": [
+      "Pharmaceutique",
+      "Agroalimentaire"
+    ],
+    "certifications": [
+      "OEA Douane",
+      "ISO 28000",
+      "HACCP",
+      "ISO 9001"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 3",
+      "email": "contact3@supplier-chain.ma",
+      "telephone": "+212-523-398910"
+    },
+    "sla": {
+      "delai_moyen_jours": 2.5,
+      "taux_fiabilite": 0.814,
+      "taux_conformite": 0.932
+    },
+    "conditions_paiement": "60j net",
+    "score_risque": 0.47,
+    "statut": "ACTIF",
+    "conformite_chaine_froid": {
+      "temperature_min_c": 2.0,
+      "temperature_max_c": 8.0,
+      "capteurs_iot": false
+    },
+    "incoterm_defaut": "EXW"
+  },
+  {
+    "fournisseur_id": "FRN-004",
+    "nom": "Rif PharmaLab #4",
+    "pays": "Pays-Bas",
+    "ville": "Rotterdam Europort",
+    "region": "Hollande-Méridionale",
+    "coordonnees": {
+      "lat": 51.9093,
+      "lon": 4.464
+    },
+    "categories_produits": [
+      "Électronique",
+      "Agroalimentaire"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "OEA Douane",
+      "HACCP"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 4",
+      "email": "contact4@supplier-chain.ma",
+      "telephone": "+212-522-493124"
+    },
+    "sla": {
+      "delai_moyen_jours": 4.3,
+      "taux_fiabilite": 0.847,
+      "taux_conformite": 0.891
+    },
+    "conditions_paiement": "Comptant -2%",
+    "score_risque": 0.45,
+    "statut": "ACTIF",
+    "conformite_chaine_froid": {
+      "temperature_min_c": 2.0,
+      "temperature_max_c": 8.0,
+      "capteurs_iot": true
+    },
+    "incoterm_defaut": "EXW"
+  },
+  {
+    "fournisseur_id": "FRN-005",
+    "nom": "Chergui Materials #5",
+    "pays": "Italie",
+    "ville": "Gênes Port",
+    "region": "Ligurie",
+    "coordonnees": {
+      "lat": 44.3479,
+      "lon": 8.9122
+    },
+    "categories_produits": [
+      "Textile",
+      "Automobile",
+      "Électronique"
+    ],
+    "certifications": [
+      "HACCP",
+      "ISO 9001",
+      "GDP Pharma"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 5",
+      "email": "contact5@supplier-chain.ma",
+      "telephone": "+212-524-675462"
+    },
+    "sla": {
+      "delai_moyen_jours": 13.3,
+      "taux_fiabilite": 0.908,
+      "taux_conformite": 0.929
+    },
+    "conditions_paiement": "Comptant -2%",
+    "score_risque": 0.17,
+    "statut": "ACTIF",
+    "incoterm_defaut": "CIF"
+  },
+  {
+    "fournisseur_id": "FRN-006",
+    "nom": "Oum Er-Rbia Global Trade #6",
+    "pays": "Sénégal",
+    "ville": "Dakar Port",
+    "region": "Dakar",
+    "coordonnees": {
+      "lat": 14.7044,
+      "lon": -17.5047
+    },
+    "categories_produits": [
+      "Matériaux BTP",
+      "Textile"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "IATF 16949",
+      "OEA Douane"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 6",
+      "email": "contact6@supplier-chain.ma",
+      "telephone": "+212-536-702980"
+    },
+    "sla": {
+      "delai_moyen_jours": 4.5,
+      "taux_fiabilite": 0.81,
+      "taux_conformite": 0.929
+    },
+    "conditions_paiement": "Comptant -2%",
+    "score_risque": 0.17,
+    "statut": "ACTIF",
+    "incoterm_defaut": "FOB"
+  },
+  {
+    "fournisseur_id": "FRN-007",
+    "nom": "EuroMed Manufacturing #7",
+    "pays": "Espagne",
+    "ville": "Algésiras Port",
+    "region": "Andalousie",
+    "coordonnees": {
+      "lat": 36.1277,
+      "lon": -5.4598
+    },
+    "categories_produits": [
+      "Agroalimentaire",
+      "Électronique",
+      "Automobile"
+    ],
+    "certifications": [
+      "HACCP",
+      "IATF 16949",
+      "GDP Pharma",
+      "ISO 9001"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 7",
+      "email": "contact7@supplier-chain.ma",
+      "telephone": "+212-532-491435"
+    },
+    "sla": {
+      "delai_moyen_jours": 4.7,
+      "taux_fiabilite": 0.783,
+      "taux_conformite": 0.971
+    },
+    "conditions_paiement": "Comptant -2%",
+    "score_risque": 0.17,
+    "statut": "ACTIF",
+    "conformite_chaine_froid": {
+      "temperature_min_c": 2.0,
+      "temperature_max_c": 8.0,
+      "capteurs_iot": true
+    },
+    "incoterm_defaut": "DAP"
+  },
+  {
+    "fournisseur_id": "FRN-008",
+    "nom": "Iberia Industries #8",
+    "pays": "Espagne",
+    "ville": "Valence Port",
+    "region": "Communauté valencienne",
+    "coordonnees": {
+      "lat": 39.4266,
+      "lon": -0.3049
+    },
+    "categories_produits": [
+      "Automobile"
+    ],
+    "certifications": [
+      "ISO 28000",
+      "HACCP"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 8",
+      "email": "contact8@supplier-chain.ma",
+      "telephone": "+212-534-829168"
+    },
+    "sla": {
+      "delai_moyen_jours": 7.5,
+      "taux_fiabilite": 0.818,
+      "taux_conformite": 0.896
+    },
+    "conditions_paiement": "45j net",
+    "score_risque": 0.07,
+    "statut": "ACTIF",
+    "incoterm_defaut": "CIF"
+  },
+  {
+    "fournisseur_id": "FRN-009",
+    "nom": "Casablanca Logistics Supply #9",
+    "pays": "France",
+    "ville": "Marseille Fos",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "coordonnees": {
+      "lat": 43.3613,
+      "lon": 5.3743
+    },
+    "categories_produits": [
+      "Pharmaceutique"
+    ],
+    "certifications": [
+      "ISO 28000",
+      "HACCP",
+      "OEA Douane"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 9",
+      "email": "contact9@supplier-chain.ma",
+      "telephone": "+212-528-138399"
+    },
+    "sla": {
+      "delai_moyen_jours": 10.9,
+      "taux_fiabilite": 0.82,
+      "taux_conformite": 0.921
+    },
+    "conditions_paiement": "30j fin de mois",
+    "score_risque": 0.48,
+    "statut": "ACTIF",
+    "conformite_chaine_froid": {
+      "temperature_min_c": 2.0,
+      "temperature_max_c": 8.0,
+      "capteurs_iot": true
+    },
+    "incoterm_defaut": "DAP"
+  },
+  {
+    "fournisseur_id": "FRN-010",
+    "nom": "Tanger AgroGroup #10",
+    "pays": "Pays-Bas",
+    "ville": "Rotterdam Europort",
+    "region": "Hollande-Méridionale",
+    "coordonnees": {
+      "lat": 51.9239,
+      "lon": 4.4774
+    },
+    "categories_produits": [
+      "Électronique",
+      "Textile"
+    ],
+    "certifications": [
+      "OEA Douane",
+      "IATF 16949",
+      "ISO 28000",
+      "ISO 14001"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 10",
+      "email": "contact10@supplier-chain.ma",
+      "telephone": "+212-536-379676"
+    },
+    "sla": {
+      "delai_moyen_jours": 11.5,
+      "taux_fiabilite": 0.933,
+      "taux_conformite": 0.889
+    },
+    "conditions_paiement": "60j net",
+    "score_risque": 0.32,
+    "statut": "ACTIF",
+    "incoterm_defaut": "FOB"
+  },
+  {
+    "fournisseur_id": "FRN-011",
+    "nom": "Oriental Components #11",
+    "pays": "Italie",
+    "ville": "Gênes Port",
+    "region": "Ligurie",
+    "coordonnees": {
+      "lat": 44.3656,
+      "lon": 8.9396
+    },
+    "categories_produits": [
+      "Textile",
+      "Pharmaceutique"
+    ],
+    "certifications": [
+      "OEA Douane",
+      "HACCP",
+      "IATF 16949"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 11",
+      "email": "contact11@supplier-chain.ma",
+      "telephone": "+212-534-144412"
+    },
+    "sla": {
+      "delai_moyen_jours": 10.6,
+      "taux_fiabilite": 0.971,
+      "taux_conformite": 0.951
+    },
+    "conditions_paiement": "45j net",
+    "score_risque": 0.19,
+    "statut": "SOUS_SURVEILLANCE",
+    "conformite_chaine_froid": {
+      "temperature_min_c": 2.0,
+      "temperature_max_c": 8.0,
+      "capteurs_iot": false
+    },
+    "incoterm_defaut": "FOB"
+  },
+  {
+    "fournisseur_id": "FRN-012",
+    "nom": "Sahara PharmaLab #12",
+    "pays": "Sénégal",
+    "ville": "Dakar Port",
+    "region": "Dakar",
+    "coordonnees": {
+      "lat": 14.6499,
+      "lon": -17.4338
+    },
+    "categories_produits": [
+      "Matériaux BTP",
+      "Électronique",
+      "Pharmaceutique"
+    ],
+    "certifications": [
+      "IATF 16949",
+      "GDP Pharma",
+      "ISO 14001",
+      "ISO 9001"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 12",
+      "email": "contact12@supplier-chain.ma",
+      "telephone": "+212-534-136489"
+    },
+    "sla": {
+      "delai_moyen_jours": 3.1,
+      "taux_fiabilite": 0.83,
+      "taux_conformite": 0.954
+    },
+    "conditions_paiement": "Comptant -2%",
+    "score_risque": 0.24,
+    "statut": "ACTIF",
+    "conformite_chaine_froid": {
+      "temperature_min_c": 2.0,
+      "temperature_max_c": 8.0,
+      "capteurs_iot": true
+    },
+    "incoterm_defaut": "EXW"
+  },
+  {
+    "fournisseur_id": "FRN-013",
+    "nom": "Anfa Materials #13",
+    "pays": "Espagne",
+    "ville": "Algésiras Port",
+    "region": "Andalousie",
+    "coordonnees": {
+      "lat": 36.0973,
+      "lon": -5.4722
+    },
+    "categories_produits": [
+      "Agroalimentaire",
+      "Électronique"
+    ],
+    "certifications": [
+      "IATF 16949",
+      "ISO 9001",
+      "HACCP"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 13",
+      "email": "contact13@supplier-chain.ma",
+      "telephone": "+212-530-781113"
+    },
+    "sla": {
+      "delai_moyen_jours": 5.0,
+      "taux_fiabilite": 0.982,
+      "taux_conformite": 0.883
+    },
+    "conditions_paiement": "60j net",
+    "score_risque": 0.3,
+    "statut": "ACTIF",
+    "conformite_chaine_froid": {
+      "temperature_min_c": 2.0,
+      "temperature_max_c": 8.0,
+      "capteurs_iot": true
+    },
+    "incoterm_defaut": "DAP"
+  },
+  {
+    "fournisseur_id": "FRN-014",
+    "nom": "Noor Global Trade #14",
+    "pays": "Espagne",
+    "ville": "Valence Port",
+    "region": "Communauté valencienne",
+    "coordonnees": {
+      "lat": 39.4693,
+      "lon": -0.2622
+    },
+    "categories_produits": [
+      "Automobile",
+      "Textile"
+    ],
+    "certifications": [
+      "HACCP",
+      "ISO 28000"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 14",
+      "email": "contact14@supplier-chain.ma",
+      "telephone": "+212-526-228594"
+    },
+    "sla": {
+      "delai_moyen_jours": 3.2,
+      "taux_fiabilite": 0.796,
+      "taux_conformite": 0.9
+    },
+    "conditions_paiement": "45j net",
+    "score_risque": 0.55,
+    "statut": "ACTIF",
+    "incoterm_defaut": "DAP"
+  },
+  {
+    "fournisseur_id": "FRN-015",
+    "nom": "Atlas Manufacturing #15",
+    "pays": "France",
+    "ville": "Marseille Fos",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "coordonnees": {
+      "lat": 43.328,
+      "lon": 5.4204
+    },
+    "categories_produits": [
+      "Pharmaceutique",
+      "Électronique",
+      "Agroalimentaire"
+    ],
+    "certifications": [
+      "HACCP",
+      "ISO 28000",
+      "GDP Pharma",
+      "ISO 14001"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 15",
+      "email": "contact15@supplier-chain.ma",
+      "telephone": "+212-525-932250"
+    },
+    "sla": {
+      "delai_moyen_jours": 6.0,
+      "taux_fiabilite": 0.827,
+      "taux_conformite": 0.993
+    },
+    "conditions_paiement": "60j net",
+    "score_risque": 0.17,
+    "statut": "ACTIF",
+    "conformite_chaine_froid": {
+      "temperature_min_c": 2.0,
+      "temperature_max_c": 8.0,
+      "capteurs_iot": true
+    },
+    "incoterm_defaut": "DAP"
+  },
+  {
+    "fournisseur_id": "FRN-016",
+    "nom": "Maghreb Industries #16",
+    "pays": "Pays-Bas",
+    "ville": "Rotterdam Europort",
+    "region": "Hollande-Méridionale",
+    "coordonnees": {
+      "lat": 51.8723,
+      "lon": 4.4655
+    },
+    "categories_produits": [
+      "Électronique",
+      "Matériaux BTP"
+    ],
+    "certifications": [
+      "HACCP",
+      "ISO 9001"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 16",
+      "email": "contact16@supplier-chain.ma",
+      "telephone": "+212-535-651231"
+    },
+    "sla": {
+      "delai_moyen_jours": 6.6,
+      "taux_fiabilite": 0.866,
+      "taux_conformite": 0.946
+    },
+    "conditions_paiement": "60j net",
+    "score_risque": 0.54,
+    "statut": "ACTIF",
+    "incoterm_defaut": "EXW"
+  },
+  {
+    "fournisseur_id": "FRN-017",
+    "nom": "MedTech Logistics Supply #17",
+    "pays": "Italie",
+    "ville": "Gênes Port",
+    "region": "Ligurie",
+    "coordonnees": {
+      "lat": 44.3674,
+      "lon": 9.0023
+    },
+    "categories_produits": [
+      "Textile",
+      "Matériaux BTP"
+    ],
+    "certifications": [
+      "ISO 14001",
+      "HACCP",
+      "GDP Pharma"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 17",
+      "email": "contact17@supplier-chain.ma",
+      "telephone": "+212-533-627290"
+    },
+    "sla": {
+      "delai_moyen_jours": 12.9,
+      "taux_fiabilite": 0.792,
+      "taux_conformite": 0.894
+    },
+    "conditions_paiement": "60j net",
+    "score_risque": 0.2,
+    "statut": "ACTIF",
+    "incoterm_defaut": "CIF"
+  },
+  {
+    "fournisseur_id": "FRN-018",
+    "nom": "Souss AgroGroup #18",
+    "pays": "Sénégal",
+    "ville": "Dakar Port",
+    "region": "Dakar",
+    "coordonnees": {
+      "lat": 14.6564,
+      "lon": -17.3919
+    },
+    "categories_produits": [
+      "Matériaux BTP",
+      "Textile"
+    ],
+    "certifications": [
+      "IATF 16949",
+      "ISO 9001",
+      "ISO 28000"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 18",
+      "email": "contact18@supplier-chain.ma",
+      "telephone": "+212-528-231250"
+    },
+    "sla": {
+      "delai_moyen_jours": 9.3,
+      "taux_fiabilite": 0.909,
+      "taux_conformite": 0.891
+    },
+    "conditions_paiement": "60j net",
+    "score_risque": 0.35,
+    "statut": "ACTIF",
+    "incoterm_defaut": "CIF"
+  },
+  {
+    "fournisseur_id": "FRN-019",
+    "nom": "Rif Components #19",
+    "pays": "Maroc",
+    "ville": "Nador West Med",
+    "region": "Oriental",
+    "coordonnees": {
+      "lat": 35.2219,
+      "lon": -2.901
+    },
+    "categories_produits": [
+      "Agroalimentaire",
+      "Matériaux BTP",
+      "Électronique"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "IATF 16949",
+      "GDP Pharma",
+      "HACCP"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 19",
+      "email": "contact19@supplier-chain.ma",
+      "telephone": "+212-528-782759"
+    },
+    "sla": {
+      "delai_moyen_jours": 1.4,
+      "taux_fiabilite": 0.9,
+      "taux_conformite": 0.951
+    },
+    "conditions_paiement": "30j fin de mois",
+    "score_risque": 0.3,
+    "statut": "ACTIF",
+    "conformite_chaine_froid": {
+      "temperature_min_c": 2.0,
+      "temperature_max_c": 8.0,
+      "capteurs_iot": true
+    }
+  },
+  {
+    "fournisseur_id": "FRN-020",
+    "nom": "Chergui PharmaLab #20",
+    "pays": "Maroc",
+    "ville": "Berkane",
+    "region": "Oriental",
+    "coordonnees": {
+      "lat": 34.9087,
+      "lon": -2.3256
+    },
+    "categories_produits": [
+      "Automobile",
+      "Textile"
+    ],
+    "certifications": [
+      "IATF 16949",
+      "GDP Pharma"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 20",
+      "email": "contact20@supplier-chain.ma",
+      "telephone": "+212-521-265759"
+    },
+    "sla": {
+      "delai_moyen_jours": 2.5,
+      "taux_fiabilite": 0.882,
+      "taux_conformite": 0.903
+    },
+    "conditions_paiement": "60j net",
+    "score_risque": 0.21,
+    "statut": "ACTIF"
+  },
+  {
+    "fournisseur_id": "FRN-021",
+    "nom": "Oum Er-Rbia Materials #21",
+    "pays": "Maroc",
+    "ville": "Tanger Med",
+    "region": "Tanger-Tétouan-Al Hoceïma",
+    "coordonnees": {
+      "lat": 35.8829,
+      "lon": -5.5523
+    },
+    "categories_produits": [
+      "Pharmaceutique",
+      "Électronique",
+      "Textile"
+    ],
+    "certifications": [
+      "IATF 16949",
+      "ISO 28000"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 21",
+      "email": "contact21@supplier-chain.ma",
+      "telephone": "+212-527-589131"
+    },
+    "sla": {
+      "delai_moyen_jours": 1.1,
+      "taux_fiabilite": 0.874,
+      "taux_conformite": 0.896
+    },
+    "conditions_paiement": "30j fin de mois",
+    "score_risque": 0.2,
+    "statut": "ACTIF",
+    "conformite_chaine_froid": {
+      "temperature_min_c": 2.0,
+      "temperature_max_c": 8.0,
+      "capteurs_iot": true
+    }
+  },
+  {
+    "fournisseur_id": "FRN-022",
+    "nom": "EuroMed Global Trade #22",
+    "pays": "Maroc",
+    "ville": "Tanger Ville",
+    "region": "Tanger-Tétouan-Al Hoceïma",
+    "coordonnees": {
+      "lat": 35.8116,
+      "lon": -5.8075
+    },
+    "categories_produits": [
+      "Électronique"
+    ],
+    "certifications": [
+      "IATF 16949",
+      "ISO 28000"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 22",
+      "email": "contact22@supplier-chain.ma",
+      "telephone": "+212-526-900190"
+    },
+    "sla": {
+      "delai_moyen_jours": 1.2,
+      "taux_fiabilite": 0.989,
+      "taux_conformite": 0.934
+    },
+    "conditions_paiement": "Comptant -2%",
+    "score_risque": 0.3,
+    "statut": "ACTIF"
+  },
+  {
+    "fournisseur_id": "FRN-023",
+    "nom": "Iberia Manufacturing #23",
+    "pays": "Maroc",
+    "ville": "Tétouan",
+    "region": "Tanger-Tétouan-Al Hoceïma",
+    "coordonnees": {
+      "lat": 35.5712,
+      "lon": -5.4165
+    },
+    "categories_produits": [
+      "Textile",
+      "Matériaux BTP"
+    ],
+    "certifications": [
+      "ISO 14001",
+      "IATF 16949",
+      "HACCP"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 23",
+      "email": "contact23@supplier-chain.ma",
+      "telephone": "+212-535-726543"
+    },
+    "sla": {
+      "delai_moyen_jours": 4.5,
+      "taux_fiabilite": 0.917,
+      "taux_conformite": 0.934
+    },
+    "conditions_paiement": "30j fin de mois",
+    "score_risque": 0.47,
+    "statut": "ACTIF"
+  },
+  {
+    "fournisseur_id": "FRN-024",
+    "nom": "Casablanca Industries #24",
+    "pays": "Maroc",
+    "ville": "Casablanca Port",
+    "region": "Casablanca-Settat",
+    "coordonnees": {
+      "lat": 33.553,
+      "lon": -7.604
+    },
+    "categories_produits": [
+      "Matériaux BTP",
+      "Pharmaceutique"
+    ],
+    "certifications": [
+      "ISO 28000",
+      "ISO 9001",
+      "OEA Douane"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 24",
+      "email": "contact24@supplier-chain.ma",
+      "telephone": "+212-531-680096"
+    },
+    "sla": {
+      "delai_moyen_jours": 1.8,
+      "taux_fiabilite": 0.861,
+      "taux_conformite": 0.932
+    },
+    "conditions_paiement": "Comptant -2%",
+    "score_risque": 0.46,
+    "statut": "ACTIF",
+    "conformite_chaine_froid": {
+      "temperature_min_c": 2.0,
+      "temperature_max_c": 8.0,
+      "capteurs_iot": true
+    }
+  },
+  {
+    "fournisseur_id": "FRN-025",
+    "nom": "Tanger Logistics Supply #25",
+    "pays": "Maroc",
+    "ville": "Casablanca Nouaceur",
+    "region": "Casablanca-Settat",
+    "coordonnees": {
+      "lat": 33.4029,
+      "lon": -7.6092
+    },
+    "categories_produits": [
+      "Agroalimentaire"
+    ],
+    "certifications": [
+      "OEA Douane",
+      "ISO 28000"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 25",
+      "email": "contact25@supplier-chain.ma",
+      "telephone": "+212-531-891638"
+    },
+    "sla": {
+      "delai_moyen_jours": 1.1,
+      "taux_fiabilite": 0.907,
+      "taux_conformite": 0.926
+    },
+    "conditions_paiement": "30j fin de mois",
+    "score_risque": 0.07,
+    "statut": "ACTIF",
+    "conformite_chaine_froid": {
+      "temperature_min_c": 2.0,
+      "temperature_max_c": 8.0,
+      "capteurs_iot": true
+    }
+  },
+  {
+    "fournisseur_id": "FRN-026",
+    "nom": "Oriental AgroGroup #26",
+    "pays": "Maroc",
+    "ville": "Casablanca Zenata",
+    "region": "Casablanca-Settat",
+    "coordonnees": {
+      "lat": 33.5918,
+      "lon": -7.4232
+    },
+    "categories_produits": [
+      "Automobile",
+      "Matériaux BTP"
+    ],
+    "certifications": [
+      "ISO 14001",
+      "HACCP",
+      "GDP Pharma"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 26",
+      "email": "contact26@supplier-chain.ma",
+      "telephone": "+212-530-270395"
+    },
+    "sla": {
+      "delai_moyen_jours": 2.3,
+      "taux_fiabilite": 0.909,
+      "taux_conformite": 0.977
+    },
+    "conditions_paiement": "Comptant -2%",
+    "score_risque": 0.3,
+    "statut": "ACTIF"
+  },
+  {
+    "fournisseur_id": "FRN-027",
+    "nom": "Sahara Components #27",
+    "pays": "Maroc",
+    "ville": "Mohammédia",
+    "region": "Casablanca-Settat",
+    "coordonnees": {
+      "lat": 33.6663,
+      "lon": -7.4297
+    },
+    "categories_produits": [
+      "Pharmaceutique",
+      "Matériaux BTP"
+    ],
+    "certifications": [
+      "OEA Douane",
+      "ISO 9001",
+      "ISO 28000"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 27",
+      "email": "contact27@supplier-chain.ma",
+      "telephone": "+212-533-712056"
+    },
+    "sla": {
+      "delai_moyen_jours": 1.9,
+      "taux_fiabilite": 0.969,
+      "taux_conformite": 0.98
+    },
+    "conditions_paiement": "30j fin de mois",
+    "score_risque": 0.35,
+    "statut": "ACTIF",
+    "conformite_chaine_froid": {
+      "temperature_min_c": 2.0,
+      "temperature_max_c": 8.0,
+      "capteurs_iot": true
+    }
+  },
+  {
+    "fournisseur_id": "FRN-028",
+    "nom": "Anfa PharmaLab #28",
+    "pays": "Maroc",
+    "ville": "El Jadida Jorf Lasfar",
+    "region": "Casablanca-Settat",
+    "coordonnees": {
+      "lat": 33.1196,
+      "lon": -8.6068
+    },
+    "categories_produits": [
+      "Électronique",
+      "Matériaux BTP",
+      "Automobile"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "HACCP",
+      "OEA Douane",
+      "ISO 14001"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 28",
+      "email": "contact28@supplier-chain.ma",
+      "telephone": "+212-532-254954"
+    },
+    "sla": {
+      "delai_moyen_jours": 4.2,
+      "taux_fiabilite": 0.831,
+      "taux_conformite": 0.946
+    },
+    "conditions_paiement": "30j fin de mois",
+    "score_risque": 0.15,
+    "statut": "ACTIF"
+  },
+  {
+    "fournisseur_id": "FRN-029",
+    "nom": "Noor Materials #29",
+    "pays": "Maroc",
+    "ville": "Settat",
+    "region": "Casablanca-Settat",
+    "coordonnees": {
+      "lat": 33.0012,
+      "lon": -7.6032
+    },
+    "categories_produits": [
+      "Textile",
+      "Automobile"
+    ],
+    "certifications": [
+      "GDP Pharma",
+      "ISO 14001",
+      "OEA Douane"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 29",
+      "email": "contact29@supplier-chain.ma",
+      "telephone": "+212-535-989587"
+    },
+    "sla": {
+      "delai_moyen_jours": 3.8,
+      "taux_fiabilite": 0.793,
+      "taux_conformite": 0.896
+    },
+    "conditions_paiement": "60j net",
+    "score_risque": 0.33,
+    "statut": "SOUS_SURVEILLANCE"
+  },
+  {
+    "fournisseur_id": "FRN-030",
+    "nom": "Atlas Global Trade #30",
+    "pays": "Maroc",
+    "ville": "Rabat Salé",
+    "region": "Rabat-Salé-Kénitra",
+    "coordonnees": {
+      "lat": 34.0704,
+      "lon": -6.8605
+    },
+    "categories_produits": [
+      "Matériaux BTP",
+      "Textile"
+    ],
+    "certifications": [
+      "ISO 28000",
+      "ISO 14001",
+      "OEA Douane"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 30",
+      "email": "contact30@supplier-chain.ma",
+      "telephone": "+212-531-808699"
+    },
+    "sla": {
+      "delai_moyen_jours": 4.0,
+      "taux_fiabilite": 0.931,
+      "taux_conformite": 0.954
+    },
+    "conditions_paiement": "Comptant -2%",
+    "score_risque": 0.36,
+    "statut": "ACTIF"
+  },
+  {
+    "fournisseur_id": "FRN-031",
+    "nom": "Maghreb Manufacturing #31",
+    "pays": "Maroc",
+    "ville": "Kénitra Atlantic FZ",
+    "region": "Rabat-Salé-Kénitra",
+    "coordonnees": {
+      "lat": 34.314,
+      "lon": -6.5223
+    },
+    "categories_produits": [
+      "Agroalimentaire"
+    ],
+    "certifications": [
+      "HACCP",
+      "ISO 28000",
+      "ISO 14001"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 31",
+      "email": "contact31@supplier-chain.ma",
+      "telephone": "+212-529-839142"
+    },
+    "sla": {
+      "delai_moyen_jours": 1.4,
+      "taux_fiabilite": 0.928,
+      "taux_conformite": 0.916
+    },
+    "conditions_paiement": "Comptant -2%",
+    "score_risque": 0.33,
+    "statut": "SOUS_SURVEILLANCE",
+    "conformite_chaine_froid": {
+      "temperature_min_c": 2.0,
+      "temperature_max_c": 8.0,
+      "capteurs_iot": true
+    }
+  },
+  {
+    "fournisseur_id": "FRN-032",
+    "nom": "MedTech Industries #32",
+    "pays": "Maroc",
+    "ville": "Marrakech Sidi Ghanem",
+    "region": "Marrakech-Safi",
+    "coordonnees": {
+      "lat": 31.7079,
+      "lon": -7.9801
+    },
+    "categories_produits": [
+      "Automobile",
+      "Agroalimentaire"
+    ],
+    "certifications": [
+      "GDP Pharma",
+      "HACCP",
+      "OEA Douane",
+      "IATF 16949"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 32",
+      "email": "contact32@supplier-chain.ma",
+      "telephone": "+212-524-404561"
+    },
+    "sla": {
+      "delai_moyen_jours": 0.7,
+      "taux_fiabilite": 0.981,
+      "taux_conformite": 0.889
+    },
+    "conditions_paiement": "45j net",
+    "score_risque": 0.38,
+    "statut": "ACTIF",
+    "conformite_chaine_froid": {
+      "temperature_min_c": 2.0,
+      "temperature_max_c": 8.0,
+      "capteurs_iot": true
+    }
+  },
+  {
+    "fournisseur_id": "FRN-033",
+    "nom": "Souss Logistics Supply #33",
+    "pays": "Maroc",
+    "ville": "Safi Port",
+    "region": "Marrakech-Safi",
+    "coordonnees": {
+      "lat": 32.3283,
+      "lon": -9.2685
+    },
+    "categories_produits": [
+      "Pharmaceutique",
+      "Électronique",
+      "Matériaux BTP"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "HACCP"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 33",
+      "email": "contact33@supplier-chain.ma",
+      "telephone": "+212-521-802371"
+    },
+    "sla": {
+      "delai_moyen_jours": 4.6,
+      "taux_fiabilite": 0.827,
+      "taux_conformite": 0.907
+    },
+    "conditions_paiement": "30j fin de mois",
+    "score_risque": 0.26,
+    "statut": "ACTIF",
+    "conformite_chaine_froid": {
+      "temperature_min_c": 2.0,
+      "temperature_max_c": 8.0,
+      "capteurs_iot": true
+    }
+  },
+  {
+    "fournisseur_id": "FRN-034",
+    "nom": "Rif AgroGroup #34",
+    "pays": "Maroc",
+    "ville": "Essaouira",
+    "region": "Marrakech-Safi",
+    "coordonnees": {
+      "lat": 31.4973,
+      "lon": -9.7073
+    },
+    "categories_produits": [
+      "Électronique"
+    ],
+    "certifications": [
+      "HACCP",
+      "ISO 14001"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 34",
+      "email": "contact34@supplier-chain.ma",
+      "telephone": "+212-535-600641"
+    },
+    "sla": {
+      "delai_moyen_jours": 3.4,
+      "taux_fiabilite": 0.939,
+      "taux_conformite": 0.913
+    },
+    "conditions_paiement": "Comptant -2%",
+    "score_risque": 0.37,
+    "statut": "ACTIF"
+  },
+  {
+    "fournisseur_id": "FRN-035",
+    "nom": "Chergui Components #35",
+    "pays": "Maroc",
+    "ville": "Fès Saïss",
+    "region": "Fès-Meknès",
+    "coordonnees": {
+      "lat": 34.0827,
+      "lon": -5.0393
+    },
+    "categories_produits": [
+      "Textile"
+    ],
+    "certifications": [
+      "HACCP",
+      "ISO 14001",
+      "IATF 16949",
+      "ISO 9001"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 35",
+      "email": "contact35@supplier-chain.ma",
+      "telephone": "+212-525-138105"
+    },
+    "sla": {
+      "delai_moyen_jours": 5.0,
+      "taux_fiabilite": 0.863,
+      "taux_conformite": 0.937
+    },
+    "conditions_paiement": "Comptant -2%",
+    "score_risque": 0.49,
+    "statut": "ACTIF"
+  },
+  {
+    "fournisseur_id": "FRN-036",
+    "nom": "Oum Er-Rbia PharmaLab #36",
+    "pays": "Maroc",
+    "ville": "Meknès Agropolis",
+    "region": "Fès-Meknès",
+    "coordonnees": {
+      "lat": 33.8964,
+      "lon": -5.5006
+    },
+    "categories_produits": [
+      "Matériaux BTP",
+      "Textile",
+      "Agroalimentaire"
+    ],
+    "certifications": [
+      "ISO 28000",
+      "OEA Douane",
+      "HACCP"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 36",
+      "email": "contact36@supplier-chain.ma",
+      "telephone": "+212-524-992400"
+    },
+    "sla": {
+      "delai_moyen_jours": 2.8,
+      "taux_fiabilite": 0.837,
+      "taux_conformite": 0.973
+    },
+    "conditions_paiement": "Comptant -2%",
+    "score_risque": 0.13,
+    "statut": "ACTIF",
+    "conformite_chaine_froid": {
+      "temperature_min_c": 2.0,
+      "temperature_max_c": 8.0,
+      "capteurs_iot": true
+    }
+  },
+  {
+    "fournisseur_id": "FRN-037",
+    "nom": "EuroMed Materials #37",
+    "pays": "Maroc",
+    "ville": "Taza",
+    "region": "Fès-Meknès",
+    "coordonnees": {
+      "lat": 34.2482,
+      "lon": -4.0022
+    },
+    "categories_produits": [
+      "Agroalimentaire"
+    ],
+    "certifications": [
+      "GDP Pharma",
+      "ISO 28000"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 37",
+      "email": "contact37@supplier-chain.ma",
+      "telephone": "+212-526-284019"
+    },
+    "sla": {
+      "delai_moyen_jours": 3.2,
+      "taux_fiabilite": 0.914,
+      "taux_conformite": 0.927
+    },
+    "conditions_paiement": "45j net",
+    "score_risque": 0.31,
+    "statut": "ACTIF",
+    "conformite_chaine_froid": {
+      "temperature_min_c": 2.0,
+      "temperature_max_c": 8.0,
+      "capteurs_iot": true
+    }
+  },
+  {
+    "fournisseur_id": "FRN-038",
+    "nom": "Iberia Global Trade #38",
+    "pays": "Maroc",
+    "ville": "Oujda Technopole",
+    "region": "Oriental",
+    "coordonnees": {
+      "lat": 34.7337,
+      "lon": -1.9678
+    },
+    "categories_produits": [
+      "Automobile"
+    ],
+    "certifications": [
+      "OEA Douane",
+      "ISO 28000"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 38",
+      "email": "contact38@supplier-chain.ma",
+      "telephone": "+212-532-346961"
+    },
+    "sla": {
+      "delai_moyen_jours": 2.5,
+      "taux_fiabilite": 0.836,
+      "taux_conformite": 0.918
+    },
+    "conditions_paiement": "30j fin de mois",
+    "score_risque": 0.18,
+    "statut": "ACTIF"
+  },
+  {
+    "fournisseur_id": "FRN-039",
+    "nom": "Casablanca Manufacturing #39",
+    "pays": "Maroc",
+    "ville": "Nador West Med",
+    "region": "Oriental",
+    "coordonnees": {
+      "lat": 35.1639,
+      "lon": -2.9743
+    },
+    "categories_produits": [
+      "Pharmaceutique"
+    ],
+    "certifications": [
+      "GDP Pharma",
+      "ISO 9001"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 39",
+      "email": "contact39@supplier-chain.ma",
+      "telephone": "+212-536-837733"
+    },
+    "sla": {
+      "delai_moyen_jours": 4.0,
+      "taux_fiabilite": 0.925,
+      "taux_conformite": 0.953
+    },
+    "conditions_paiement": "Comptant -2%",
+    "score_risque": 0.23,
+    "statut": "ACTIF",
+    "conformite_chaine_froid": {
+      "temperature_min_c": 2.0,
+      "temperature_max_c": 8.0,
+      "capteurs_iot": false
+    }
+  },
+  {
+    "fournisseur_id": "FRN-040",
+    "nom": "Tanger Industries #40",
+    "pays": "Maroc",
+    "ville": "Berkane",
+    "region": "Oriental",
+    "coordonnees": {
+      "lat": 34.9099,
+      "lon": -2.3141
+    },
+    "categories_produits": [
+      "Électronique",
+      "Automobile"
+    ],
+    "certifications": [
+      "GDP Pharma",
+      "HACCP",
+      "ISO 28000"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 40",
+      "email": "contact40@supplier-chain.ma",
+      "telephone": "+212-535-894139"
+    },
+    "sla": {
+      "delai_moyen_jours": 2.9,
+      "taux_fiabilite": 0.919,
+      "taux_conformite": 0.905
+    },
+    "conditions_paiement": "60j net",
+    "score_risque": 0.39,
+    "statut": "ACTIF"
+  },
+  {
+    "fournisseur_id": "FRN-041",
+    "nom": "Oriental Logistics Supply #41",
+    "pays": "Maroc",
+    "ville": "Tanger Med",
+    "region": "Tanger-Tétouan-Al Hoceïma",
+    "coordonnees": {
+      "lat": 35.9312,
+      "lon": -5.5515
+    },
+    "categories_produits": [
+      "Textile"
+    ],
+    "certifications": [
+      "OEA Douane",
+      "HACCP",
+      "ISO 28000",
+      "ISO 9001"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 41",
+      "email": "contact41@supplier-chain.ma",
+      "telephone": "+212-537-630041"
+    },
+    "sla": {
+      "delai_moyen_jours": 1.4,
+      "taux_fiabilite": 0.893,
+      "taux_conformite": 0.899
+    },
+    "conditions_paiement": "45j net",
+    "score_risque": 0.11,
+    "statut": "ACTIF"
+  },
+  {
+    "fournisseur_id": "FRN-042",
+    "nom": "Sahara AgroGroup #42",
+    "pays": "Maroc",
+    "ville": "Tanger Ville",
+    "region": "Tanger-Tétouan-Al Hoceïma",
+    "coordonnees": {
+      "lat": 35.7611,
+      "lon": -5.8392
+    },
+    "categories_produits": [
+      "Matériaux BTP",
+      "Électronique",
+      "Agroalimentaire"
+    ],
+    "certifications": [
+      "OEA Douane",
+      "ISO 9001",
+      "IATF 16949",
+      "ISO 14001"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 42",
+      "email": "contact42@supplier-chain.ma",
+      "telephone": "+212-521-685941"
+    },
+    "sla": {
+      "delai_moyen_jours": 2.6,
+      "taux_fiabilite": 0.949,
+      "taux_conformite": 0.963
+    },
+    "conditions_paiement": "45j net",
+    "score_risque": 0.18,
+    "statut": "ACTIF",
+    "conformite_chaine_froid": {
+      "temperature_min_c": 2.0,
+      "temperature_max_c": 8.0,
+      "capteurs_iot": true
+    }
+  },
+  {
+    "fournisseur_id": "FRN-043",
+    "nom": "Anfa Components #43",
+    "pays": "Maroc",
+    "ville": "Tétouan",
+    "region": "Tanger-Tétouan-Al Hoceïma",
+    "coordonnees": {
+      "lat": 35.6129,
+      "lon": -5.3577
+    },
+    "categories_produits": [
+      "Agroalimentaire"
+    ],
+    "certifications": [
+      "OEA Douane",
+      "ISO 28000"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 43",
+      "email": "contact43@supplier-chain.ma",
+      "telephone": "+212-521-172371"
+    },
+    "sla": {
+      "delai_moyen_jours": 4.9,
+      "taux_fiabilite": 0.879,
+      "taux_conformite": 0.913
+    },
+    "conditions_paiement": "60j net",
+    "score_risque": 0.43,
+    "statut": "ACTIF",
+    "conformite_chaine_froid": {
+      "temperature_min_c": 2.0,
+      "temperature_max_c": 8.0,
+      "capteurs_iot": false
+    }
+  },
+  {
+    "fournisseur_id": "FRN-044",
+    "nom": "Noor PharmaLab #44",
+    "pays": "Maroc",
+    "ville": "Casablanca Port",
+    "region": "Casablanca-Settat",
+    "coordonnees": {
+      "lat": 33.5565,
+      "lon": -7.5557
+    },
+    "categories_produits": [
+      "Automobile",
+      "Textile",
+      "Électronique"
+    ],
+    "certifications": [
+      "OEA Douane",
+      "IATF 16949",
+      "GDP Pharma"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 44",
+      "email": "contact44@supplier-chain.ma",
+      "telephone": "+212-537-239449"
+    },
+    "sla": {
+      "delai_moyen_jours": 3.4,
+      "taux_fiabilite": 0.853,
+      "taux_conformite": 0.901
+    },
+    "conditions_paiement": "45j net",
+    "score_risque": 0.31,
+    "statut": "ACTIF"
+  },
+  {
+    "fournisseur_id": "FRN-045",
+    "nom": "Atlas Materials #45",
+    "pays": "Maroc",
+    "ville": "Casablanca Nouaceur",
+    "region": "Casablanca-Settat",
+    "coordonnees": {
+      "lat": 33.4249,
+      "lon": -7.5943
+    },
+    "categories_produits": [
+      "Pharmaceutique"
+    ],
+    "certifications": [
+      "IATF 16949",
+      "ISO 9001"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 45",
+      "email": "contact45@supplier-chain.ma",
+      "telephone": "+212-537-544730"
+    },
+    "sla": {
+      "delai_moyen_jours": 2.9,
+      "taux_fiabilite": 0.953,
+      "taux_conformite": 0.908
+    },
+    "conditions_paiement": "Comptant -2%",
+    "score_risque": 0.13,
+    "statut": "ACTIF",
+    "conformite_chaine_froid": {
+      "temperature_min_c": 2.0,
+      "temperature_max_c": 8.0,
+      "capteurs_iot": false
+    }
+  },
+  {
+    "fournisseur_id": "FRN-046",
+    "nom": "Maghreb Global Trade #46",
+    "pays": "Maroc",
+    "ville": "Casablanca Zenata",
+    "region": "Casablanca-Settat",
+    "coordonnees": {
+      "lat": 33.6253,
+      "lon": -7.4431
+    },
+    "categories_produits": [
+      "Électronique"
+    ],
+    "certifications": [
+      "IATF 16949",
+      "GDP Pharma"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 46",
+      "email": "contact46@supplier-chain.ma",
+      "telephone": "+212-520-352356"
+    },
+    "sla": {
+      "delai_moyen_jours": 1.4,
+      "taux_fiabilite": 0.801,
+      "taux_conformite": 0.884
+    },
+    "conditions_paiement": "30j fin de mois",
+    "score_risque": 0.17,
+    "statut": "ACTIF"
+  },
+  {
+    "fournisseur_id": "FRN-047",
+    "nom": "MedTech Manufacturing #47",
+    "pays": "Maroc",
+    "ville": "Mohammédia",
+    "region": "Casablanca-Settat",
+    "coordonnees": {
+      "lat": 33.6547,
+      "lon": -7.3329
+    },
+    "categories_produits": [
+      "Textile",
+      "Automobile"
+    ],
+    "certifications": [
+      "ISO 14001",
+      "ISO 9001",
+      "IATF 16949",
+      "ISO 28000"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 47",
+      "email": "contact47@supplier-chain.ma",
+      "telephone": "+212-538-434394"
+    },
+    "sla": {
+      "delai_moyen_jours": 3.1,
+      "taux_fiabilite": 0.942,
+      "taux_conformite": 0.974
+    },
+    "conditions_paiement": "60j net",
+    "score_risque": 0.2,
+    "statut": "ACTIF"
+  },
+  {
+    "fournisseur_id": "FRN-048",
+    "nom": "Souss Industries #48",
+    "pays": "Maroc",
+    "ville": "El Jadida Jorf Lasfar",
+    "region": "Casablanca-Settat",
+    "coordonnees": {
+      "lat": 33.1235,
+      "lon": -8.6223
+    },
+    "categories_produits": [
+      "Matériaux BTP",
+      "Textile",
+      "Automobile"
+    ],
+    "certifications": [
+      "ISO 28000",
+      "IATF 16949",
+      "ISO 9001"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 48",
+      "email": "contact48@supplier-chain.ma",
+      "telephone": "+212-525-756401"
+    },
+    "sla": {
+      "delai_moyen_jours": 3.6,
+      "taux_fiabilite": 0.897,
+      "taux_conformite": 0.885
+    },
+    "conditions_paiement": "Comptant -2%",
+    "score_risque": 0.52,
+    "statut": "ACTIF"
+  },
+  {
+    "fournisseur_id": "FRN-049",
+    "nom": "Rif Logistics Supply #49",
+    "pays": "Maroc",
+    "ville": "Settat",
+    "region": "Casablanca-Settat",
+    "coordonnees": {
+      "lat": 32.9631,
+      "lon": -7.612
+    },
+    "categories_produits": [
+      "Agroalimentaire",
+      "Électronique",
+      "Textile"
+    ],
+    "certifications": [
+      "ISO 14001",
+      "ISO 28000",
+      "OEA Douane"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 49",
+      "email": "contact49@supplier-chain.ma",
+      "telephone": "+212-527-990598"
+    },
+    "sla": {
+      "delai_moyen_jours": 1.5,
+      "taux_fiabilite": 0.96,
+      "taux_conformite": 0.897
+    },
+    "conditions_paiement": "45j net",
+    "score_risque": 0.51,
+    "statut": "ACTIF",
+    "conformite_chaine_froid": {
+      "temperature_min_c": 2.0,
+      "temperature_max_c": 8.0,
+      "capteurs_iot": false
+    }
+  },
+  {
+    "fournisseur_id": "FRN-050",
+    "nom": "Chergui AgroGroup #50",
+    "pays": "Maroc",
+    "ville": "Rabat Salé",
+    "region": "Rabat-Salé-Kénitra",
+    "coordonnees": {
+      "lat": 34.0005,
+      "lon": -6.8921
+    },
+    "categories_produits": [
+      "Automobile",
+      "Matériaux BTP",
+      "Pharmaceutique"
+    ],
+    "certifications": [
+      "ISO 14001",
+      "ISO 28000",
+      "IATF 16949"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 50",
+      "email": "contact50@supplier-chain.ma",
+      "telephone": "+212-534-988283"
+    },
+    "sla": {
+      "delai_moyen_jours": 2.2,
+      "taux_fiabilite": 0.892,
+      "taux_conformite": 0.975
+    },
+    "conditions_paiement": "30j fin de mois",
+    "score_risque": 0.18,
+    "statut": "ACTIF",
+    "conformite_chaine_froid": {
+      "temperature_min_c": 2.0,
+      "temperature_max_c": 8.0,
+      "capteurs_iot": true
+    }
+  },
+  {
+    "fournisseur_id": "FRN-051",
+    "nom": "Oum Er-Rbia Components #51",
+    "pays": "Maroc",
+    "ville": "Kénitra Atlantic FZ",
+    "region": "Rabat-Salé-Kénitra",
+    "coordonnees": {
+      "lat": 34.2879,
+      "lon": -6.5731
+    },
+    "categories_produits": [
+      "Pharmaceutique"
+    ],
+    "certifications": [
+      "IATF 16949",
+      "HACCP"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 51",
+      "email": "contact51@supplier-chain.ma",
+      "telephone": "+212-535-319036"
+    },
+    "sla": {
+      "delai_moyen_jours": 4.4,
+      "taux_fiabilite": 0.85,
+      "taux_conformite": 0.99
+    },
+    "conditions_paiement": "30j fin de mois",
+    "score_risque": 0.16,
+    "statut": "ACTIF",
+    "conformite_chaine_froid": {
+      "temperature_min_c": 2.0,
+      "temperature_max_c": 8.0,
+      "capteurs_iot": true
+    }
+  },
+  {
+    "fournisseur_id": "FRN-052",
+    "nom": "EuroMed PharmaLab #52",
+    "pays": "Maroc",
+    "ville": "Marrakech Sidi Ghanem",
+    "region": "Marrakech-Safi",
+    "coordonnees": {
+      "lat": 31.7195,
+      "lon": -8.0285
+    },
+    "categories_produits": [
+      "Électronique",
+      "Textile",
+      "Automobile"
+    ],
+    "certifications": [
+      "HACCP",
+      "GDP Pharma",
+      "ISO 14001",
+      "OEA Douane"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 52",
+      "email": "contact52@supplier-chain.ma",
+      "telephone": "+212-529-499152"
+    },
+    "sla": {
+      "delai_moyen_jours": 2.6,
+      "taux_fiabilite": 0.916,
+      "taux_conformite": 0.915
+    },
+    "conditions_paiement": "Comptant -2%",
+    "score_risque": 0.31,
+    "statut": "ACTIF"
+  },
+  {
+    "fournisseur_id": "FRN-053",
+    "nom": "Iberia Materials #53",
+    "pays": "Maroc",
+    "ville": "Safi Port",
+    "region": "Marrakech-Safi",
+    "coordonnees": {
+      "lat": 32.277,
+      "lon": -9.2917
+    },
+    "categories_produits": [
+      "Textile"
+    ],
+    "certifications": [
+      "OEA Douane",
+      "ISO 28000",
+      "ISO 14001",
+      "GDP Pharma"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 53",
+      "email": "contact53@supplier-chain.ma",
+      "telephone": "+212-527-877259"
+    },
+    "sla": {
+      "delai_moyen_jours": 1.2,
+      "taux_fiabilite": 0.835,
+      "taux_conformite": 0.987
+    },
+    "conditions_paiement": "45j net",
+    "score_risque": 0.2,
+    "statut": "ACTIF"
+  },
+  {
+    "fournisseur_id": "FRN-054",
+    "nom": "Casablanca Global Trade #54",
+    "pays": "Maroc",
+    "ville": "Essaouira",
+    "region": "Marrakech-Safi",
+    "coordonnees": {
+      "lat": 31.5146,
+      "lon": -9.7063
+    },
+    "categories_produits": [
+      "Matériaux BTP"
+    ],
+    "certifications": [
+      "HACCP",
+      "ISO 14001",
+      "OEA Douane"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 54",
+      "email": "contact54@supplier-chain.ma",
+      "telephone": "+212-530-369826"
+    },
+    "sla": {
+      "delai_moyen_jours": 3.9,
+      "taux_fiabilite": 0.883,
+      "taux_conformite": 0.963
+    },
+    "conditions_paiement": "45j net",
+    "score_risque": 0.28,
+    "statut": "ACTIF"
+  },
+  {
+    "fournisseur_id": "FRN-055",
+    "nom": "Tanger Manufacturing #55",
+    "pays": "Maroc",
+    "ville": "Fès Saïss",
+    "region": "Fès-Meknès",
+    "coordonnees": {
+      "lat": 34.0317,
+      "lon": -4.9503
+    },
+    "categories_produits": [
+      "Agroalimentaire",
+      "Pharmaceutique"
+    ],
+    "certifications": [
+      "GDP Pharma",
+      "HACCP"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 55",
+      "email": "contact55@supplier-chain.ma",
+      "telephone": "+212-537-772985"
+    },
+    "sla": {
+      "delai_moyen_jours": 4.8,
+      "taux_fiabilite": 0.89,
+      "taux_conformite": 0.976
+    },
+    "conditions_paiement": "30j fin de mois",
+    "score_risque": 0.52,
+    "statut": "ACTIF",
+    "conformite_chaine_froid": {
+      "temperature_min_c": 2.0,
+      "temperature_max_c": 8.0,
+      "capteurs_iot": true
+    }
+  },
+  {
+    "fournisseur_id": "FRN-056",
+    "nom": "Oriental Industries #56",
+    "pays": "Maroc",
+    "ville": "Meknès Agropolis",
+    "region": "Fès-Meknès",
+    "coordonnees": {
+      "lat": 33.8597,
+      "lon": -5.5526
+    },
+    "categories_produits": [
+      "Automobile",
+      "Pharmaceutique"
+    ],
+    "certifications": [
+      "ISO 14001",
+      "ISO 9001",
+      "IATF 16949",
+      "GDP Pharma"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 56",
+      "email": "contact56@supplier-chain.ma",
+      "telephone": "+212-521-747847"
+    },
+    "sla": {
+      "delai_moyen_jours": 3.4,
+      "taux_fiabilite": 0.976,
+      "taux_conformite": 0.985
+    },
+    "conditions_paiement": "45j net",
+    "score_risque": 0.06,
+    "statut": "ACTIF",
+    "conformite_chaine_froid": {
+      "temperature_min_c": 2.0,
+      "temperature_max_c": 8.0,
+      "capteurs_iot": true
+    }
+  },
+  {
+    "fournisseur_id": "FRN-057",
+    "nom": "Sahara Logistics Supply #57",
+    "pays": "Maroc",
+    "ville": "Taza",
+    "region": "Fès-Meknès",
+    "coordonnees": {
+      "lat": 34.1554,
+      "lon": -3.9727
+    },
+    "categories_produits": [
+      "Pharmaceutique"
+    ],
+    "certifications": [
+      "GDP Pharma",
+      "ISO 28000",
+      "HACCP",
+      "IATF 16949"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 57",
+      "email": "contact57@supplier-chain.ma",
+      "telephone": "+212-533-945328"
+    },
+    "sla": {
+      "delai_moyen_jours": 4.7,
+      "taux_fiabilite": 0.818,
+      "taux_conformite": 0.986
+    },
+    "conditions_paiement": "60j net",
+    "score_risque": 0.17,
+    "statut": "ACTIF",
+    "conformite_chaine_froid": {
+      "temperature_min_c": 2.0,
+      "temperature_max_c": 8.0,
+      "capteurs_iot": true
+    }
+  },
+  {
+    "fournisseur_id": "FRN-058",
+    "nom": "Anfa AgroGroup #58",
+    "pays": "Maroc",
+    "ville": "Oujda Technopole",
+    "region": "Oriental",
+    "coordonnees": {
+      "lat": 34.6765,
+      "lon": -1.9394
+    },
+    "categories_produits": [
+      "Électronique",
+      "Pharmaceutique"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "ISO 28000",
+      "OEA Douane"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 58",
+      "email": "contact58@supplier-chain.ma",
+      "telephone": "+212-527-414546"
+    },
+    "sla": {
+      "delai_moyen_jours": 3.6,
+      "taux_fiabilite": 0.958,
+      "taux_conformite": 0.955
+    },
+    "conditions_paiement": "30j fin de mois",
+    "score_risque": 0.1,
+    "statut": "ACTIF",
+    "conformite_chaine_froid": {
+      "temperature_min_c": 2.0,
+      "temperature_max_c": 8.0,
+      "capteurs_iot": true
+    }
+  },
+  {
+    "fournisseur_id": "FRN-059",
+    "nom": "Noor Components #59",
+    "pays": "Maroc",
+    "ville": "Nador West Med",
+    "region": "Oriental",
+    "coordonnees": {
+      "lat": 35.1681,
+      "lon": -2.9414
+    },
+    "categories_produits": [
+      "Textile"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "GDP Pharma",
+      "ISO 14001",
+      "IATF 16949"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 59",
+      "email": "contact59@supplier-chain.ma",
+      "telephone": "+212-530-693343"
+    },
+    "sla": {
+      "delai_moyen_jours": 4.9,
+      "taux_fiabilite": 0.985,
+      "taux_conformite": 0.983
+    },
+    "conditions_paiement": "30j fin de mois",
+    "score_risque": 0.16,
+    "statut": "ACTIF"
+  },
+  {
+    "fournisseur_id": "FRN-060",
+    "nom": "Atlas PharmaLab #60",
+    "pays": "Maroc",
+    "ville": "Berkane",
+    "region": "Oriental",
+    "coordonnees": {
+      "lat": 34.9679,
+      "lon": -2.3124
+    },
+    "categories_produits": [
+      "Matériaux BTP",
+      "Textile",
+      "Électronique"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "IATF 16949",
+      "ISO 28000"
+    ],
+    "contact": {
+      "responsable": "Responsable Supply 60",
+      "email": "contact60@supplier-chain.ma",
+      "telephone": "+212-521-288066"
+    },
+    "sla": {
+      "delai_moyen_jours": 4.7,
+      "taux_fiabilite": 0.846,
+      "taux_conformite": 0.991
+    },
+    "conditions_paiement": "60j net",
+    "score_risque": 0.43,
+    "statut": "ACTIF"
+  }
+]
