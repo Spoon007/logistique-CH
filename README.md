@@ -2,7 +2,7 @@
 
 > **EMSI 4IIR — Projet NoSQL : Documents et Graphes**  
 > **Projet 4 :** *Comment optimiser les itinéraires et repérer les points de fragilité d'un réseau logistique ?*  
-> **Équipe (3 étudiants) :** `[Membre 1]` • `[Membre 2]` • `[Membre 3]`
+
 
 ---
 
